@@ -214,16 +214,6 @@
         "cross": null,
         "news": [
           {
-            "title": "Indian Hotels Company Ltd. Share Price Live Today - CNBC TV18",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWJqdnNmdWtPbE1IWXlsSHpTQUpEMHpadTg0eEVqbEF1V1JVa3p1M1VFc1R5aGE2d3F3SHBtNjViZ1pUSTlGZmIzNjcxcllxZUkyU0t2QW1rSDlxREJaM3RnZEU1eDJMU0RsVVRjUlRTU09oZFIzb3F4LXExM2pTTHVIZXg0dGlsMGJjTw?oc=5",
-            "published": "24 Dec 2026",
-            "date": "2026-12-24",
-            "source": "CNBC TV18",
-            "negative": false,
-            "positive": false,
-            "event": null
-          },
-          {
             "title": "Indian Hotels Co. Share Price Hits Record High As Analysts Positive On New Business Growth - NDTV Profit",
             "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVElLMXRIeUM5RG1lcVpZTlhwT2lmTEV6RHJJUUpDcXVpUFRrUEFsLVNZVFJqZWpldE51VWJTWmx4M2dtSVI2Q0E3MjBmWkZtakE0eUxMd2M4Njkwb01qaE01TnVzdmlIc28yckFSV0ZBU2NXVEIzc0ptT1VlbjlmcFVGemJyWUc2emxUSklpVXBjSDZJQUhJdVFaRnFrUmFQT0pFd3lqVVlfYjNYUXJfZ1ZibGlKOVc3cHRsVVB0WEUwQ2tZUXJvZzVmSkPSAdQBQVVfeXFMT1I0d3o4emNKTDA2eXF3d1R1TXBDVDFmMkJ4Tmo1MlRTczhCUk9QT0Q1bUN3ZU4xQnRNbkRJV3Rha2RqczA0cnppdEZ3MzVFcjZITkRZYWRPamY2X1plZV9zc01pWVhjN0VGWENQbU1GYjVFSlNlSDFhOTBWUzFWb2NvNVZNZTk1bjBGdDRIYUpDTFZDM2t3QnpkcDV2bkxkRHpVWmJ2aTNCNmtLZ0xkRmRaLVBZT0pCakdUdDJKY3VKOWNlMWdGcjIxdmJxZ1hITmlka0Q?oc=5",
             "published": "26 Dec 2026",
@@ -252,6 +242,16 @@
             "negative": false,
             "positive": false,
             "event": "dividend"
+          },
+          {
+            "title": "Compare Indian Hotel with - Equitymaster",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkpIcFdfVjMxeW9XLWR2Q2g3Mklrem1uX2lpODlNeVBYYXJsRE9pTXRoUTdtLTNKb0NKdUxYNGFhTUJORjBRRmlJOGVxamRoV01qVk9EcnZlYUVPSEI4cm5pNmw3ZEVMNXRESmljbmtMMnFfNlFXQU9MMHRCUWlnU29Sa2pyRTJHSWc3MWgtVmd0bUJ5ckRtbGFxYzZZUjc2dVg0bXJSb2VIczA?oc=5",
+            "published": "27 Dec 2026",
+            "date": "2026-12-27",
+            "source": "Equitymaster",
+            "negative": false,
+            "positive": false,
+            "event": null
           }
         ],
         "signals": [
@@ -368,16 +368,6 @@
             "event": null
           },
           {
-            "title": "Kirloskar Pneumatic Company Ltd. Stock News - Value Research",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUEJfckpnY2ZjYUhBZW8xZVRIUjI5REdJc3k2RmItZmt3LW9wX1VlcXRQQ1N0TnFRaFNSbDNhN0J3azhTTkpacnMtaFFuU2JiVkxfM0F2d0JNUUd5YkF4LTVCUXRVLVFPTE9TRldFMU93VllfM3RibWxWSkZsWU5vdWNfZ2hXSV8waU0yeXNuVQ?oc=5",
-            "published": "30 Aug 2026",
-            "date": "2026-08-30",
-            "source": "Value Research",
-            "negative": false,
-            "positive": false,
-            "event": null
-          },
-          {
             "title": "Kirloskar Pneumatic Q2 Results: Profit Falls 8%, Revenue Drops Over 15%; Margin Contracts - NDTV Profit",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0RaczlsbzJxVzNDVy1lWlZCelFCT2FPZ1ZSeW5GYVE1MjhUNGE5UmY0SS1YRk5reEdxbFh2ejVOUkwycjZ2MVlrOVoyQnNqdUJLcWFFazVzbHgxSVJhN2VycW8wYUllUmtvSU1LMk9TZ3pEMV9aZ0VMbW1oZFFSemhrQ2ZfdTdobG9DVUpYcXBWN2FOZ1h4S01oY0UzZXZLSWV3YnlSM0RxbGZQb2RiVnotVmF3dFhvX3hGNWFOb1BtMUJkcVZz0gHPAUFVX3lxTE9QLWwyTnM0dW1sZ3RsVmRVX2NxdWFXYmVlZFViR2N1OUVFdzNlTDV4WXh3enFLQTVDblBWRmZBb18zMHR0QVRvbFhlUnBPX0NaRDBicVNSS19OVHZPMzA0SkwyR1VtaFNqWHpLSF9GbXQxQmxkMnUxMDEwMFB6X2VQN1cwVURIbGwwd0x6cG1GMktJNkp5YU9IUjcwMWZQWDR5cE1iNmkzU2xkVXNfTS1DVDN6bGp6OUJDZWs5Q09HcTA3QzJSTDR4WUtoZnBaUQ?oc=5",
             "published": "27 Oct 2026",
@@ -386,6 +376,16 @@
             "negative": false,
             "positive": false,
             "event": "q2 results"
+          },
+          {
+            "title": "Kirloskar Pneumatic schedules Dec 16-17 investor meetings - scanx.trade",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzRIeGpSSWtDV0xJQ1RHSTQtWWEyMUcwS3JYZGEzUWQweXktM2RDNWNydWw2RjhWRjl1WmFaX1Z5aXJDTmZVUnNxZi1iWnpBRWhROFlkOWJPZmxLak5GdHFKWWlMbVg0dGFyaW1QdXM3Vzg0T1NXNXhfdWNqNXdmNkVRZ1hscUE4dzZlb2tkdW1VdG45M0FMSlFoM2RGSlpzTFRFeXRUeHU3R082aDVuUHNQUF9NQQ?oc=5",
+            "published": "12 Dec 2026",
+            "date": "2026-12-12",
+            "source": "scanx.trade",
+            "negative": false,
+            "positive": false,
+            "event": null
           },
           {
             "title": "Kirloskar Pneumatic Company Ltd is Rated Sell - MarketsMojo",
@@ -493,21 +493,21 @@
         "cross": null,
         "news": [
           {
-            "title": "Dr Reddys Laboratories Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NFZnYXdLYzlsNHJnS3cyalhrMVZjYk1FQWFXWmNuQmhQRkVnMDFYWWlZQm83aXg4TDdwcHdQN2U4QUVKbkpGc0ljb3dIZTN3TklHWG9Xbl9iRWQ3dzZfdjdiOGVpaGFXNTV5ci1INFBjUQ?oc=5",
-            "published": "21 Dec 2026",
-            "date": "2026-12-21",
-            "source": "NDTV Profit",
+            "title": "RDY: SEC Form 6-K filed by Dr. Reddy's Laboratories Ltd - Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWVvc29hWkNUWE80dVRjelRNNDFuZlBDeV9OTW8wTHgwem9LNWtCRllxazhXVWdadzlqTUZfT05OOExvdTR3bVdCazZKQWlVeFZxSkFaNnpMYlRUUGhscUZ1Q183QTBoVjVjRENPdVdyblk1MTdhZ3VsazN5WFV4TUprRGYwbm9jbGVja0FUaUw?oc=5",
+            "published": "28 Dec 2026",
+            "date": "2026-12-28",
+            "source": "Quantisnow",
             "negative": false,
             "positive": false,
             "event": null
           },
           {
-            "title": "P/E at 39.7 vs Industry's 43.6: What the Data Shows for Dr Reddys Laboratories Ltd - MarketsMojo",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZHJOUmlMcVp3eENfSnhfeVRLdTFYLU5RZ2c4dlpxeXNZQ2h3ckFNUDgyRlhERVJSZnFBdjF1ZkJaWEJxVmlrM3RZQ1d0a0RTY3RLVVBFQmNydFVWR3g3aWVQNV9XSGxYTzVBQUxycXZxZ2JVWVFVU3BqTWNYd1RmNDZxYVA1YXphSF8xa01pYnM3dng0N0QwaTRjZkE5QzVSdUM5QzBXQkU1X05EM2pyN2JVZEgyWGZSaVkyWDczYndRcWlJdUhqcVR4dUdMNVVPS3ZYZFg4bw?oc=5",
-            "published": "28 Dec 2026",
-            "date": "2026-12-28",
-            "source": "MarketsMojo",
+            "title": "Dr Reddys Laboratories Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NFZnYXdLYzlsNHJnS3cyalhrMVZjYk1FQWFXWmNuQmhQRkVnMDFYWWlZQm83aXg4TDdwcHdQN2U4QUVKbkpGc0ljb3dIZTN3TklHWG9Xbl9iRWQ3dzZfdjdiOGVpaGFXNTV5ci1INFBjUQ?oc=5",
+            "published": "21 Dec 2026",
+            "date": "2026-12-21",
+            "source": "NDTV Profit",
             "negative": false,
             "positive": false,
             "event": null
@@ -523,11 +523,11 @@
             "event": null
           },
           {
-            "title": "Compare with Dr. Reddys - Equitymaster",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejEyZFBKc2VZU25haUVEcVhoRlRhVXd5ZldGZzEzV0FIcXV0NS1pdkJpZndCZjhkOVVZeXBmTnQzY3JkSnpDU0FJYWYybUFYV2NsRUtLWFY1Qk02N25KbDEyRGU1Z2V6a1B1Mkd2ZmlMOG4yOVE1ZWlNYUxGcE5LZWNHOHdVTXdkRURFRFVKU1d4Qmh2M3lhTmJwUkQyOXFi?oc=5",
-            "published": "26 Dec 2026",
-            "date": "2026-12-26",
-            "source": "Equitymaster",
+            "title": "P/E at 39.7 vs Industry's 43.6: What the Data Shows for Dr Reddys Laboratories Ltd - MarketsMojo",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZHJOUmlMcVp3eENfSnhfeVRLdTFYLU5RZ2c4dlpxeXNZQ2h3ckFNUDgyRlhERVJSZnFBdjF1ZkJaWEJxVmlrM3RZQ1d0a0RTY3RLVVBFQmNydFVWR3g3aWVQNV9XSGxYTzVBQUxycXZxZ2JVWVFVU3BqTWNYd1RmNDZxYVA1YXphSF8xa01pYnM3dng0N0QwaTRjZkE5QzVSdUM5QzBXQkU1X05EM2pyN2JVZEgyWGZSaVkyWDczYndRcWlJdUhqcVR4dUdMNVVPS3ZYZFg4bw?oc=5",
+            "published": "28 Dec 2026",
+            "date": "2026-12-28",
+            "source": "MarketsMojo",
             "negative": false,
             "positive": false,
             "event": null
@@ -775,6 +775,16 @@
             "event": null
           },
           {
+            "title": "Compare Maharashtra Seamless with - Equitymaster",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0xsSHdXS3NWbmRJN0tjZG42ejV3ZEJUMDN2Y0ZrMWliNHZvbWptbTlkUlo4cThCaHhYZEwweGZTajltYzBMMlFLWWwya01FUnRjXzh0QzBNMnZ4LUs1Yi11b3ZMRmdQWVJnQmFVRWRfTVk5M3dyN2ljcnM0alVSRXNHR3IxYnBlVWFNanYwQjAtZ19lRlI1eWRHUzB5X2s4?oc=5",
+            "published": "28 Dec 2026",
+            "date": "2026-12-28",
+            "source": "Equitymaster",
+            "negative": false,
+            "positive": false,
+            "event": null
+          },
+          {
             "title": "Maharashtra Seamless Limited Market Cap \u2013 NSE:MAHSEAMLES - TradingView",
             "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVUJvZ2JPZlhOM1RvLVA5dHdTUjVFTGlyUnN0UDMtcGFXZm5XLWNOQVBtQU9qMDU2Ml9aSXZFZWhCQWhuejd5TTY5Q2pFeDRFZ083TWNBNVNRTFhuWVpBa3JUSWYzRnNXT1Z2RnV4TkNQQjJVVnRqS2YtT2hmdw?oc=5",
             "published": "24 Dec 2026",
@@ -790,16 +800,6 @@
             "published": "17 Dec 2026",
             "date": "2026-12-17",
             "source": "CNBC TV18",
-            "negative": false,
-            "positive": false,
-            "event": null
-          },
-          {
-            "title": "Compare Maharashtra Seamless with MSP STEEL & POWER - Equitymaster",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEwxMjFjbmFIV19yU3Y3aW5ES1VndWZxUVlQNEpNb1pRTGRMd2ZuRXFIWlRIZzI4ZkZtVXJlaFkxSVJpRFBUZ0o3M05WR2NvU0tWOXpOTHV4Ml9Ca3dXcGpZSkhJN29GeGljUjNrZmY5S0ozWjJVMzNqRW1iVnN1NWlTYVFLaVZNMHRZVURQOVk4U2xPUkNSbmxLN01zTmJGaGN3LTN1bm9OZlU?oc=5",
-            "published": "23 Dec 2026",
-            "date": "2026-12-23",
-            "source": "Equitymaster",
             "negative": false,
             "positive": false,
             "event": null
@@ -895,21 +895,21 @@
         "cross": null,
         "news": [
           {
-            "title": "Compare with KITEX GARMENTS - Equitymaster",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHlOT3dYeFV5YmlKSmNVYk1tZllYbkZ2a2dIdEhsY3ZnSXRqRXFGdXpaaUY0NFFOdS1zVzZ1UTFnT0dNeU9US1Uxa0t0YnVKU2cwZUI3OU51S2N4azJLUjJ2U2pPcDBiMWs3Rlcwel9zTGpESXNBN2VtS1NpaWZXWHFvTGN0SUJSMHo4NG9udlQzTTdpOU1KT2Q4d0RvU0dPRU5ScA?oc=5",
-            "published": "28 Dec 2026",
-            "date": "2026-12-28",
-            "source": "Equitymaster",
-            "negative": false,
-            "positive": false,
-            "event": null
-          },
-          {
             "title": "Kitex Garments addendum details scheme financial projections - scanx.trade",
             "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjBiNTVvY21rY1JQSldLcU9rUGJGbW91WE1ZRlBqdGF4OThvUFo2cWFQNVpoV3Zlc0dlTTJrcnFHblhrZ01RcW81bENqUmgwS25SYmFEMkpRZHR0QWhYU1lma1NVUEwyakM5UDNPMzVkUlM1bk1jX0FmUmRWa2NYbG9HbzM4aWZuNDlZXzFwM3FtRzlXdkxxM0h6UFFBYkc5TThBRU5PYl9WVkl5WFRfRUFRMkdIVUJF?oc=5",
             "published": "26 Dec 2026",
             "date": "2026-12-26",
             "source": "scanx.trade",
+            "negative": false,
+            "positive": false,
+            "event": null
+          },
+          {
+            "title": "Compare with KITEX GARMENTS - Equitymaster",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1FzTUx4dklCaDJKcUhLWld3eHBKY2Fyam1MelFqSjBQcmxyT0NLOHlySEhMYnpQRko5Q1ZVWXl1XzNhQllsOHlxWTZ3b2NZaVZDS1BPa0txZjFvaVhCMHFuYUtkM0YyaEhpTVlNUlQ5cUpTTVFsYmp6SWwxOS1uNEhQUXNjdmtzTldfSENXa3lRMjNEQ1RHMG5HNFBfT1E?oc=5",
+            "published": "27 Dec 2026",
+            "date": "2026-12-27",
+            "source": "Equitymaster",
             "negative": false,
             "positive": false,
             "event": null
@@ -1143,7 +1143,7 @@
           "rev_yoy": null,
           "profit_yoy": null,
           "q_label": "Sep 2026",
-          "pe": 13.538012,
+          "pe": 14.202454,
           "pb": 0.4916431,
           "roe": null,
           "de": 0.15,
@@ -1393,10 +1393,10 @@
         "pnl": -67247.5,
         "pnl_pct": -26.25,
         "day_pct": -0.68,
-        "sma_fast": 109.82,
-        "sma_slow": 120.35,
-        "rsi": 39.2,
-        "ret_6m": -15.7,
+        "sma_fast": 109.44,
+        "sma_slow": 120.17,
+        "rsi": 39.3,
+        "ret_6m": -14.1,
         "trend": "down",
         "cross": null,
         "news": [
@@ -1840,16 +1840,6 @@
             "event": null
           },
           {
-            "title": "South Indian Bank SOUTHBANK ESOS Share Allotment Dec 2026 - Kalkine India",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaTNNLThkVW03SVhoVWJnQk1WTzBTeHFiMEgzMlNOemtnMEdhYjc4bnJkNWRWeWljc2dlenVlbjg4UEt6ZjhlcEZnS0Nvb0phd0NWcGQ4RkhmZnZkMnVVLUg3LUFOdmI5WnFJcXNDUERXYnlqVERhRGxFLUZ6V3pidHIydGE5NWx2cXZGZjVUdktkMzNnS3VqemFnVmtZNGJNM29DSk11dFNqNWxFcFpfSWdSRGpNRFIyRmNVUERZM2ZVaU0?oc=5",
-            "published": "28 Dec 2026",
-            "date": "2026-12-28",
-            "source": "Kalkine India",
-            "negative": false,
-            "positive": false,
-            "event": null
-          },
-          {
             "title": "What South Indian Bank Shareholders Got Right - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNKdFBxSkYtVzU1bHo4djVWaXRmQ1doT2lVV0lhSXJZbVJmaTZ4WDZXYkJ0cXlOLVZ2RUtjeV9GY3VwRmxtRmxjcTNhRERmcFhvQmhJZ3BYVkJacEdNSHh2Yk5WTUNYMDJGWVJuYVpyTFh1QkNPdkNsb3cyejVWeVlhUlZaREJaTk5FR2FUUHdNNGN1N2JDMDJCUENkajhJ?oc=5",
             "published": "09 Dec 2026",
@@ -1858,6 +1848,16 @@
             "negative": false,
             "positive": false,
             "event": null
+          },
+          {
+            "title": "South Indian Bank Shares in Focus After RBI Allows SBI Mutual Fund to Acquire Up to 9.99% Stake; Check Key Details - Kotak Neo",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkZBMEhETjZUUHN3TzZ4Zjk4Mlh2S01ZWl96M2tjRnRlbUFlWEJzZ3gtVi1Eb3NaN3JfQTc3VzgxYTFWa0xPWU9Ba1NIcURwSUxBSjBCYjd1SF9QSlI4MklrMnV4bmg0RThjRnlDYUlyUGtFenRjTmJNWnVMbFE0azRXY1hCSmhrUlZlX1hidGpZaXhJ?oc=5",
+            "published": "25 Nov 2026",
+            "date": "2026-11-25",
+            "source": "Kotak Neo",
+            "negative": false,
+            "positive": false,
+            "event": "stake"
           }
         ],
         "signals": [
@@ -1865,6 +1865,11 @@
             "type": "issue_watch",
             "level": "warn",
             "text": "Possible company/scope issue in recent news \u2014 read before deciding"
+          },
+          {
+            "type": "corp_event",
+            "level": "info",
+            "text": "Announcement: stake"
           },
           {
             "type": "no_thesis",
@@ -1979,6 +1984,16 @@
             "event": null
           },
           {
+            "title": "WIPRO - Comparison Results - Equitymaster",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRG93TFg2V3U3VXFmVC1WVVp5cldHQ3lrX0hwYXl3UW9EUHRNREpWcDJSWncwUVFOOTJmTEhyQlJqTmpsRUJDakpCZF9QUHJTR3E5RTFGNndIeDFmYzBpdi1menktaUN4cWhGMEdFSFNaOXBUMXE2NmlsSXBDVG54SHVkSVREQzlwbTNpeVFxWTk2QnVC?oc=5",
+            "published": "28 Dec 2026",
+            "date": "2026-12-28",
+            "source": "Equitymaster",
+            "negative": false,
+            "positive": false,
+            "event": null
+          },
+          {
             "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity - Livemint",
             "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb2oyemhLZGRpZmxpblNzMXZwZHY3dVdmZXpaRHFKSDlaNEZFLUZMSFpfdGJkQW1LTlk1Uk5HVlVVSDl1ajhWQU1SelRYaVN3ZzJTenJiS2VrRlVnbmdDUGlhVVB1MGJUOGxneXRLWFpqQjQwa1BQWFFnUTJGbEhwakpQbzRLRlJ2LWtUMVE5UXhlNXZLaTBldG9kOHk1aGNkVVVxUk9HUHUzcGZ1eTJVWlJHOGYxYTRKQVZpejNraDdUYjBINkt5V0NERkxzRDRLLXBtaS10aHo2eUJta0ViTmFfbUxmZlZCUENnNGI2WjE1eDd0WkUxZmtaV0hHdlE1XzktZzQ4emtVM0HSAZACQVVfeXFMUGJnVUZuZFNFYUV3N3FOZVZXWDQtMzR4eW0tVUpWM0h5R0VEVWswdmFXcTh2TGVKeTFzbkNpT2pnNllKeXc3S3FqaVZPcGE5RGF5aGE2NUpha0R6cERXcHRVT3V4WENNb3VabDVLc1BTaWVDZW5ndkZJX1JqR3BtbjF4Wjl5MGdreVlQd1NadXd5TzVfTUY1SDVLVnNxT1ZIc1pQMk5CLVZXXzdlNzNGSEhUSHJoS3AxeGQ0Vk9fOEpYZGVaeHlZVDZXbzFweDUyM0RPTm5DUVRhTG5xQ252U05kYVdXMkJqYmdrUVU1c3kzS3F6WlB0NzlveDkwcEhJaEx6eXlnTkhDOC1EbW9NSVo?oc=5",
             "published": "26 Dec 2026",
@@ -1986,16 +2001,6 @@
             "source": "Livemint",
             "negative": false,
             "positive": true,
-            "event": null
-          },
-          {
-            "title": "Wipro Limited Market Cap \u2013 NSE:WIPRO - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSVZfUEN3YnVjWTdzZFhzREEtcU5sYjU5dlFtc3FsRWp5Vml2blhoRzJCYzkwZUdZMHB6cWtqdlk5UVRwaTdqUkpHa05WLXVEUWVTZTFkMi02Nkl4OVZBXzk5QXZlNjJFYnJCRUhQTVh3a3RfYTlN?oc=5",
-            "published": "23 Dec 2026",
-            "date": "2026-12-23",
-            "source": "TradingView",
-            "negative": false,
-            "positive": false,
             "event": null
           }
         ],
@@ -2183,16 +2188,6 @@
           "event": null
         },
         {
-          "title": "Eicher Motors Ltd Sees Significant Open Interest Surge Signalling Market Positioning Shift - MarketsMojo",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbFNlTXpiQU9ucUhkSTR4eHdZQVpDS2t2TmpnOGg4SklZQi1VYnRxU000d083R2FBZE43SlZDTTBiZkxmODVreG1RZ0poak9aSzZ2eDdGREctRXNJY1prRzJ6bGg3dXI1a2ZCUGI2ZFc1UmowVDlTMDh4SXdtYlhMbjVhQUN5UlRvVi01c1cxeFNFVG1YN28xX1VIbW9aUjJKZkhVUnhvcG5kbF8yQ015ME5ydVRwZWIybGdFSHZqMEw5U3NkcVUwT2ZlVXpBUnV2VWZVVVFZNE52VEFXYmlDYlV3?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "MarketsMojo",
-          "negative": false,
-          "positive": true,
-          "event": null
-        },
-        {
           "title": "Eicher Motors Limited Market Cap \u2013 NSE:EICHERMOT - TradingView",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBId1BFYmFiX1VrQzBIdHNHeEhnZDU5NTNvMW5hMnk4bkdZc1pNSVhWS3Q5UmN1ZGZhWFVzUnN3VHZNVTFSZWk5bGh2ODB5SzVhcmtTdmxDTzVnYkxRdEtjajY5OFpYRlBVOGhfY2ZiSlFJckZGNjl4RGprVEE?oc=5",
           "published": "23 Dec 2026",
@@ -2210,6 +2205,16 @@
           "source": "scanx.trade",
           "negative": false,
           "positive": true,
+          "event": null
+        },
+        {
+          "title": "Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24 | Full list here - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTWZZZG9WVU9FbmhZWm10SE5RVmxsQVBwQzNEZUZvS0J6eVV1YU5wdDhNaXBVNWJnYlJFRnZPaEpUZ2YyWTBsbXdxdWpicERlYWo3MWZHZkxtbWRGcXlwXzk1c3JHQUhzcDJNTHdGNGVacFJOUlJ3eFFhWXc1OW51dDl3YmR4dGlDY19iaVdmN1Y5Rmh5MV9WbDd0bTJzQnVqVFpJRWdNM19nTDc1UXhQOUVjRmU5ckpGaDdWeFhMeTlOUHJyTno5SGlkOTFvdWU3cmd0SllmbTRNa25KemNmTm5Ld1JqWkV2TEc2c2lPbWVHYWlYTFduMTdqZ9IBgAJBVV95cUxOVk9lNlREckh4VzJxZ2VicEs1alBWb3RKelBneThySWl1ZEFMMU1tLUlaWTZvZndRS0tWNHF0UkZwZFJDcU1fTUtUa0kzQXIxTjRfU3dhSXZ4MmtOcGdpTFRFZzZnNTdkaUY4Mi0yb056cFdybGh3d1lvdk9EV2hLU1V2VFZVUGRwMlBoQjZWeDJMRjBYem1JRHZVLUZuX1RsVVRWZ2hCSlpEbUJuUXllZ3laNzkwcmx2ak96YnhpRTF5bjlpYzFkRTF4bTdyWTF2Q0RIZFp3d2l0WjJYZ0VqTWxuM0pQbWdHaVFaVU9DMURuMV9HNnpfZXBReDJXSTlm?oc=5",
+          "published": "24 Dec 2026",
+          "date": "2026-12-24",
+          "source": "Livemint",
+          "negative": false,
+          "positive": false,
           "event": null
         }
       ],
@@ -2290,7 +2295,7 @@
         "pb": 7.7895584,
         "roe": 35.6,
         "de": 0.7,
-        "mcap": 2841471614976.0,
+        "mcap": 2839133814784.0,
         "wk_high": 12470.0,
         "wk_low": 8624.0,
         "div_yield": 1.44
@@ -2318,21 +2323,11 @@
           "event": null
         },
         {
-          "title": "Weekly Recap: Bajaj Auto could qualify alone under Maharashtra plan and is named 2027 sector pick - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZFNVc085VmVYU0NJdlppT29wYXg2NHdxX3Jpdkk1ZDBvbjBWZVp5NENiR2NWMjJHZVgzN3M1MlpMQjVFSUVEVUowbGF1bVUxX1o4d1JQMW12WmpqODNJVlRscl9XVDJOOXIteU5mZThvVzdNWElqc1JEZDFfbmdEUC15YjRmZHBEUHZZdkZuTG93ZmJuT0Rzb0RIV3JzUU45SVRTcVpYTnZuQU5Ba2h1VEdDWElqeURqMHZEdzVqWWdWV2VRdmptNWppWUIxMW9Ec1VwQ1lqRWRQSHRLZDBwX2VydE1JZnhmYU40TlBfdw?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "TradingView",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "Bajaj Auto schedules Q2 FY27 results call for October 27 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUkzem1xNlYwYTB5cHRIeEdZN3MxbE4xUzNDbmJrQlpWS0xmSG1qb3ppMEV2M1hsMC12RkZ4a3BTOUtHck1zdi1oS2pCRjZPSjBXRjZ2RlY1TFRYeGhyellJTGZYTk9RRm0zRDF3QkstVUZXeGZnU3NDSVZMaElvbHJPYmRKWTZLR3JRcE5lVHVRRks3aUNPN0NJS2g2bmJlTjJaQW9mM056Yk1JcXY1MWdWdw?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "scanx.trade",
+          "title": "Compare with Bajaj Auto - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHlweGtEQTBoNVk3UmdNUHFNVmljTi1CcnZOcGdwM19uckVyR19WdDkwbWMyUmRWYUdLZU10SUpiRmxMNzQ3ckVBTHZ3VmRuOHhFU0xNM3pYeDRFeDlsZkNzT3RXZzNKOEtOLUY4SVRtQUNGTEpYWFJjaDF2UDN6UzdJQmhTbGNZaWVGa1oydDBwdTQ3ZERLeXZtR1h4VjRyQ0lF?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Equitymaster",
           "negative": false,
           "positive": false,
           "event": null
@@ -2343,6 +2338,16 @@
           "published": "04 Dec 2026",
           "date": "2026-12-04",
           "source": "Kotak Neo",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Bajaj Auto schedules Q2 FY27 results call for October 27 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUkzem1xNlYwYTB5cHRIeEdZN3MxbE4xUzNDbmJrQlpWS0xmSG1qb3ppMEV2M1hsMC12RkZ4a3BTOUtHck1zdi1oS2pCRjZPSjBXRjZ2RlY1TFRYeGhyellJTGZYTk9RRm0zRDF3QkstVUZXeGZnU3NDSVZMaElvbHJPYmRKWTZLR3JRcE5lVHVRRks3aUNPN0NJS2g2bmJlTjJaQW9mM056Yk1JcXY1MWdWdw?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "scanx.trade",
           "negative": false,
           "positive": false,
           "event": null
@@ -2443,6 +2448,16 @@
       "cross": null,
       "news": [
         {
+          "title": "Compare MONNET IND. with Tata Steel - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0c1NE9hWmJMaDZuSHhEUG80Ymc3MEJGMF9uSU1NR0ZmV3BmZGh1WF9SVTJyRlc0Umo2enkxcHlYSVprQ0xzRzFpbnZPQThTSDhDWS1zWWVTdTRoNGpFcUE2WWUzUEVRTmtCYTNGZkdjT0dUMjBDM3JLYXM1ZGJHZDk2X3Zub01UanIwQ1YxWWFaVHZGQWdZ?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake - Livemint",
           "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZ2I1SnFReE9xNkhFaEstU2VjVmdUU3cxRDlWYmxtNXNxLUhHWl96QjRLUE81ekY2UEJqRXRwcnNhQUpsSEE0TkVheHZhNU5COGdRNzRwSEpiaHlvbmgxUk1tMnpNSG5JQjdUUlRpa0VaTEdfX2YwbnFmNTZ3a0lEVW1vTTlyR2hxd3VmRHlndUs1akRNa29xLW5zWkFRMkJVdzFtQXd0NnBjY2JOUFhaRTZFN09VQXlGdXY4a2c3aXhVMHdydUtPYURQa1BvcFV5RUxHQUxnNW52MGJfMnZCZ3JIMWNiWWU1WURpQnI1VEd2V08zZVFrSE1PdUtGa29rRDZNaFhKWndXQdIBjwJBVV95cUxNNjczYjZWbU5lYUd4N3c3eDhYYlpMV1JhSllzcWdndi1YUkdneXVFV2ZjZEJrb1NWaWpYekhRNnhkLU5oaVBJR0pUUTFMTFFmTWZPajdnWFNkS3MtdlRwaGtoR3JaSU5qMTZrVjRJSXRHazNQaVFaeEFEZDczYWxyLXkwT0o4eUd4RUw4T3JvazF5V0Z2TlQ1RmQ5N1cwTmV1WmEtWmdST2E0QURna1pyVjVRZ2ZyZDVKUjB4dlBVemJpNlprVkpWRWFkWlVKa1ExU2l0MkxTWWJ4MkZQTzhyU3FmcHItUExMckk4eVlDa19zTkVKd3d4MTJoSmZaTmdpbmhGYnNyaXZvWXRucFRB?oc=5",
           "published": "25 Dec 2026",
@@ -2461,16 +2476,6 @@
           "negative": false,
           "positive": false,
           "event": "acquisition"
-        },
-        {
-          "title": "Compare with Tata Steel BSL - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVY5b1dHUEpQYmVDSFF3N3NIV3VvLW95SV9iNGgxQllySjN5SnE4cE92Q2NGRV9yWnVLRWFTTU95TTIteUlzYml4dUZKV2JJMXZFZ2ZLVnN3bFNrTzV2elI4Rm5YWmNKbnIzZGV0VjZpcEtwNGpjN1RjSnpUZmM4aU9jMW01U01kQjgyNzlZTE1XTU5GMER6eEVDNA?oc=5",
-          "published": "27 Dec 2026",
-          "date": "2026-12-27",
-          "source": "Equitymaster",
-          "negative": false,
-          "positive": false,
-          "event": null
         },
         {
           "title": "Tata Steel Limited Market Cap \u2013 NSE:TATASTEEL - TradingView",
@@ -2593,16 +2598,6 @@
       "cross": null,
       "news": [
         {
-          "title": "Indian Hotels Company Ltd. Share Price Live Today - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWJqdnNmdWtPbE1IWXlsSHpTQUpEMHpadTg0eEVqbEF1V1JVa3p1M1VFc1R5aGE2d3F3SHBtNjViZ1pUSTlGZmIzNjcxcllxZUkyU0t2QW1rSDlxREJaM3RnZEU1eDJMU0RsVVRjUlRTU09oZFIzb3F4LXExM2pTTHVIZXg0dGlsMGJjTw?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "CNBC TV18",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Indian Hotels Co. Share Price Hits Record High As Analysts Positive On New Business Growth - NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVElLMXRIeUM5RG1lcVpZTlhwT2lmTEV6RHJJUUpDcXVpUFRrUEFsLVNZVFJqZWpldE51VWJTWmx4M2dtSVI2Q0E3MjBmWkZtakE0eUxMd2M4Njkwb01qaE01TnVzdmlIc28yckFSV0ZBU2NXVEIzc0ptT1VlbjlmcFVGemJyWUc2emxUSklpVXBjSDZJQUhJdVFaRnFrUmFQT0pFd3lqVVlfYjNYUXJfZ1ZibGlKOVc3cHRsVVB0WEUwQ2tZUXJvZzVmSkPSAdQBQVVfeXFMT1I0d3o4emNKTDA2eXF3d1R1TXBDVDFmMkJ4Tmo1MlRTczhCUk9QT0Q1bUN3ZU4xQnRNbkRJV3Rha2RqczA0cnppdEZ3MzVFcjZITkRZYWRPamY2X1plZV9zc01pWVhjN0VGWENQbU1GYjVFSlNlSDFhOTBWUzFWb2NvNVZNZTk1bjBGdDRIYUpDTFZDM2t3QnpkcDV2bkxkRHpVWmJ2aTNCNmtLZ0xkRmRaLVBZT0pCakdUdDJKY3VKOWNlMWdGcjIxdmJxZ1hITmlka0Q?oc=5",
           "published": "26 Dec 2026",
@@ -2631,6 +2626,16 @@
           "negative": false,
           "positive": false,
           "event": "dividend"
+        },
+        {
+          "title": "Compare Indian Hotel with - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkpIcFdfVjMxeW9XLWR2Q2g3Mklrem1uX2lpODlNeVBYYXJsRE9pTXRoUTdtLTNKb0NKdUxYNGFhTUJORjBRRmlJOGVxamRoV01qVk9EcnZlYUVPSEI4cm5pNmw3ZEVMNXRESmljbmtMMnFfNlFXQU9MMHRCUWlnU29Sa2pyRTJHSWc3MWgtVmd0bUJ5ckRtbGFxYzZZUjc2dVg0bXJSb2VIczA?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
         }
       ],
       "signals": [
@@ -2748,21 +2753,21 @@
           "event": "agm"
         },
         {
-          "title": "ICICI, HDFC Bank to SBI: Bank stocks to watch for 2027\u2014where experts see growth next - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVJhTFl1OWhmMjhYWVJEUTU0OWJ2MnduQ1NKZXVIek5rYU5uVEpiVkpjYVA0eXNqVTJRSVIxVkQtR0R6ZVlKd29NeldBUlRHSi1SRzd5eXhkVFB1dl96Qm5BZDVzWldjX1dYYV9IMjM1ektLTnlGOEk2aDdDZ1BITzBFcjZuVU9EMlFkM2d0Ym1TYUc3M1drNEEyLUY3TFo2Um4wN3haZDNNaUVxWXo4WnVMcWw3NU16VTJoVjlScURsQVoxV0l1TFBR0gHQAUFVX3lxTE4yNV9rNEdobGZpNm9ZZWNabTRjVV9tZ2Y0d2V0Z21hNjBlSFY2SFY0X2JMcENZLXR5QVlPcklYSnF1ZU9iaG5PeHBtdUFaVkQ5cUJJNDRxX1YtWHF3aTVRVnNoVVBPQjlMRzl6Vlc3Wk82QlRjMERDMUl5b3pCc2hQSUdYdHQzb2VMeU9sSURkLVYzVjRtaFBDeHBRLUhYRjJnd2hGbFBHdWxDSHRYQVN3VVNWQXJIT3hieXFJdnJDTC1fNlB4cy1BOVZRSmJ2RC0?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "The Financial Express",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Stock to buy today: Federal Bank (347) \u2013 BUY - BusinessLine",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFhJalhzTGVibENEZEpueDJYTkZKU2FfX0RMZnNTY01NLW1UMzFfQWtCRU0tek1kb0ZOcXA1aWJ6ZjNFdm9HRlZESjJTYTZnbFBtS01GdHlQY3BINWx1NTVOaTdON1RwVmZnUTR3bnI0RnBwZGlBdGI4LTNPQ1pCNE5PTWlrSzdwNVlhMXh5YlZrZFNRelUtNFl2a3hHTmZGMlZSRE0wRmZOMFR3Q21Pd0N2OGg2WU9KNHNmbEpWakZVMnfSAcoBQVVfeXFMTjR4c19kcjBaNzBtZ0Jxdkp1c0llbkFpU2FkZGRxRDBjQ3B2QjV0cmRaUWVBM1JsMzFXdzRjOEM4cjY5NUROdnB2X1BvNmhWLTFtRnh4YURyc2Y5Y0lBLU95cTBvZ0NyRzVMbGo5cWx4MVNCSnF5aEE0S3hQVjFRVFVzRWRCWk5RQVlyLV9JTXc2cWMyVVRKVC1wZmFZYWM5TWxjaktVdDZlLXl0a3VuTFI2TjM2b2l3X2NLcG81Sm5kTlZUWnoybUNTdw?oc=5",
           "published": "23 Oct 2026",
           "date": "2026-10-23",
           "source": "BusinessLine",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "ICICI, HDFC Bank to SBI: Bank stocks to watch for 2027\u2014where experts see growth next - The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVJhTFl1OWhmMjhYWVJEUTU0OWJ2MnduQ1NKZXVIek5rYU5uVEpiVkpjYVA0eXNqVTJRSVIxVkQtR0R6ZVlKd29NeldBUlRHSi1SRzd5eXhkVFB1dl96Qm5BZDVzWldjX1dYYV9IMjM1ektLTnlGOEk2aDdDZ1BITzBFcjZuVU9EMlFkM2d0Ym1TYUc3M1drNEEyLUY3TFo2Um4wN3haZDNNaUVxWXo4WnVMcWw3NU16VTJoVjlScURsQVoxV0l1TFBR0gHQAUFVX3lxTE4yNV9rNEdobGZpNm9ZZWNabTRjVV9tZ2Y0d2V0Z21hNjBlSFY2SFY0X2JMcENZLXR5QVlPcklYSnF1ZU9iaG5PeHBtdUFaVkQ5cUJJNDRxX1YtWHF3aTVRVnNoVVBPQjlMRzl6Vlc3Wk82QlRjMERDMUl5b3pCc2hQSUdYdHQzb2VMeU9sSURkLVYzVjRtaFBDeHBRLUhYRjJnd2hGbFBHdWxDSHRYQVN3VVNWQXJIT3hieXFJdnJDTC1fNlB4cy1BOVZRSmJ2RC0?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "The Financial Express",
           "negative": false,
           "positive": false,
           "event": null
@@ -3150,7 +3155,48 @@
       "ret_6m": 8.8,
       "trend": "up",
       "cross": null,
-      "news": [],
+      "news": [
+        {
+          "title": "Hero MotoCorp dispatches rise 23% in Q1 FY27 to 16.8 lakh units - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEVJRDdmSUNjWktVTHdlSURDT0tqSENSNmJHWWdPRzdkQTItaEVHdUlKWmlpTE0tRzJsb2Z1YXk1T0lyWExTTnlhc0ZzcWtUeGNMdTcxQ1dhVUZ3T1kyVjlIR3c4TGpodjQwT0xONlExVmZXUVRBbzQyNWZ4Wnd2XzNVVWNJaWFiRmxITFVmZ2kxU1FjNW5tdExsWTA5V1JtdjQ0VHdIWHRjaXdkQlJFOFlERklxNFJHWXRYRHhXT05reXh4c0E?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "scanx.trade",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Hero MotoCorp Crosses 1 Million Festive Sales; Shares Fall 1.97% - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxzMjQxTzBfYXctLUZKUk93M2J6YkE4SlNnR01FRzlxbkpkMUNGM21LcnlJWVFjY2xPTWRJTGtSbUZCS3czZ1E1R3dsM0VwYmExd1BsLU15RUxGRGdsQWZwUjlmUHE5d1g2NEdxanM2ekNrWElNWEdQRUdiLWhlNU41SGhHdC1nUjQtVXNnVmMxSnNwU0JUNzBmTmY?oc=5",
+          "published": "02 Dec 2026",
+          "date": "2026-12-02",
+          "source": "Kotak Neo",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Hero MotoCorp Shares Fall 6% As MoRTH Proposes Mandatory ABS For Two-Wheelers - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVA1YWI2UWVxM1VOaEtaY2hBbGVHRDJ5YjIySGRXQjFUNFJjVm5LSUZ6R3JYanNYRDRNMEJXZ2xkUFZpaC1iX0NGRlEtM2NSSzlLbFJMVDdlaWprTXVaaTF1ZzhsVXAtUXdyeElLdDk3bGd4a3BjLXVhcHMyMTd0T0ZFR0IwV0Y3MXNzVjRXS0xOWjczTzhPTm5rNUFON1VscEtGZ1BoYzJyMHhqRXZ4YWxHU01mRm5wNDFlV2xiZHU3VFR60gHMAUFVX3lxTFBsT2pxbVlpeHFpN09mbktfTHZTZXhpaEdBNnBuNkhrVTJOX1JrQmpjWjFUdG9EQlZLdEt1b1pSbU1CMFZ4OS1JTzZnLTlpaVB2dzRtSkZxNzVjeE1TVXRDWS1FZTJZZk9ZdFZiYUJaSFNrMldNdW5vTXBXZGlwMU5vRUhCYjJrb1kzSzFaaGtBZ3dOazJIZmNsc1c3ZG9na0RWTDV2a0VpY05MaV9NMU5UTzU3ZHN2MzVILTdtdzVuaDRzV2tNOU9DTnRRdQ?oc=5",
+          "published": "14 Dec 2026",
+          "date": "2026-12-14",
+          "source": "NDTV Profit",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Hero MotoCorp shares decline but Morgan Stanley bullish after management meet - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR25ueG1LTS11WVpwbTZhZ0xiUHhPUlZqMXg4b2p3ZjUxQjJQa3ZYVE1OVUZJVlZCVlpvaFNuRHhDRG40aXBXMzh3X2F1RkNkU2dJX29oVjczN2wyOXRnM0JZeVJwUmVydFBTTDZ1a0l3WjgwYnVTR0xXUFZvU0xGZEJLcHZsSVZDeHBSYk1IbUtCRkFIRnhqaUZGTWxOeG43Tm9qV1V3VFU4TlNmN28xZDV3WngxNGczbWI4MkRpcEtLcXhmbXFka0dtUEZPQTVfZ2F4SlUyNG9vWU9UU3NpdHlKY2tZd9IB6wFBVV95cUxNRFg3dTdtc1BDanNGNWY5OWRQSUFMU2RKNU1paDNUZXFpMHJ5Q1dCM0JOdEJHNE5RRDJzU3dDNU5IWm4tYmxuSW1TZlE5QmdNcFpBQ1lSOEpMWTNndWlHZmh2NERRMWhVcnBoc2swZ0xmcFk2QXlmaWJVbXczeGhydnc3ZDVXMXI1cGo1Y2VyS1BodzZ5U0lmVWhleHEtQ3JLTHVtRTRfeTl4YmVURXB4NlpGaHVUaldaVkpWOHdDbHI3ZjBRdFBMVkhKM2JtR0cxV3RHRDhuY3VBZ3lNejB4TXI4WlJjZ3Z1ekhV?oc=5",
+          "published": "30 Nov 2026",
+          "date": "2026-11-30",
+          "source": "CNBC TV18",
+          "negative": false,
+          "positive": false,
+          "event": null
+        }
+      ],
       "signals": [
         {
           "type": "earnings_soon",
@@ -3224,7 +3270,7 @@
         "rev_yoy": null,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 20.518564,
+        "pe": 21.4541,
         "pb": 5.907202,
         "roe": null,
         "de": 1.05,
@@ -3354,7 +3400,7 @@
         "rev_yoy": 25.3,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 19.99421,
+        "pe": 20.169443,
         "pb": 3.9410937,
         "roe": 20.1,
         "de": 1.33,
@@ -3503,10 +3549,10 @@
       "pnl": -327380.6,
       "pnl_pct": -48.07,
       "day_pct": -1.3,
-      "sma_fast": 163.66,
-      "sma_slow": 210.64,
-      "rsi": 37.1,
-      "ret_6m": -38.2,
+      "sma_fast": 162.3,
+      "sma_slow": 209.98,
+      "rsi": 37.2,
+      "ret_6m": -35.3,
       "trend": "down",
       "cross": null,
       "news": [
@@ -3655,6 +3701,16 @@
           "event": null
         },
         {
+          "title": "Compare APOLLO HOSPITALS with DEVAKI HOSP. - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzluVWQza2p2Rm15MElZck53MXZPN2pxZUM3aXc4amRSYzhxOHdpTXljcEJTenpkanFNQjFWQ2dKODQtVUI2R1R2WVhJSExOVVI3dUxpMXR4NktHUjJqNi0tTHNURloxR2d1LTg2OGtvQ0dua3ZodjFSTFJ4LWx2UkNHXzJJUTVQc2VMYUtPT0hERjFXb1JuTE5BbDFIaVFkYVpPSDVRSQ?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Apollo Hospitals Q2 Results: EBITDA Increases 29% To \u20b91,191 Crore As Healthcare Services And Pharmacy Businesses Expand - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT2tNRGllc2IyWHhScHNqN3hZcVVQQWEtekFubmVwbmxOOEZ1U2ZxekZndWxuWklfeGxfNjRpX1RBN2tCY0dBUVY3b2xmZWRod250cElHcUVfS2hTa1ZpM1NyVDF6d01hMjdHeWxOblNlWFVmUEtYY20yOVdCYm1MRkFoZlNMVVVMOVpGVkVIRQ?oc=5",
           "published": "04 Nov 2026",
@@ -3663,16 +3719,6 @@
           "negative": false,
           "positive": false,
           "event": "q2 results"
-        },
-        {
-          "title": "Compare with APOLLO HOSPITALS - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0lZbVBFZ2swZzFCR1hwNVVsZDMxLXZabmZmendUaUNaUk9hSHZrQ0laa2wxUDdhNklVUlFtQmhFQVZ0YjAtUWI2SnpvUXNscEF6NDE4aXlSZk5fRzhwZllOSHZ2cVRhYjBtQTRzSllCZzljYlJFZ0pqNDVaclZUTi1VUzlCN1k3WlNPMTNJMmhVMTBCaXBQZG5tejg0anRqd002ekNYNHZlQQ?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "Equitymaster",
-          "negative": false,
-          "positive": false,
-          "event": null
         },
         {
           "title": "India's Apollo Hospitals slips as expansion costs cloud strong results - Reuters",
@@ -3780,21 +3826,21 @@
       "cross": null,
       "news": [
         {
-          "title": "Compare with KITEX GARMENTS - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHlOT3dYeFV5YmlKSmNVYk1tZllYbkZ2a2dIdEhsY3ZnSXRqRXFGdXpaaUY0NFFOdS1zVzZ1UTFnT0dNeU9US1Uxa0t0YnVKU2cwZUI3OU51S2N4azJLUjJ2U2pPcDBiMWs3Rlcwel9zTGpESXNBN2VtS1NpaWZXWHFvTGN0SUJSMHo4NG9udlQzTTdpOU1KT2Q4d0RvU0dPRU5ScA?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Equitymaster",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Kitex Garments addendum details scheme financial projections - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjBiNTVvY21rY1JQSldLcU9rUGJGbW91WE1ZRlBqdGF4OThvUFo2cWFQNVpoV3Zlc0dlTTJrcnFHblhrZ01RcW81bENqUmgwS25SYmFEMkpRZHR0QWhYU1lma1NVUEwyakM5UDNPMzVkUlM1bk1jX0FmUmRWa2NYbG9HbzM4aWZuNDlZXzFwM3FtRzlXdkxxM0h6UFFBYkc5TThBRU5PYl9WVkl5WFRfRUFRMkdIVUJF?oc=5",
           "published": "26 Dec 2026",
           "date": "2026-12-26",
           "source": "scanx.trade",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Compare with KITEX GARMENTS - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1FzTUx4dklCaDJKcUhLWld3eHBKY2Fyam1MelFqSjBQcmxyT0NLOHlySEhMYnpQRko5Q1ZVWXl1XzNhQllsOHlxWTZ3b2NZaVZDS1BPa0txZjFvaVhCMHFuYUtkM0YyaEhpTVlNUlQ5cUpTTVFsYmp6SWwxOS1uNEhQUXNjdmtzTldfSENXa3lRMjNEQ1RHMG5HNFBfT1E?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Equitymaster",
           "negative": false,
           "positive": false,
           "event": null
@@ -3915,6 +3961,16 @@
           "event": null
         },
         {
+          "title": "Compare Maharashtra Seamless with - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0xsSHdXS3NWbmRJN0tjZG42ejV3ZEJUMDN2Y0ZrMWliNHZvbWptbTlkUlo4cThCaHhYZEwweGZTajltYzBMMlFLWWwya01FUnRjXzh0QzBNMnZ4LUs1Yi11b3ZMRmdQWVJnQmFVRWRfTVk5M3dyN2ljcnM0alVSRXNHR3IxYnBlVWFNanYwQjAtZ19lRlI1eWRHUzB5X2s4?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Maharashtra Seamless Limited Market Cap \u2013 NSE:MAHSEAMLES - TradingView",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVUJvZ2JPZlhOM1RvLVA5dHdTUjVFTGlyUnN0UDMtcGFXZm5XLWNOQVBtQU9qMDU2Ml9aSXZFZWhCQWhuejd5TTY5Q2pFeDRFZ083TWNBNVNRTFhuWVpBa3JUSWYzRnNXT1Z2RnV4TkNQQjJVVnRqS2YtT2hmdw?oc=5",
           "published": "24 Dec 2026",
@@ -3930,16 +3986,6 @@
           "published": "17 Dec 2026",
           "date": "2026-12-17",
           "source": "CNBC TV18",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "Compare Maharashtra Seamless with MSP STEEL & POWER - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEwxMjFjbmFIV19yU3Y3aW5ES1VndWZxUVlQNEpNb1pRTGRMd2ZuRXFIWlRIZzI4ZkZtVXJlaFkxSVJpRFBUZ0o3M05WR2NvU0tWOXpOTHV4Ml9Ca3dXcGpZSkhJN29GeGljUjNrZmY5S0ozWjJVMzNqRW1iVnN1NWlTYVFLaVZNMHRZVURQOVk4U2xPUkNSbmxLN01zTmJGaGN3LTN1bm9OZlU?oc=5",
-          "published": "23 Dec 2026",
-          "date": "2026-12-23",
-          "source": "Equitymaster",
           "negative": false,
           "positive": false,
           "event": null
@@ -4156,7 +4202,7 @@
         "rev_yoy": 57.5,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 7.6531315,
+        "pe": 7.800771,
         "pb": 6.803512,
         "roe": 48.2,
         "de": 1.34,
@@ -4178,8 +4224,8 @@
       "cross": null,
       "news": [
         {
-          "title": "Vedanta Aluminium Metal share buyback: Last day to buy for eligibility today; record date on December 29 - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV2ZKRUQ3TElVMW5ySGx4QWlPcDBzOG5SWThLcllUaFZhaGFuRGd4OUc2eGZGWS0zQlJoU0JQT1cwWmlkOGEtcEk4bGUzckIyWGFfcmkzYy1XdldrbjcyUlVqRW5hMmJreTEzTTA1R2pkbFNiSDY4SFZwa0Nockg5X2c3R2FyR0ZJbWoxa3pJXzZ3eFZuZEFkYnlUSi1oaDMycHJJc2Z0aGtmNVIxOERRWGhVWC1SWEU0Y1B2RHdic1pscnhwZXVyYVJ0MkM2a2xENDJaLWVMUmx0a013eXZSZFNwMHJVTl9VTXpIczFxeUI5eFVIc19KY0VhbmRrZjZ6YVHSAYcCQVVfeXFMUC0teEx2dFdHeWd6ZVZHRU1UdUVnTklnMFFTSjF6TzJwSVM2dVM0OGF2ajlWT2t6QnJDS1VBSTM4dktmeUZGVU9UNkIxZ25HSldNalFocFFBSGVQZEdqOUhsUGRfbVVxVFFJa1VJUkxwM3FZX3Y4bEMwWGd1YkhjT3ZNSnNVV1gxblNCUTZhZDNCU29kcUpXYjFHZ19WRWROWDFFLWdwd3hiN0ZHdG5SaG5lRW96cWF1SWJYLV9BWng5QWF6bzBEUk1TRXVBTFMwdTFfZ1JqZzh5WWZvUFRkUmpjNHVXTkJXUFhqVnJHaFZsNk1PLVZXZ2NrQ01kQm9ITDZGMGVzcjg?oc=5",
+          "title": "Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMmxvYzIwTnNWang5SVRLd2pKQW1qNTBNR082UzZzS01lRFpyYTlGV1I1Z09makFIa1p1ZXlTTHhRVEVpdVo3ZUlMMnFab3BqbmF2WmZLUWh3UnVOX0JrUi04Q2V0WGNVbkdpV21OOEtvbklGYWJwUE8yUGZKc2MxWklaek1zVXYxa2dDV1J4czN4V1VObG1DVjVCby1ZWm9oZUFNcE5La2dTcnFZeFRzVkcwa1pFcEJKbmFuR3JrWEJTZDNISVJYampyVGFDOVZMa2gxYWphN3BZNnIxVm5ESmVfX2VYc3NhWVNHY0hlUkFweVhlWEpjaVNaNGlPU1JJVnByR2VQZ213TUta0gGSAkFVX3lxTE1CNmxSM054OWdRYzRqSUZaX0t5NjluWWNIaFRkQUJiUDFJVHU0SndqQ0dQN3lfejhwVngzVWFEMzhnMWVTUElrWl90UF9waUZGOVF5RS1UMjlPZTk4UmpPdTJneGx4dDhIT0NrSjdnWE1Ja0lEbnA5SFBaSkxmTmsyV3hOOGMxbjFib0k4eDhLcU15OGF3Ql9SZkhOM1lPVm1RMHhLZ0dkX3FCX2tZaHNmQXFXRU1MeGlrenVGc1RPclZyNGctVlJKRE9nS3JRcXQ4cDB1UVhtV241Tm9aOVI4SHdRd3RzanpmMlZhNlBBV09NRng2MXFONk9oV1VON19KSGR6ZExURE5jTXBnX3lyM0E?oc=5",
           "published": "28 Dec 2026",
           "date": "2026-12-28",
           "source": "Livemint",
@@ -4198,6 +4244,16 @@
           "event": "record date"
         },
         {
+          "title": "Latest Shareholding Pattern of VEDANTA IRON AND STEEL LTD. - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUHBFZ1NvSDJnZm55ZGxxajVRTUtKNmtmUEVYTFNxS0lZSkNVck5UYnZZbERPOEY2UnkyMkNCbTZiRlFybkl5Z1lhY1c0R09CaGlxTFZJaE42TVFoUDNkWjRRZVJtcGMzeVQ1a3g3Vm94ZVJZdFFnUXBkOUlrSjFpYkUydTR6eDE0Q0lfYnhnSWdUYXUzaXpWcF91MjRzckhLWXpxb1Y3X1hCdWNsZVhzY0k5X3pHbWJ2bnc4UUUyaERjb2NfTXNUSi1ySENCa3FvU043dk8zbjdMTkwybWlNQlVSczVteWZ4MUhFUWQ2eGtBZlZSa0xmNzM1cjBsLWFidG5vMEFYMUVqazNRUEhBQUNQVkExcHgtYXR3T1U1UjhzRF9sOVFpbFZReW04N2Ntc1dCaUJVN1JoX2VRaGc?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Vedanta Aluminium Buyback: Is It Worth Participating? - The Financial Express",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUFPMzhucVdRczJWR2lPbTJvakRzOEQ5bXVjMkppUzM0eWpvZDdDVDd2MDBpS1NwVmZXeTR3VFVYMFhnMUt4cmhkVGdnQ3RDVC0wSXlJWWZPMm5tcENSRjdReW9Lam5wQnhTOWpRX1FGNmNsZ3VNMmZPdFNoX1BkMERjeXVES2xSTWduT3VUcmdKaDNFRWRxOWoyV3pzTi1ESld2X0ZYQkFBQ29kTWlQX0ZtYWQwUdIBvAFBVV95cUxQQVJfQW1LWGlDX1ZKQkpKdjhldWlQVWhoVG9ITkhnYkZLcjd1ZXBRYm5fWVQ4dkxaWl85Y3AzUzY3bGxxc2dhTVgwX255cDhHM2hfY1AxX2xXbE1GVE1pMzY4R1pscXhsa0ZmYm1LbFFlOU9ZVlpiQ0dabUdQaFpzU2J5LTZIN2x6NEpiUDE0eTVXckRtZEVvVFZvMG9oN1VOZVFFUUVtbWIxWGhwbFlFbEpnSjJHMHE0U2M0cQ?oc=5",
           "published": "25 Dec 2026",
@@ -4206,16 +4262,6 @@
           "negative": false,
           "positive": false,
           "event": "buyback"
-        },
-        {
-          "title": "Vedanta Aluminium Metal Ltd. Share Price Today - Vedanta Aluminium Metal Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3RfUFdVWXdEd0I4UlEtSDZMY2RzdHJaR1dFeUVUZk9iWFpoSks3TEtCMW43eDBHNHpqeXlGVnd5TmZTVmQwR3FKMVJVWXFVWVNuY19HY2l3VmIxaS1wTGwyQjVUaVZZd0tjT2Jvc1gzSGZ3cUdqRVNicVd4SFljOGhuS2R3X2xMM1dXdDhEOA?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "CNBC TV18",
-          "negative": false,
-          "positive": false,
-          "event": null
         }
       ],
       "signals": [
@@ -4476,16 +4522,6 @@
           "event": null
         },
         {
-          "title": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcHMtX0JHUm1NUEx3VDVFVklMYmEyb09ZZ09ZQzJtMFhGbHFvejRsaUx6UHVvVXNzRXJhWkNkYnhkZWMtNGhlZUZ3RG12ZWNpTEdlSzRfa21aOW5zcnV5bUtmTFZOQ0tFRVFLZkNhdlVmbkhIaEhEYXZuNFM2S0R3MUlIODdJNXFPck9PWERVRWlKMk8wZG5YLXNzYXhHWEYzejVGYXdzS0h1V1BEOGd4TWtTWDdHMUZYdjc3Y2hYclpLM1NSXzRrSDNaQTFHZmplYUVpbEowR2NBb3FpYVNrZGNWY2xiOE45Y1dJdE9RZWtoX2JhR3oyNERiUXlGQdIBgwJBVV95cUxPUHVRLXpDMGwzRExyNmE2SUF5c0ZZWG1ySS05NkotekM1SDNDaUphNHRCS3lXd1QwZG9YWC1rTkhKS1lPWnZ5MzlZZmRjY3VGekw3VHU1eEc5enQ4Q2Vubkt0dzQ3X2pDaEFzY0pXbWtISWc3ZGhrb0l0UVJobE85Tkg1WUI4Vnl1UkZwS2o5eWFFN0wzdURwT3pRSldEVjdVRmQ5c1kzQ2tXUmZRUmUtd3BQZS1hVlJBR0ZQU0JCMXc4bjZHbWlNNEFLc2xDX0otMjljQkhxeDVnTUg4dEZ5ZGZyUlc5Y2FiR3NHcHRWTnJqN2R5QzBETktuRGM1Y0VxT09B?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Livemint",
-          "negative": false,
-          "positive": true,
-          "event": null
-        },
-        {
           "title": "Six Stocks To Buy Today, Dec 24: Titan Company, Physicswallah, Siemens, And More - NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2hmWGtOU3dGNGdrSGZsLTV5djFJYW9JTW85NDE0NHpYdi15d2UtRWJVV0V4cUN0cjlNOWhaVlRMeks5Z3RFVjZuQ2lhY3l4X1AwMjlaVUtEVm5YYjVXMk51TDBra0dxZHJocTlvUjRUQk80MmNtNDJOV1I3WDBpNnNKT0xYeUl1V0QzaFk2RnFDWGoyaUlieW85T0VhTHZXZHZBY0xISXhqLVlZclRYQXlyZHhrZ0gybjBR0gHDAUFVX3lxTE9sSmM4STYwZ29TOFBZajVJMFg1Qm41Wk5ncDJvbnpCSFRyaWtDS1BhaUpya0l4bnAtZkZKY05Ub2Fxa1dGTHJwdVJzVGdCbENKcnQ2RURhR3hWT1VOVTg2d2p4djY2bW95TThrZU5ILTFlVTZLSlVqY0pTVVVvWmFzMENaYnU0VDU1TUZSYWFkcVJzOVlfaDNXQ3ZOSmNpbHJGaDh0OGpUQVZIYlJOZlZJZEtMS2VwTklleTdUdjRQa1Y0TQ?oc=5",
           "published": "23 Dec 2026",
@@ -4493,6 +4529,16 @@
           "source": "NDTV Profit",
           "negative": false,
           "positive": false,
+          "event": null
+        },
+        {
+          "title": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcHMtX0JHUm1NUEx3VDVFVklMYmEyb09ZZ09ZQzJtMFhGbHFvejRsaUx6UHVvVXNzRXJhWkNkYnhkZWMtNGhlZUZ3RG12ZWNpTEdlSzRfa21aOW5zcnV5bUtmTFZOQ0tFRVFLZkNhdlVmbkhIaEhEYXZuNFM2S0R3MUlIODdJNXFPck9PWERVRWlKMk8wZG5YLXNzYXhHWEYzejVGYXdzS0h1V1BEOGd4TWtTWDdHMUZYdjc3Y2hYclpLM1NSXzRrSDNaQTFHZmplYUVpbEowR2NBb3FpYVNrZGNWY2xiOE45Y1dJdE9RZWtoX2JhR3oyNERiUXlGQdIBgwJBVV95cUxPUHVRLXpDMGwzRExyNmE2SUF5c0ZZWG1ySS05NkotekM1SDNDaUphNHRCS3lXd1QwZG9YWC1rTkhKS1lPWnZ5MzlZZmRjY3VGekw3VHU1eEc5enQ4Q2Vubkt0dzQ3X2pDaEFzY0pXbWtISWc3ZGhrb0l0UVJobE85Tkg1WUI4Vnl1UkZwS2o5eWFFN0wzdURwT3pRSldEVjdVRmQ5c1kzQ2tXUmZRUmUtd3BQZS1hVlJBR0ZQU0JCMXc4bjZHbWlNNEFLc2xDX0otMjljQkhxeDVnTUg4dEZ5ZGZyUlc5Y2FiR3NHcHRWTnJqN2R5QzBETktuRGM1Y0VxT09B?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Livemint",
+          "negative": false,
+          "positive": true,
           "event": null
         }
       ],
@@ -4569,7 +4615,7 @@
         "rev_yoy": 25.6,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 43.91518,
+        "pe": 43.52655,
         "pb": 3.4732103,
         "roe": 8.2,
         "de": 0.01,
@@ -4621,13 +4667,13 @@
           "event": null
         },
         {
-          "title": "ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS093MVBSOW1qbV8tU3lKSmFEblJwampfdl80N1VhV1l5dFprZXpPQXRzaEs1OGN2Q2xTa3NRT1E5dzhJU1R0WlhaVGtyZHVROXBUcjY4MFBGdjNqY3dIcm9SUllxeEVqQl8xYnM3Y0xPbFdBOXAydWJkbEczY0JDNUZ0UlMxNHJvYTFIZkV1SWl4clFBaVdYSmRQM0ZaaVJHYTVCYzFDWjB6ckdHNGo0UngxTEozaWN5REI3RkxDRnJzQmVBR3VfV0kzVEtULTNEbnp0TldfczM0TlUxNDJzdVg1Vmd4Z9IB6wFBVV95cUxPVWFzUEpJTW9fSTZyMWZuRW93TlBpOWw4ZUxxLUdQUjFzTzlDSDBjNHJSTmplS0JUZXluS0pUbUs5eFNDa01DaXpjbVdBT3ZLTVk3YUk0Q1FnRXZZN3pKaW5STXZ4WWQwWHVGdHpIYUpEd3BXTl9jQ0N5VkdLZW5tMFFPQkRoUUpXLUp3ZGhZbGtPZVREaTNuenJMclNVRE12SDRZWFZSdjA4N0ZRd1NpdU5aSTRHOUhHbG4taXNONE1sOUtfblZnNmR1c05vU2w4VFl2T1dXWGt6RHdiakNQZ3hSZTlFc0Y2WmFj?oc=5",
-          "published": "30 Nov 2026",
-          "date": "2026-11-30",
-          "source": "Moneycontrol.com",
+          "title": "ITC Hotels plans Hong Kong investor meeting on September 24 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2txVjllTlk1WE5kUWZvWTZGckg4NWN3d0hjTDJERGhTaUFxTWdIUTNiSkJIVjlJYk9MejUtU0l1YnpMMUU1WC01WnFfbXBFcHZKaWVQZzcwYjk4cVNGOG1FS3hZWHdUNzZvdElpZzZ1TWFzZ1d3enZONUgtMDQzbnVjZ1BoNXVBbFVsU25INEdfUnJDRjYyb2YxTVJpeTkzZFJFdXk2N1hkVUlZUDR3X0NIcU9rSzhBZ2l3UHZ3?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "scanx.trade",
           "negative": false,
-          "positive": true,
+          "positive": false,
           "event": null
         }
       ],
@@ -4730,6 +4776,16 @@
           "event": null
         },
         {
+          "title": "United Spirits NSE:UNITDSPR Trading Window Closure Q3 FY27 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFZQNlVlYldZWkktQ0ViV0w3dE9ISG54X3NmRHJSZE5lRFZDTkpLZHNHaHVPS0Q4ZUEzaTZHTV9lYVJ2SjI2ekJQazhMMXFjTFlfOUZfLVRTR1d1TzNRZEY1U0xPYzJTQnk4VlFpTUo0LUlYZ3lXZmRkdExHNzN5bnp5M3d0WGJCVlpxS25mci1kODE5cFNURm1yT0tnTGlnaXUwakM2clhjZmRHaFRYekRKdw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Kalkine India",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "United Spirits Shares Sink to Rs 1,263 After RCB Sale - Equitypandit",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW04WHl4bjRXSVN3dGV2bWpEaWE2RVpjTDFGVTRWczNDQWUwY3V1bGZUMWFyOXE2TEZydHEtTy05ei1lQlRxZTlDWnZ1bVZyOVhnYWxadHdfb2FSMXJZdHJjUVA3TENCWURnZks2bWNZMlZPcjF2U3RiLTlNcGR5Qk05UDRNQ2dnanc?oc=5",
           "published": "24 Dec 2026",
@@ -4745,16 +4801,6 @@
           "published": "23 Dec 2026",
           "date": "2026-12-23",
           "source": "TradingView",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "United Spirits RCB Sale: Company Completes \u20b916,600 Crore Deal as Investors Await Shareholder Payout Decision - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV1BDMGExdzBPcVVXOVNQUTJqN1pZWEVUVGVPV0hDNUJicXpPdEhfM3FQQlY3RXRoTjhUQnc2X0ZGMmpURklYT3FHZVVVVjhUNjFGQUNnS3ZndTFsT0hlbXZsTDFjYkJLREhHV2tDN1lRR1hhVXY3bzk2TkI5cVJkbVBuVjVuN0ljUzd4UXIzSXdMZjFCVFpYcDN6RUtCVzNNMS1RQXp1M1RfWDZLbHJuQlJ3d3RJdmJydGFSU2FEbzhOWVVBajhLY0dWTjk4WERrT19NejdENUFrZEk?oc=5",
-          "published": "18 Dec 2026",
-          "date": "2026-12-18",
-          "source": "Kotak Neo",
           "negative": false,
           "positive": false,
           "event": null
@@ -4842,10 +4888,10 @@
       "pnl": -67247.5,
       "pnl_pct": -26.25,
       "day_pct": -0.68,
-      "sma_fast": 109.82,
-      "sma_slow": 120.35,
-      "rsi": 39.2,
-      "ret_6m": -15.7,
+      "sma_fast": 109.44,
+      "sma_slow": 120.17,
+      "rsi": 39.3,
+      "ret_6m": -14.1,
       "trend": "down",
       "cross": null,
       "news": [
@@ -4963,7 +5009,7 @@
         "rev_yoy": 16.7,
         "profit_yoy": 22.9,
         "q_label": "Sep 2026",
-        "pe": 28.663422,
+        "pe": 27.580475,
         "pb": 3.4803536,
         "roe": 15.2,
         "de": 2.82,
@@ -4985,11 +5031,31 @@
       "cross": null,
       "news": [
         {
+          "title": "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODU5Y2xkN1gxcTZKUkw3RUVvVzFwQlFXcHBKZmlUa2lSbmpfVnlkc0JEWHZGdWZJX3hYdy1TRllhQXRCdVJBTTctUmYzV1lQRm4wSnEzdUhjbkl5dzRyRGVpRmt5ZlljY05DenZzdnJ3X2d1M2Z6MXZsOTJzVU83cnNn?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "CNBC TV18",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Compare Bajaj Finserv with - Equitymaster",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlUtV01EOFpjQjdVVmlHYUZWQnQ1Tm5jVU5fMHhNWklUS28xRFRrbm4td1ZzUXZvSGdBSVNYdEpkUnh5WU1kZC1DTHVzV1l4VXkxWGdXTFRsMkVybXNKSmJUY2JFb2JRbXFqODZOT1NfOHpub0dvSDVRTW1TYkFEUnI1ZjItNE8tSzBTMFpPTFVLc2w4VmNMMEZMSjBxQQ?oc=5",
           "published": "27 Dec 2026",
           "date": "2026-12-27",
           "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Bajaj Finserv BSE Top 10 Banks ETF (BANK10BETF) Share Price - Business Today",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHJGRmwtVUtndnJxUHU4ZXoyOWNmX24zV1BLeXZzbE80RGxSVU9TX0h2dXpEbUJCVnBBWk1zcDc0Y2xnVG01Mms2aFlmY3FZYmh4YWxRbi03N0s4LUtHYXVNeGMtX3d3N3FhckoyeWlPVUt1Qkl6RXFsZ2xUWW03Wk4yLWFaT3IwdFZnQ3BjSDh4d1NMUUJWbzVqcV96RTJERUE?oc=5",
+          "published": "24 Dec 2026",
+          "date": "2026-12-24",
+          "source": "Business Today",
           "negative": false,
           "positive": false,
           "event": null
@@ -5003,26 +5069,6 @@
           "negative": false,
           "positive": false,
           "event": null
-        },
-        {
-          "title": "Why analysts cutting Bajaj Finserv\u2019s price targets despite Q2 earnings beat? - BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPY3hXTzJwSWxKZTYxNjFPNHhpdnFRTlFwaWJaUHgwejVvbzkzbjRjT2F0NWNqRndCMDZ6dmhzRDBGVk02SmZOcUE1VlNaZk5mVkgwU09TTk9ST2tmV1ZjckRRSTItWDlGOGE4WHV2NEEtRDlWNy01VnRGM25lZWZGNDJTdHpTOEhIZ21vTlNZMmRCSjNPWXU0UGZHamRkV1hZR1BRRVpwdHMwMVptUEtqN21FaDhyWEFsVWg2c2ZtZkc2WGEwc2ktOUtLMlVHV1VEOTJZQW5xTC1wajhnWHBneGkzQTQ5SlRVYnRUc3VLSVRadllGb1dhQkZaSWtWd9IBhAJBVV95cUxNbk5IUVViRGQ5UjRGWkw5WWNzMVV2VHFUWlpPV1haUHVudzh6WDMzaUNGWWhPRjZkZGk1MncwNGdfX3Jfa0RuXzdQU2lNX3g1SjIxLU5vZlAwaHZLUms5aENoa0dESzh6YVBHSTZHaEJxRjB5djdDVkFpbHFwU0trdUR3Q2d4SmlDZkdjQmFCSlM4ck9BNFJTLUY0T0RQeFRZS3FUR3hGS2RuM3A4QXpXcVo3MnR3VnJYdjg1V1VjRHZWdDdROGF0WW5fTS1xX0NIRWZmYkhXd21TdzhTdzZtQ0Q4YkpBNnViS3VtZjAzQUd6VVZtTWpHcC1yaXdGRVd6eFN5NA?oc=5",
-          "published": "04 Nov 2026",
-          "date": "2026-11-04",
-          "source": "BusinessLine",
-          "negative": false,
-          "positive": false,
-          "event": "earnings"
-        },
-        {
-          "title": "P/E at 26.66 vs Industry's 20.21: What the Data Shows for Bajaj Finserv Ltd - MarketsMojo",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdHZIWHRlaVhyd1l2MC1YUTBCdG1UWTRWZmZPRVNKaW1IUGpDWEplS1NYSkRaaHRJZnlfUHFVazltMWZ6elVnaWRLTU1YUE1Gd3BMMk9rNGRTQVpTa3drdlFUWlQxTVBvN1VVRDZxNG9WYTVySTYydFhhaHJPNEdWeFNKaVpXX2cwX0ZDQzlaYU5raGFhSDhhWVVsZl9lMmdhT2M3bURka2ZMbHNiNUgtMnlOUmdPcDJZWXp5WWVCLUJ0RGFOSmwxanFHV0tZTXZKODVZLUJzYjNYSnFoRWNwQzRPRjgwT3dDaVE?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "MarketsMojo",
-          "negative": false,
-          "positive": false,
-          "event": null
         }
       ],
       "signals": [
@@ -5030,11 +5076,6 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 04 Feb 2027"
-        },
-        {
-          "type": "corp_event",
-          "level": "info",
-          "text": "Announcement: earnings"
         },
         {
           "type": "no_thesis",
@@ -5125,8 +5166,8 @@
         {
           "title": "Tata Motors PV Q2FY27: JLR wholesales up 25%, UVC domestic sales surge - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEdyLUE4Qlpic0o0R2VBajBLdE1FUWdiWVZyUWRyQ1lwem5Tay1TRzhuQjUxUVRIN0lHQm1Yd2NlbVM5NEc3TGR1Q0hyY3c5OEExdC1MTS04QnVUUEhpVXJWdE9sQnVBcWphZWN5bkN5SzVBZFhnVHpOM2QxZFRkejFpWjlSVHpOUWRtaUMwaEhJNVNmTHc1ZXQyM0ZqeExpenhKMm52b0ZoaDFSbjZjWHZ4VUJKMWJ6X3pr?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
+          "published": "01 Jan 1970",
+          "date": "1970-01-01",
           "source": "scanx.trade",
           "negative": false,
           "positive": true,
@@ -5283,16 +5324,6 @@
           "event": null
         },
         {
-          "title": "Hindalco Industries Share Price Target: Should You Buy, Sell or Hold This Aditya Birla Stock? - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVJZeTJwQnBfZ29GY3h6SHFSclhwdWdZZkFrVmMwWkt2RWVVWDRBLV94ZFU4T3VhWEFlTU1za3NYQUlpSzk2dmhEU196LVhnV3RDNkJyTjB2dDhGNHZwMDJiTm1oSmFoNms0T05xc2dGQ0hhdFdSUE0wNFFRMEd6Zmo3SXduZ3B4eTBaLVI0S0czSDRk?oc=5",
-          "published": "16 Jul 2026",
-          "date": "2026-07-16",
-          "source": "Kotak Neo",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Stocks to Watch for December 17: Hindalco Industries, Sudeep Pharma, Maruti Suzuki, Unichem Lab and more - CNBC TV18",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR3VVTXB6aFozeU42QmNvak5IalhfSGh6N3dQWW9NRXBOQV9rQ2o2dW9oTU5qbnlrcGgzNzBHRDV0RTI3UWF1LUttVTZaU0YzaERRQzQ2cTJBS3BNMlRvSW80SmpyaDlOMHNTYm9vZzdEYTE4cUNPeVBfdGpMUThtOVdab2g2Rm9qdGJHY1FkUEk5ejRfN3hFTUxEQVU4cjZMZzlTVkRES2lwRDlaWk9hQ0d2YzYyNkRvVHphZllzMVpzbEwtbkw5X2g1UW5mcmFNdVczbDlfZmFnOWt6UFdOUzlHV0hYTEtnU3hJ0gHwAUFVX3lxTE5mWUhuRUtJM2UtOXltVmZTaENDNGxZNHVscmp1MnF1OUlyRVNWYjhpMi0wRXVkcVJXU3ZTVUJSUE1hQWNucFN5ZG1NOTdmQ1k4QUVHREZNd0gzWW5iTzZ4dko1dXdYYnJEM0d3ek4zNW5QLURTSmZ3OUZDTzlyU0I4WkppdGFpeVk2ejN0UjY5ZTFYLXZtQWdjQ3lOZGhQbDVPRS1jVEhSYTNzckllbVZST0thMUZUTkRVb3laQTN6cmxNWGNIaGxZaGNxZzdXUDBIMjVOdUlhT19ldFBiN0dBcFBkZHpxR2U5bWpBMUdQUg?oc=5",
           "published": "17 Dec 2026",
@@ -5300,6 +5331,16 @@
           "source": "CNBC TV18",
           "negative": false,
           "positive": false,
+          "event": null
+        },
+        {
+          "title": "Hindalco Q2 FY2026-27 Results: Net Profit Rises To \u20b97,533 Crore - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnBIYzZrN1pteTZ6bXQ1ZHE4VXdRQkV0M0hqaFFwQlFpZTJVX3pLTTNZMDlaOERyZ3lTVHpTVFFhRDNzeGNWcG4yMi1naS1MOFZuM2JxSUlqVDhnSlFtWVNsSHphRjdzVlZMTmNDYnZqVXctZG9LVXRsTG1JampJQzFKcEUxQQ?oc=5",
+          "published": "06 Nov 2026",
+          "date": "2026-11-06",
+          "source": "Kotak Neo",
+          "negative": false,
+          "positive": true,
           "event": null
         },
         {
@@ -5697,21 +5738,21 @@
       "cross": null,
       "news": [
         {
-          "title": "Dr Reddys Laboratories Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NFZnYXdLYzlsNHJnS3cyalhrMVZjYk1FQWFXWmNuQmhQRkVnMDFYWWlZQm83aXg4TDdwcHdQN2U4QUVKbkpGc0ljb3dIZTN3TklHWG9Xbl9iRWQ3dzZfdjdiOGVpaGFXNTV5ci1INFBjUQ?oc=5",
-          "published": "21 Dec 2026",
-          "date": "2026-12-21",
-          "source": "NDTV Profit",
+          "title": "RDY: SEC Form 6-K filed by Dr. Reddy's Laboratories Ltd - Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWVvc29hWkNUWE80dVRjelRNNDFuZlBDeV9OTW8wTHgwem9LNWtCRllxazhXVWdadzlqTUZfT05OOExvdTR3bVdCazZKQWlVeFZxSkFaNnpMYlRUUGhscUZ1Q183QTBoVjVjRENPdVdyblk1MTdhZ3VsazN5WFV4TUprRGYwbm9jbGVja0FUaUw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Quantisnow",
           "negative": false,
           "positive": false,
           "event": null
         },
         {
-          "title": "P/E at 39.7 vs Industry's 43.6: What the Data Shows for Dr Reddys Laboratories Ltd - MarketsMojo",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZHJOUmlMcVp3eENfSnhfeVRLdTFYLU5RZ2c4dlpxeXNZQ2h3ckFNUDgyRlhERVJSZnFBdjF1ZkJaWEJxVmlrM3RZQ1d0a0RTY3RLVVBFQmNydFVWR3g3aWVQNV9XSGxYTzVBQUxycXZxZ2JVWVFVU3BqTWNYd1RmNDZxYVA1YXphSF8xa01pYnM3dng0N0QwaTRjZkE5QzVSdUM5QzBXQkU1X05EM2pyN2JVZEgyWGZSaVkyWDczYndRcWlJdUhqcVR4dUdMNVVPS3ZYZFg4bw?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "MarketsMojo",
+          "title": "Dr Reddys Laboratories Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NFZnYXdLYzlsNHJnS3cyalhrMVZjYk1FQWFXWmNuQmhQRkVnMDFYWWlZQm83aXg4TDdwcHdQN2U4QUVKbkpGc0ljb3dIZTN3TklHWG9Xbl9iRWQ3dzZfdjdiOGVpaGFXNTV5ci1INFBjUQ?oc=5",
+          "published": "21 Dec 2026",
+          "date": "2026-12-21",
+          "source": "NDTV Profit",
           "negative": false,
           "positive": false,
           "event": null
@@ -5727,11 +5768,11 @@
           "event": null
         },
         {
-          "title": "Compare with Dr. Reddys - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejEyZFBKc2VZU25haUVEcVhoRlRhVXd5ZldGZzEzV0FIcXV0NS1pdkJpZndCZjhkOVVZeXBmTnQzY3JkSnpDU0FJYWYybUFYV2NsRUtLWFY1Qk02N25KbDEyRGU1Z2V6a1B1Mkd2ZmlMOG4yOVE1ZWlNYUxGcE5LZWNHOHdVTXdkRURFRFVKU1d4Qmh2M3lhTmJwUkQyOXFi?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "Equitymaster",
+          "title": "P/E at 39.7 vs Industry's 43.6: What the Data Shows for Dr Reddys Laboratories Ltd - MarketsMojo",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZHJOUmlMcVp3eENfSnhfeVRLdTFYLU5RZ2c4dlpxeXNZQ2h3ckFNUDgyRlhERVJSZnFBdjF1ZkJaWEJxVmlrM3RZQ1d0a0RTY3RLVVBFQmNydFVWR3g3aWVQNV9XSGxYTzVBQUxycXZxZ2JVWVFVU3BqTWNYd1RmNDZxYVA1YXphSF8xa01pYnM3dng0N0QwaTRjZkE5QzVSdUM5QzBXQkU1X05EM2pyN2JVZEgyWGZSaVkyWDczYndRcWlJdUhqcVR4dUdMNVVPS3ZYZFg4bw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "MarketsMojo",
           "negative": false,
           "positive": false,
           "event": null
@@ -5805,7 +5846,7 @@
         "rev_yoy": null,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 13.538012,
+        "pe": 14.202454,
         "pb": 0.4916431,
         "roe": null,
         "de": 0.15,
@@ -5941,16 +5982,6 @@
           "event": null
         },
         {
-          "title": "South Indian Bank SOUTHBANK ESOS Share Allotment Dec 2026 - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaTNNLThkVW03SVhoVWJnQk1WTzBTeHFiMEgzMlNOemtnMEdhYjc4bnJkNWRWeWljc2dlenVlbjg4UEt6ZjhlcEZnS0Nvb0phd0NWcGQ4RkhmZnZkMnVVLUg3LUFOdmI5WnFJcXNDUERXYnlqVERhRGxFLUZ6V3pidHIydGE5NWx2cXZGZjVUdktkMzNnS3VqemFnVmtZNGJNM29DSk11dFNqNWxFcFpfSWdSRGpNRFIyRmNVUERZM2ZVaU0?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Kalkine India",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "What South Indian Bank Shareholders Got Right - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNKdFBxSkYtVzU1bHo4djVWaXRmQ1doT2lVV0lhSXJZbVJmaTZ4WDZXYkJ0cXlOLVZ2RUtjeV9GY3VwRmxtRmxjcTNhRERmcFhvQmhJZ3BYVkJacEdNSHh2Yk5WTUNYMDJGWVJuYVpyTFh1QkNPdkNsb3cyejVWeVlhUlZaREJaTk5FR2FUUHdNNGN1N2JDMDJCUENkajhJ?oc=5",
           "published": "09 Dec 2026",
@@ -5959,6 +5990,16 @@
           "negative": false,
           "positive": false,
           "event": null
+        },
+        {
+          "title": "South Indian Bank Shares in Focus After RBI Allows SBI Mutual Fund to Acquire Up to 9.99% Stake; Check Key Details - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkZBMEhETjZUUHN3TzZ4Zjk4Mlh2S01ZWl96M2tjRnRlbUFlWEJzZ3gtVi1Eb3NaN3JfQTc3VzgxYTFWa0xPWU9Ba1NIcURwSUxBSjBCYjd1SF9QSlI4MklrMnV4bmg0RThjRnlDYUlyUGtFenRjTmJNWnVMbFE0azRXY1hCSmhrUlZlX1hidGpZaXhJ?oc=5",
+          "published": "25 Nov 2026",
+          "date": "2026-11-25",
+          "source": "Kotak Neo",
+          "negative": false,
+          "positive": false,
+          "event": "stake"
         }
       ],
       "signals": [
@@ -5966,6 +6007,11 @@
           "type": "issue_watch",
           "level": "warn",
           "text": "Possible company/scope issue in recent news \u2014 read before deciding"
+        },
+        {
+          "type": "corp_event",
+          "level": "info",
+          "text": "Announcement: stake"
         },
         {
           "type": "no_thesis",
@@ -6155,11 +6201,21 @@
           "event": null
         },
         {
-          "title": "Compare with JPT SECUR - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDhGdFlTaTVSV1Z1MEtrWVd0VU9PZHlNVHBrYWdneklfTUVjSzBmcHlLTGVUVS1qTWkwbUpGY2ZtZ2VUZkZ0M1lnOHB1dlcxSVc4ZlFKM2NWb056SjZFS2dxdm5meTNoVldqRl9VVm8xbFc4X3FnQVZkRVliRkhmaUhjQ1NkVkJ6MHVIMzNSN0d6WmktcGdjeTQwemxVMVJiY2RZUA?oc=5",
+          "title": "Compare with - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnF2Y2t5ajlXdTZOSjlha19JeUtkV3k1RVljZjNHVlpEVHU4YlJib0pIbGhNc09xRzZlbXJpajBSYzhMWklxMnloZEhWV1NlX2NNX1NjTWhOMFQwZXdEdEhGWHV5T3FXYlBvUVNoRlQtS1ZGWHFoLXZNc19WSmxRYmg3aTV3dldEbVlMbi1RZTFJQVhCWi1Td19mQnExMVRRTFA3anNaN00?oc=5",
           "published": "28 Dec 2026",
           "date": "2026-12-28",
           "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Weekly Recap: JIOFIN Jio Credit deal cleared by CCI and adds Rs 100 crore to reinsurer - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWE9ld3pjdDVtaXI3Z21YTFRJbndSOUpKbXFyQ1hyZUFlWmlLV0htQjVnYW9LWF9Ba3lReUFvdnZ2azhTUlFUaXBQR3lnZWFaQW90bVVyMzlfaFo2YjRKZ2NJb2JiR1c1SU4ySU9XY2RnR2VlY0tac3doUUxOSXVXVjNTc25ydVBIZWlMLTdPWE8yWFc0SHozYkg4NzhJYmxQSDhsa3JIdDZfUHpuVU1EaDdHTTI3U3FkSk9DVmhZMDEtVmM3Q1ZHMUNDOTUweVJvX0VkWUpGdjZPbVlTM2FHVg?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "TradingView",
           "negative": false,
           "positive": false,
           "event": null
@@ -6172,16 +6228,6 @@
           "source": "MarketsMojo",
           "negative": false,
           "positive": true,
-          "event": null
-        },
-        {
-          "title": "Weekly Recap: JIOFIN Jio Credit deal cleared by CCI and adds Rs 100 crore to reinsurer - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWE9ld3pjdDVtaXI3Z21YTFRJbndSOUpKbXFyQ1hyZUFlWmlLV0htQjVnYW9LWF9Ba3lReUFvdnZ2azhTUlFUaXBQR3lnZWFaQW90bVVyMzlfaFo2YjRKZ2NJb2JiR1c1SU4ySU9XY2RnR2VlY0tac3doUUxOSXVXVjNTc25ydVBIZWlMLTdPWE8yWFc0SHozYkg4NzhJYmxQSDhsa3JIdDZfUHpuVU1EaDdHTTI3U3FkSk9DVmhZMDEtVmM3Q1ZHMUNDOTUweVJvX0VkWUpGdjZPbVlTM2FHVg?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "TradingView",
-          "negative": false,
-          "positive": false,
           "event": null
         }
       ],
@@ -6578,21 +6624,21 @@
           "event": null
         },
         {
-          "title": "Larsen & Toubro to acquire full ownership of power boiler and turbine JV firms for \u20b9662 crore - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd2JHTjJ4a3RCSEVxLVZPUlRNaGQyUUhXTG12LW5MM1YzM1BIRmxjQ01zR1JtYnFROFdLLXN4OUdWMmhRUTRITnRhMm9jdkQteXJTU0huSXpJVi04LVRqX2txSUZiT0VFdzFoSGJQRjhUc2dwMVFYMHJaRVEzd1BpSHdoOVhOblhsS2g5RTZzNkhFa2E2eWFWS0NaVElDS2VmS001d0VKZ0U2T0pWTDdlN2trQkN4ZTFzeVN2TXhadTM0V09nYjlhWVhDSDRBQVRGSjhEaWFta0RfNHNxY1Fkd2NxbkVIekRxOWpmd2530gHzAUFVX3lxTE1qWnVUWEdoMmZyNXFaN3B6MTFNY2Rrci1DVnBObjkyNUlpeGZrd0RTOEhla2ZWLVlVZnU5YUprM1ppQTFVcE5MUk1nMk1FcXdnUDdiLW93V2ZCaXJfU2VEeV9fV1otd2Fqc1dsbGp0bnNsTVEyUDl2ODBXVnlnQnJCT1p4SndlSjQxUzlCV1lwV2pZOVFVbk1Qa2RRVHlCUWFFS2d4WWRxd1Y0T29RTHJSNmJiUW4tNGZjOHhtdTFDak85ell6UWM0aGdNeVZrT2RURHpVNk9qclhSZHVoUnA5dHliWUplVHVXUjluOGJhS3Flbw?oc=5",
-          "published": "22 Dec 2026",
-          "date": "2026-12-22",
-          "source": "CNBC TV18",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Buy Larsen and toubro Finance; target of Rs 370: ICICI Securities - Moneycontrol.com",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEgzdnZXaWpTMmNMY1JQeFIzdk5BV2JyU3NqNXF6b3c1c3V6YlhYaFE3UzZRMWFGclE1S3BYWElpYzVIWXdUVnZkdi12M0R0LVNOMmlPMlB6clMyaE5LMWZpU2FYbmFmVGFKZ2dpN0U0NjBBaG9xdVVFc2V2b2paT0I3OW9FMngzYVpuSFNZSU9BRm83eVJ1WXNFazBkcG8zckEybkZUWExaQW9xTFRzZFRIVXFvLVJBYkJNVGprMTIybnBqQ0J3aU1Pc9IB0AFBVV95cUxPWGpjMHZ4amJ2UENFUFdWU0tLX0tvVTAwRHJLYi0xZndSUHdDYTRfTFlWYTdsSEFNVmpxdDNKUFZiS21PeVVKREwtTzN3TUZPbmFRLWVYaC1IT25IMmkxU1diS3B5ZGJGNS1wcXBUTTBDUnBuSVh6cDU4STJXRDJQTjRRY0ZNTVVaekg0UTZZQVk1bEJvMEtKTEl0S1h5ME1WNmpOMnhySUJwT1d5MmpHSHJpTkNtSTBKd2V1UmNmMEFRNS01NHY0cWZqR1dGLXRn?oc=5",
           "published": "17 Dec 2026",
           "date": "2026-12-17",
           "source": "Moneycontrol.com",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Larsen & Toubro to acquire full ownership of power boiler and turbine JV firms for \u20b9662 crore - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd2JHTjJ4a3RCSEVxLVZPUlRNaGQyUUhXTG12LW5MM1YzM1BIRmxjQ01zR1JtYnFROFdLLXN4OUdWMmhRUTRITnRhMm9jdkQteXJTU0huSXpJVi04LVRqX2txSUZiT0VFdzFoSGJQRjhUc2dwMVFYMHJaRVEzd1BpSHdoOVhOblhsS2g5RTZzNkhFa2E2eWFWS0NaVElDS2VmS001d0VKZ0U2T0pWTDdlN2trQkN4ZTFzeVN2TXhadTM0V09nYjlhWVhDSDRBQVRGSjhEaWFta0RfNHNxY1Fkd2NxbkVIekRxOWpmd2530gHzAUFVX3lxTE1qWnVUWEdoMmZyNXFaN3B6MTFNY2Rrci1DVnBObjkyNUlpeGZrd0RTOEhla2ZWLVlVZnU5YUprM1ppQTFVcE5MUk1nMk1FcXdnUDdiLW93V2ZCaXJfU2VEeV9fV1otd2Fqc1dsbGp0bnNsTVEyUDl2ODBXVnlnQnJCT1p4SndlSjQxUzlCV1lwV2pZOVFVbk1Qa2RRVHlCUWFFS2d4WWRxd1Y0T29RTHJSNmJiUW4tNGZjOHhtdTFDak85ell6UWM0aGdNeVZrT2RURHpVNk9qclhSZHVoUnA5dHliWUplVHVXUjluOGJhS3Flbw?oc=5",
+          "published": "22 Dec 2026",
+          "date": "2026-12-22",
+          "source": "CNBC TV18",
           "negative": false,
           "positive": false,
           "event": null
@@ -6687,7 +6733,7 @@
         "pb": 7.578816,
         "roe": 45.6,
         "de": 0.1,
-        "mcap": null,
+        "mcap": 9017721094144.0,
         "wk_high": 3350.0,
         "wk_low": 1976.8,
         "div_yield": 1.94
@@ -6704,6 +6750,16 @@
       "trend": "up",
       "cross": null,
       "news": [
+        {
+          "title": "Tata Consultancy Services rallies Monday, underperforms market - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmk3YlBOMzZqTEFyelp2dEFPWUpDeW43TTA4LTJVWW5ZX1dBME1rMXpGLVUxa2htdXNPbzBQY21kbGVuZTdCTVRkbk5Gel9oa1FWMTJDNWt0YkN4LWd2SVMxMXB3TndqWV9lZWZTandiNnUybVVpdUFMRnN4MExfYWJlQlMwM2JScU1yTGlZOUpIMGdYZkxpMjRQQi1iS3ZmcGhMbnhPZzZWYnBIVGtfaV84dk5ZX1RY?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "MarketWatch",
+          "negative": false,
+          "positive": true,
+          "event": null
+        },
         {
           "title": "Tata Consultancy Services Limited Market Cap \u2013 NSE:TCS - TradingView",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4SS1TZ0RXdWdWUGtBcE1qNlZnZlhFd0xKOUpkRzBiZDR3WHVjSXBNSEYzWGR5YUpxNVBGTFI2X2ZFZ20wTkZ1dkJsTUlGd0JpQXh4c0JpcV9Uc1lyaWJ0RGR5SnNmV1AxbWtJbWJ5TmpZX1hU?oc=5",
@@ -6725,24 +6781,14 @@
           "event": "q3 results"
         },
         {
-          "title": "Tata Consultancy Services Ltd \u2013 Share Price, Fundamentals & Ratios - Multibagg AI",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41WGU2UXB6aFhLUDU1d3ZsRTBuRWVSbkNFcFF3c196WmJWM1pCUkpoNFRXa2I0NUctbUN4OV9tajFlbmZGcVI3bkJSdHVPdWY5c2FsdzZadFlZeHVxYnlZOHROenVjYktBSExXNW9iY2k0ZHREYVlDR1hyZw?oc=5",
-          "published": "18 Dec 2026",
-          "date": "2026-12-18",
-          "source": "Multibagg AI",
+          "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTkMyVnkyc2RsZ3JJMktHc1R3ZGplc2FaOVlUeURjTHpqTzNPX191TTV6M0twa0N1bkNoN3FIT3VuQWwxZ3RCbmU2eWRfeDk3d09UV1Bwci01SFpsSFN1dWMxY21GQ1lxTjVyOVNCSHVaRndGd2g1SXFKdlpYQkhwcjdWVHFqbDVJZlNqOHZ3VVNHYmc3ZlVvR1pCTXZXZVBLRGxkRWdPM3VJXzFhY1BQZTNHN2x4T3hQaDhnVnh6S1hiNEZVSVh2OW55Rmd1d0xESXQ1YmN5UTBMbXBvVEhyaGVuRVl5N3FsQXlreEIwOTQ0X05BVzE2OHBfUzlJOWczT3VEVEEyZWxqX0JpYTU0WG1xNU8?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "The Economic Times",
           "negative": false,
           "positive": false,
-          "event": null
-        },
-        {
-          "title": "Tata Consultancy Services slips Thursday, outperforms competitors - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVBaNWV2STYwOVlJeVJOb0VKNklSeWNGdzJ3Q0xlNG96eVptZTdlWHhCelRvTUV2NEpub2JSZ3dHU2RJS29iMmdiQ1FZSllxY1JrZUluYmNHU3B6bnRXQkhlMDJBYXZhUjJNY1hTSFcxMmFBeGZhLVFTNG1xMVhka0VMNjVyQWY1WWZjN3VZYUN4Tk0zUzEtSVVZOTVQdUE2OGlleTlBVjk4dldnaFFuOHljVEVPbk5wa194RA?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "MarketWatch",
-          "negative": false,
-          "positive": true,
-          "event": null
+          "event": "dividend"
         }
       ],
       "signals": [
@@ -6754,7 +6800,7 @@
         {
           "type": "corp_event",
           "level": "info",
-          "text": "Announcement: q3 results"
+          "text": "Announcement: dividend, q3 results"
         },
         {
           "type": "no_thesis",
@@ -6840,6 +6886,16 @@
       "cross": null,
       "news": [
         {
+          "title": "SBI Life Insurance gets \u20b915.79 lakh tax demand for FY23 ineligible ITC - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmluQWwxOHVETFd5dWthV213WEdCY3V2eUdLOHFxTXpvdE5fS0VFdkJJY1paakxtcWwtb1JldkI4WVpqZWQ4QVNOX2RybnBNRmwzVDBpQXozb0pvMlN6VkRGOGYxNkpNOTdrNzBCbm9iUnZtSW9RSm5TeHNTUHkwb2tHUC10ZmpjQnpwS2U0VlU3c244cDlDbkltQ2toRWFKdXl5ZkVja3V5Wm1HOHdHUy1pLXJKczhVU3NQUWZPWQ?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "scanx.trade",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "SBI Life Insurance Sees Sharp Open Interest Surge Amidst Weak Price Momentum - MarketsMojo",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVW1kVTNiR2M2eUwyWGZ1NUd4cFFXWElZLV8yT0F1WjBDWjRGTjktMWY2U0JaemF4eGZmSTlHOGJsbzRsMUZfdWdMOF9uLVFITzNiSGJJdDFSMUE3WDI3LTFJd0d5NHc0RHdmSkIycklpczYtb2hkX28yb29BVGowdzVGdHVjWlpWNlR2cEJFb3A4Y1ZzTDJaWm1mSzBvbk1IbE9KM0UwcENhMGVmQWVWQlBveTVOZnNqNVoxM3k0a01kWWdQUXlzS2I1VnVTTjQ?oc=5",
           "published": "28 Dec 2026",
@@ -6860,21 +6916,11 @@
           "event": null
         },
         {
-          "title": "SBI Life Insurance H1 FY27 Results: Profit Rises 17% To \u20b91,270 Crore As Premium Income Grows By 13% - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObTRBeldmNmVWZTNPYkp3c3NyVzdmS25qbVA0bncyVjBwdF9IZWtwdHhHSFJxQnRGMTI5cFotbzc2T2FqMF94T25FeFNLUXpsRzlzb21GTXNrWlZnWDFUS1pFQkZZd0poRDNmZUxfZE5kYzF5REExc3BMdUphMXMwU2hlOW15WFpZR0Rnb3cxT1ZoWDJZYWdpdw?oc=5",
-          "published": "27 Oct 2026",
-          "date": "2026-10-27",
-          "source": "Kotak Neo",
-          "negative": false,
-          "positive": true,
-          "event": null
-        },
-        {
-          "title": "Stock to buy today: SBI Life Insurance (\u20b91,820) - BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZTVMejFsTWc2ck9ERmZXZGtaZGdCWV9EeGZKaEJuQzdRUnhvaUdqa1k4SVVyLUtHTUdwZ3Y1QmZnVXdILUdhSVZRZHFTMU4xMnUtQjBMRGJ3UTNCZUZBeW9SbWFMNGNXWHRjNXJkNjUwMmdYdmY4VFUxbGVQaHBNREw0NXBmSndBUHd0eDhoXy1LbGFKcldmVFlBVTdRZ193UDkzaVNQMW5xaW1HLWNmSVluQjlUNElWVzFNQUphLTFCdkpqNEHSAcwBQVVfeXFMT3NLb0FYb0ZPbVhJdl9NcjJsemFsWGdsbW54QUZCQVNzRENoWUxpVEU3SmdSV21qLTh4Wloxd2xnTmxqM090cEY3QzFQRk9jTGlpUWVmLWFLSnE3RFY3OHJRcDk0SThiSFhlU0RIbjFTV1JBLUFrOVJZSzRaUWIxWXdBS0xSYmROZzRjRGl3V3ZDNFcyeVBzeURna2RDb3pHQWdnYllUbDNuM0lKQkFHdDlUZ1diZm1ORmNHbUdNbHhVSUF6MVpaODd6a3RV?oc=5",
-          "published": "13 Nov 2026",
-          "date": "2026-11-13",
-          "source": "BusinessLine",
+          "title": "SBI Life Insurance GST Demand Order Rs 2.36 Crore FY23 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeFM1YWtHcmhDSkdYRF9WX1ByVGo4S0twVG9nS29ibVNqa3ZoSFNqSEJkQUFuZzNfVVBpVzZiSk5jTnFEVlpKZkVIT1dSS2l5bzhwWkxWS0hnZkxUZThNQUxvckVGaTdrbWE5OVJDcDNaY0szNjhBSUtrX3RWOU9QZjB6RFVxVk5IWnZnVU9RclFjcy1NbmFIOHBXaE9wa18ybnVPRWs4dVU5UzdhaVFCYm1KSkE2Ym1ZcWhEN3ZsaG9zTkx3WmdCTHpvcw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Kalkine India",
           "negative": false,
           "positive": false,
           "event": null
@@ -7110,6 +7156,16 @@
           "event": null
         },
         {
+          "title": "Stocks to Watch Today: Yes Bank, Bank of India, Axis Bank, Bharat Forge, Reliance Industries and More on 28 December 2026 - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52aVd6Um9IYlpoMTNUQURIZWg3TG5PN2cyM0Rvb1hMdklXV0FMQ09iZ280S09mb0RQTjFYSzJleDFGUnFXX25wYWljMXBkbGQxb0tldnJKNW54WTdWeTVkMDJsOXFXbEZpX1d6NWh1VzBJZw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Kotak Neo",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com",
           "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQVRsMjhnTVpodjhkNzdVVkdlWk1vLVZqYVdhd0ZOWG5neUpHUGQ5bmJxdWo3T3ZoUENtT2ktdFBLaUJfM0hMZWtXbFlqX2FmOWd2ZE9kUEJFSlhUcU04UVRjX3gzN0VnVUVSRDN6UG9EZ3ZGU3lkNlNYaEhaWWtrTmVSMmxyN1hGR193ZDNwZ3RNWE0tVzFja2haU09OSHVFSFBCRFJ5bk1pNXlPbHU1NVBkbmJ1b3BSVU91S05kaTBXSERhenFCbnQ5VWpuSzlEZ3ZLWGhhR3lWVmkzQmJkRFhsOVk1aFNDbU50RDd0QWJ6WnFjbXM5WFZTTkZsU01kdTdkbDFZM0s1YS02Wl9qUTFGZzZIazhfcDN3SUJZX1dQcGpTUGhRVVNMZ01pUWFx0gG2AkFVX3lxTE9mc0E3V2tiR3EwWTNMTTBaSjFSaFQ5WWZoTTZzWGN1SU51WVl4ZVNxY3BvWlVnU2pfT3BHZi0xX1h3R292bUUzZmNYcG9FbzdIcVo1VWVsNE1LdFZIMy00SXFSN3FKbDBYczR5Nm43NWdoVWpmWHp3YklCbzZSWnk4N0JtZmVRTWtxbEhRcVI3QllzWlhSQjNyVHJqOU1Qa0xxdU8wUjFIRk9BazV0RW1XMGRId1NzdXlwSG11WGxrNG83cG5lM0hFcFdNOUpfSUN6Q085Wm41ZzRkdG9Dd2UwNzRTLURNakx0WjZqZjVrUnA0NjJ1VnBkelRTR2FNTklmUHJ5VDA1RzhPeS16c1Vkc0ttWHNWdFdNeWE1QlF6RHVpQ1M1SkViZE5oclRZLWgxX1gxSWc?oc=5",
           "published": "28 Dec 2026",
@@ -7118,16 +7174,6 @@
           "negative": false,
           "positive": false,
           "event": null
-        },
-        {
-          "title": "Yes Bank Shares Jump Around 7% as 30 December Board Meeting and Potential SMFG Stake Increase Draw Attention - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeHpBdmM2Mk9pdXhXdTgzTHpFQVdKVDJMSDlUOXBqNExrSEhTRTNCYU5vUXptcVlTeEJxd3hSTy1ZTzNVbFlhaXNUM1QtQnY5aFZhRGRjMmF5VldnYkVWb3BIVzN5ZTRjeHNCRjdVSC11SUEyX1ZWRFg5RnVaOVJkQUxmZ21icVJEalZwLVJXUlYydmI0bjA3bG1JLWtENlU0WGpEaG90VVNxd2kwSEpTVzVseXE3NEtXM3VCcmxJMF80MzQ0M1hfR2pTcEhvVGpJc1p3TEgtbGNjWnFjZm55WXAzb0twMWtI?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Kotak Neo",
-          "negative": false,
-          "positive": false,
-          "event": "board meeting"
         },
         {
           "title": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI - Best stock to buy amid hackers strike? - Livemint",
@@ -7145,11 +7191,6 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 04 Feb 2027"
-        },
-        {
-          "type": "corp_event",
-          "level": "info",
-          "text": "Announcement: board meeting"
         },
         {
           "type": "no_thesis",
@@ -7222,7 +7263,7 @@
         "rev_yoy": 15.6,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 29.06461,
+        "pe": 29.205427,
         "pb": 5.399692,
         "roe": 19.2,
         "de": 0.07,
@@ -7264,23 +7305,23 @@
           "event": null
         },
         {
-          "title": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcHMtX0JHUm1NUEx3VDVFVklMYmEyb09ZZ09ZQzJtMFhGbHFvejRsaUx6UHVvVXNzRXJhWkNkYnhkZWMtNGhlZUZ3RG12ZWNpTEdlSzRfa21aOW5zcnV5bUtmTFZOQ0tFRVFLZkNhdlVmbkhIaEhEYXZuNFM2S0R3MUlIODdJNXFPck9PWERVRWlKMk8wZG5YLXNzYXhHWEYzejVGYXdzS0h1V1BEOGd4TWtTWDdHMUZYdjc3Y2hYclpLM1NSXzRrSDNaQTFHZmplYUVpbEowR2NBb3FpYVNrZGNWY2xiOE45Y1dJdE9RZWtoX2JhR3oyNERiUXlGQdIBgwJBVV95cUxPUHVRLXpDMGwzRExyNmE2SUF5c0ZZWG1ySS05NkotekM1SDNDaUphNHRCS3lXd1QwZG9YWC1rTkhKS1lPWnZ5MzlZZmRjY3VGekw3VHU1eEc5enQ4Q2Vubkt0dzQ3X2pDaEFzY0pXbWtISWc3ZGhrb0l0UVJobE85Tkg1WUI4Vnl1UkZwS2o5eWFFN0wzdURwT3pRSldEVjdVRmQ5c1kzQ2tXUmZRUmUtd3BQZS1hVlJBR0ZQU0JCMXc4bjZHbWlNNEFLc2xDX0otMjljQkhxeDVnTUg4dEZ5ZGZyUlc5Y2FiR3NHcHRWTnJqN2R5QzBETktuRGM1Y0VxT09B?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Livemint",
+          "title": "Compare Tech Mahindra with - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTZGdUdWQS1WeERqcUIzQjg1QWlqN1hXWktFT2I5a3o5eWNocWJOcng1WkVBZW1haGg3ZGhqd1hraE5GRVV4VnhBTEZONTVQMWdhVmlnVktDMzFpdks5RXExZnVzMnJUdm5rSTVrUjZ0SHpuVWRNWHdoTGtFT1NncWlNemlFOFRuWjNkcEJ4QkdQNjg2ZFJ0MzB3RjJab1cxZmlRSg?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Equitymaster",
           "negative": false,
-          "positive": true,
+          "positive": false,
           "event": null
         },
         {
-          "title": "Tech Mahindra shares hit 52-week high as stock extends rally - BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVGVON3RyWkpZb2wtYTV6cXZfVzBIODExRUNqR1c5bFdBS1VTSUJrSl9rWEdURmVyaHlHcjQzTEpzYUxwcm5JcWVGNmVzM2t4TjNtcjJEcktHQzVwY29BVWduMU5PdTZlTXM5OWdiMXRTSVFLTWNablRYeHlFU3lJUXZ5d0U0U25ld2R5d3Nla0RyUE10WEpBSVplZG5PR2U1R1ZtY19qb0hFZHM0T0t3RVZFVlpDU1g5OVJoOHJrZ2htWGtmZ01Eb2owWWMxUdIB1AFBVV95cUxON19GRzhIYm1LNGIzbERXdHpvNVktdXFmempyaEUxVjUzNTJTSGp1TXVJSWRsVDE0OFJRTE55dHB6VExsYm1tSXRXNEtaOFVsSHA1OVF6WDczcFd2dk5ZMUdqTXdOUGhiY2dIQTlhMlN3YnJkb0ZlQjdrcGFDRnpIcTltYXZMRE5pa0xBeFFDaTIweU5JbU8tek5ROFJ5ZUxGa2tTMERxYlFYR0tTZFZ0Si1QbGRUc0ZlV3N0NWc1VUc5OXZUb3VOQjRUSHBEa2VnVW9meQ?oc=5",
-          "published": "15 Dec 2026",
-          "date": "2026-12-15",
-          "source": "BusinessLine",
+          "title": "Stock Market Highlights: Sensex Ends 340 Points Higher, Nifty 50 Near 25,400; Max Healthcare, Dr Reddy's Among Top Gainers - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTUVtTVVLcUpNSjZFbFBoSmJwM3lHTE9LSnJ4TndTSUJiT1UzX2JPSmxVNWxJdVh2OHg4Rk1zSFE5S2ZabzlES05LMWRSWDJKSWVDV1cxaGkyY2ZFcDJZdC1iQ20tUWdYZDg2ZzM0dkhZUkFRS1VjUkl1Z1dUZERSMjRDdjd4aHktZFNKa0kzSXl6SWVLTkN2eVlZQTJBU3M3d0ZaODJoRmFKSmFPa0swNGR0RWY1T0dqajd0WjJZTEo5Y3Z1RVNra2Q4UkNsaUl1TjlNS0dfTktzeXJRS1FTWFNJYXJ3dC1UYlBRdU1NT3B0cld6akHSAf4BQVVfeXFMT1JIVGNQWDBLYzRLaUloZ2JJUnpIYjQydnBDQmxuTElpd2F0SGZHZWF6WVpFeGVrNTU3QUduYnFJTUZUUld5anNFekpaSXI1VHdEdVM0TUc1cGRmNzlYemV5cUNhM1RaeFowUDlTZS1DSFM1VG9Fd3UxaXVmZFgta1VLbnZORTdXYXdrdTVxX2xIYjN3cERlRnEySHBFX1NMakFKcmdMdE1NcHpWNXIxODFMbDVOYTJpV0R0aWVHXzFuWG10LUladk4zVHc3bnJZOFhPMXJRcXFZekd5WjUwTWJkb2YxQzdKOG1SODRWWFNCZzg3amJpRkg2YTJhOWc?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "NDTV Profit",
           "negative": false,
-          "positive": true,
+          "positive": false,
           "event": null
         }
       ],
@@ -7383,6 +7424,16 @@
       "cross": null,
       "news": [
         {
+          "title": "Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZm9SN2xqTDZxT0dXZERTZkM2ZUwyX0RKcWVadFM1am5pdXIwVld4N2VrNzBma0drTTZrVi1DcTZEdTE2OTk4NGpTN3hFUDRlQkdMTHRfUEhYTkhGSVRJblRJOGxIV1dITFNQN05PNFpFWTY2SzVKNHVKY1FoSnBOc081c1RBcjRBN3FreW5GWlc5ZF81MTVFV1pNNGZ0NUlLLUtxd0NJei1yeHNwR09tZHFyWC10dWNGVXNJ?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "scanx.trade",
+          "negative": false,
+          "positive": true,
+          "event": null
+        },
+        {
           "title": "Max Healthcare, Dr Reddy's Labs, Tata Consumer, Shriram Finance top gainers and losers on Nifty and Sensex - The Economic Times",
           "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPM3FDVUxEeG9qNjlZY01uS0ZBSnVFVkpNMTFXZVJnMTNwYnExanlqeHlIYjZWTWtwWUwzQ3djT3U4MjRNcUlBQzJ5ZXVpVkFLMXoxZzR5SkFlSFV5TjZ6RVJBVm40ZktCRGs4N3Eya2kxOGctaVdBMTVBbGg5dFBlVWN0aERTU1BPclJFeHpDd0phY1U5N0NEdDlYOGZzRkI3dXEyTG03MmxoTkdzOEpERU1SZk5fU0NDbXRLbzdIakExSlVucXNJZlc0QjB2ZTJZaW05Rk5TaHpHNEE3elJjeHdaUjZVX3BfcXRMTERiUW1HZGEtT3puSGgxYmhtektGQlE5UHdFSWtENlVSNGhLdUNPYTXSAZoCQVVfeXFMTV81T25WTHgzRXR5TlZZNVVZTEMtMDJiQnlJRG5YV3FUOUE2d0ZvUG5Tb1k3bzFwclFaaExzdU1FaGFYbUhqYUd6dkdFQXpqc0VzdzlWWTYtS0djaHN5c0pGQUJzUGVZdks3czM3UE84TGlVMUlGV1NpZDkyeWtRdnpHVWVzUHF4RW9NV0RTNDluNDI3Tjh0em9UQnhIc3Nmb29MeEt6NVVGNV9pNXdQNTgxdWxOYVZRd1NmRGdvN3Vsb29taEdoWVU1MW9HVXVoVFg1RExoS2JwQWJWUXZkbGlGVHFzMG9RNU4wVUgtWGFzdzIyTDY0RjcwLUhPZjAtY21LMkp0d1pJYUJHRHN5QUpnb1Y4VnZ5UUdB?oc=5",
           "published": "28 Dec 2026",
@@ -7403,21 +7454,11 @@
           "event": "bonus share"
         },
         {
-          "title": "Shriram Finance allots \u20b9788 crore NCDs at 8.00% coupon - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUphb0FCakxIYU5iZWczQTNDTWZLY1lLa0wzTXJrX1o1akRFTm14MW5kd3BzMERCQWdQcmk4VEJyZUc3UG5ScWYxQ0d1c19mWXZTRDJFYVZCRl9QajZWVC01ZUpaWW1ZOXFJX0lWQzhuQWcwRFZTZm1BdlFuVTRDbDk3SFd3UDJ1YXhhMWFualdiTUdkSllmYVdNN3JqVExUUnZyRFpTai14X1E5Qmc?oc=5",
+          "title": "Buy, Sell Or Hold: Shriram Finance, Nalco, Bosch, Jio Platforms, Cyient DLM And Carlsberg \u2014 Ask Profit - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOHM2RmJnOUlsSDI4eG9ZUmlKdll1S0RyU1F4SXk4dHRFZXhaMncyNmdxSTFtalYxdTBMN1NuMlA0c0d3d3NnYWtQQ0lrMjJDcDFRRkI3OVk4ajRYdU1YTDNHeTZWT1E3eUtTODYteWNDa0k4M21LcTJaSEJ3Ynl1dm1qVU9QNHlZemhVT0xabkY1Z0lJaUE2RFpBOGx2dlFWVTE1ZDdVRXJ4OXEyWVpYRkUyUHJBQnBWb2RhS0ZqTFlzMEZfTHFSTXk4QXBWZFB6LXMtatIB3AFBVV95cUxOZ0JVSGlCNGlIamdkLXNISkN4cFBLdnhjY1Z6bFJTbU5RY2d5TllpTkpJaUd1cktEdTlkcmpVWE80a1NvWmVBSlVJYWdiZGx4Y2hsS3ZiRHExcTh2dzBBalpoNkRMTzVib1Z1Yzdsd2trNGtNNGs1VzREek9HQUhqVU5tQWk0dnRHLWJERWl2M1h2Y3dJQ2hPY3F6Rnd5cUVsakk3WTA2d09CT3FDSU9qclUza2lIcjZwNjV3WjJhX3VOV1RpbTk1UUx2OGdLaTdSTkxNV1pEb0VId2RB?oc=5",
           "published": "28 Dec 2026",
           "date": "2026-12-28",
-          "source": "scanx.trade",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "Weekly Recap: Shriram Finance seeks up to 10 billion rupees in bonds and joins BSE Sensex - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc0xpSTRYODNQcUtkdS1XbjJmQUdpbWtSVGtxdVFWcmExQWM4emIwaFNsX0F4SnN4X3pYbjFhN0QxTDFCaHdjMkNBb2IwTXd4ZXFfZGpVYUJxWEhmX0ljUXJqVDFRLXd1aEd1OFQ3STd4Mk03WjVuSlJBSnFaTHdIUHU0N0xMYUtLRDlBcHhoUEhKTEtxQlI5emxxOG53MmxPVHV5cVhDUUwzbE5qUkFkQnV6R0NxVEpYVU5NX195cTdjam50cEpNa0VtX2hwd0ZHbWd0c24wT053RUtydnlTN3ZRaUs?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "TradingView",
+          "source": "NDTV Profit",
           "negative": false,
           "positive": false,
           "event": null
@@ -7542,16 +7583,6 @@
           "event": null
         },
         {
-          "title": "Kirloskar Pneumatic Company Ltd. Stock News - Value Research",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUEJfckpnY2ZjYUhBZW8xZVRIUjI5REdJc3k2RmItZmt3LW9wX1VlcXRQQ1N0TnFRaFNSbDNhN0J3azhTTkpacnMtaFFuU2JiVkxfM0F2d0JNUUd5YkF4LTVCUXRVLVFPTE9TRldFMU93VllfM3RibWxWSkZsWU5vdWNfZ2hXSV8waU0yeXNuVQ?oc=5",
-          "published": "30 Aug 2026",
-          "date": "2026-08-30",
-          "source": "Value Research",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Kirloskar Pneumatic Q2 Results: Profit Falls 8%, Revenue Drops Over 15%; Margin Contracts - NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0RaczlsbzJxVzNDVy1lWlZCelFCT2FPZ1ZSeW5GYVE1MjhUNGE5UmY0SS1YRk5reEdxbFh2ejVOUkwycjZ2MVlrOVoyQnNqdUJLcWFFazVzbHgxSVJhN2VycW8wYUllUmtvSU1LMk9TZ3pEMV9aZ0VMbW1oZFFSemhrQ2ZfdTdobG9DVUpYcXBWN2FOZ1h4S01oY0UzZXZLSWV3YnlSM0RxbGZQb2RiVnotVmF3dFhvX3hGNWFOb1BtMUJkcVZz0gHPAUFVX3lxTE9QLWwyTnM0dW1sZ3RsVmRVX2NxdWFXYmVlZFViR2N1OUVFdzNlTDV4WXh3enFLQTVDblBWRmZBb18zMHR0QVRvbFhlUnBPX0NaRDBicVNSS19OVHZPMzA0SkwyR1VtaFNqWHpLSF9GbXQxQmxkMnUxMDEwMFB6X2VQN1cwVURIbGwwd0x6cG1GMktJNkp5YU9IUjcwMWZQWDR5cE1iNmkzU2xkVXNfTS1DVDN6bGp6OUJDZWs5Q09HcTA3QzJSTDR4WUtoZnBaUQ?oc=5",
           "published": "27 Oct 2026",
@@ -7560,6 +7591,16 @@
           "negative": false,
           "positive": false,
           "event": "q2 results"
+        },
+        {
+          "title": "Kirloskar Pneumatic schedules Dec 16-17 investor meetings - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzRIeGpSSWtDV0xJQ1RHSTQtWWEyMUcwS3JYZGEzUWQweXktM2RDNWNydWw2RjhWRjl1WmFaX1Z5aXJDTmZVUnNxZi1iWnpBRWhROFlkOWJPZmxLak5GdHFKWWlMbVg0dGFyaW1QdXM3Vzg0T1NXNXhfdWNqNXdmNkVRZ1hscUE4dzZlb2tkdW1VdG45M0FMSlFoM2RGSlpzTFRFeXRUeHU3R082aDVuUHNQUF9NQQ?oc=5",
+          "published": "12 Dec 2026",
+          "date": "2026-12-12",
+          "source": "scanx.trade",
+          "negative": false,
+          "positive": false,
+          "event": null
         },
         {
           "title": "Kirloskar Pneumatic Company Ltd is Rated Sell - MarketsMojo",
@@ -7775,7 +7816,7 @@
         "rev_yoy": 23.8,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 54.824665,
+        "pe": 54.957577,
         "pb": 5.8954325,
         "roe": 11.3,
         "de": 0.22,
@@ -7951,6 +7992,16 @@
           "event": null
         },
         {
+          "title": "WIPRO - Comparison Results - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRG93TFg2V3U3VXFmVC1WVVp5cldHQ3lrX0hwYXl3UW9EUHRNREpWcDJSWncwUVFOOTJmTEhyQlJqTmpsRUJDakpCZF9QUHJTR3E5RTFGNndIeDFmYzBpdi1menktaUN4cWhGMEdFSFNaOXBUMXE2NmlsSXBDVG54SHVkSVREQzlwbTNpeVFxWTk2QnVC?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Equitymaster",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity - Livemint",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb2oyemhLZGRpZmxpblNzMXZwZHY3dVdmZXpaRHFKSDlaNEZFLUZMSFpfdGJkQW1LTlk1Uk5HVlVVSDl1ajhWQU1SelRYaVN3ZzJTenJiS2VrRlVnbmdDUGlhVVB1MGJUOGxneXRLWFpqQjQwa1BQWFFnUTJGbEhwakpQbzRLRlJ2LWtUMVE5UXhlNXZLaTBldG9kOHk1aGNkVVVxUk9HUHUzcGZ1eTJVWlJHOGYxYTRKQVZpejNraDdUYjBINkt5V0NERkxzRDRLLXBtaS10aHo2eUJta0ViTmFfbUxmZlZCUENnNGI2WjE1eDd0WkUxZmtaV0hHdlE1XzktZzQ4emtVM0HSAZACQVVfeXFMUGJnVUZuZFNFYUV3N3FOZVZXWDQtMzR4eW0tVUpWM0h5R0VEVWswdmFXcTh2TGVKeTFzbkNpT2pnNllKeXc3S3FqaVZPcGE5RGF5aGE2NUpha0R6cERXcHRVT3V4WENNb3VabDVLc1BTaWVDZW5ndkZJX1JqR3BtbjF4Wjl5MGdreVlQd1NadXd5TzVfTUY1SDVLVnNxT1ZIc1pQMk5CLVZXXzdlNzNGSEhUSHJoS3AxeGQ0Vk9fOEpYZGVaeHlZVDZXbzFweDUyM0RPTm5DUVRhTG5xQ252U05kYVdXMkJqYmdrUVU1c3kzS3F6WlB0NzlveDkwcEhJaEx6eXlnTkhDOC1EbW9NSVo?oc=5",
           "published": "26 Dec 2026",
@@ -7958,16 +8009,6 @@
           "source": "Livemint",
           "negative": false,
           "positive": true,
-          "event": null
-        },
-        {
-          "title": "Wipro Limited Market Cap \u2013 NSE:WIPRO - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSVZfUEN3YnVjWTdzZFhzREEtcU5sYjU5dlFtc3FsRWp5Vml2blhoRzJCYzkwZUdZMHB6cWtqdlk5UVRwaTdqUkpHa05WLXVEUWVTZTFkMi02Nkl4OVZBXzk5QXZlNjJFYnJCRUhQTVh3a3RfYTlN?oc=5",
-          "published": "23 Dec 2026",
-          "date": "2026-12-23",
-          "source": "TradingView",
-          "negative": false,
-          "positive": false,
           "event": null
         }
       ],
@@ -8071,6 +8112,16 @@
       "cross": null,
       "news": [
         {
+          "title": "360 ONE Gold ETF Share Price NSE/BSE - Live Price Charts & Performance - HDFC Sky",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDNG9VQ0YtVEtUVk9keTM3dm5EX2R6NXJpcVlvNnJhN3JSZEdkLUtRbGNnWTZ0eTlpRS02UDhUOE1WVzBib1ptTzNtVzYtZHlreGc?oc=5",
+          "published": "24 Dec 2026",
+          "date": "2026-12-24",
+          "source": "HDFC Sky",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Technical Analysis of Bandhan Gold ETF NFO Units (NSE:GOLDBND) - TradingView",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wM3o1azNTVUxNQTNfSElJdjdmTFZPZUV1NFFyQUdBRE45UFI2Mm9NVFRKejJTSE5mZXdscFI2RlkzMEtYUmo3cWhCX2FFQVNQbURlcXJyV0tFMEUyNzdSVmZPN25td1IySFg4?oc=5",
           "published": "24 Dec 2026",
@@ -8091,27 +8142,22 @@
           "event": null
         },
         {
-          "title": "Bandhan Gold ETF Share Price NSE/BSE - Live Price Charts & Performance - HDFC Sky",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYnBISnNNU3pveDBHMjFicnM4bG9reDZSMWRIRHRxZ3RweXVRdDhQcVdtN0xoLXEyYmx1X1VZZmE4Z0syRHN0SDQzVkFxTWtqakE?oc=5",
-          "published": "18 Dec 2026",
-          "date": "2026-12-18",
-          "source": "HDFC Sky",
+          "title": "IncomeSTKd Bitcoin and Gold ETF Sets $0.011 Dividend Payment - TOKENPOST",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kVkJZWXhGMExuWDBXUld4LVFlT0dtek1TY0l5NjY0czQ5YS1CaHpLeXAwTkNLQmQ3U2o1VVJfVkZ2dVVWSzZYSGQwRkM1MVRONzdfNkFNZDI0Zw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "TOKENPOST",
           "negative": false,
           "positive": false,
-          "event": null
-        },
-        {
-          "title": "Kotak Gold ETF Share Price: What Moves It, Price vs NAV and Tax - Univest",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTVRuekpjU0cxeDZaZFJiUGt1OEZTelZlVnJUc1I5S1hWdG8ySUtMakhpSGdNWGVsMGxDZXRUbGUyTzgyTS12R3ZvMDcxcENlcG1FM2Y3V3d0ZEVEVEVRMHI5QTExYndWVXVKN1dpMnZHN2wzYUdJNW1GeDd6R3BfTXc2MmFjX1Nn?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "Univest",
-          "negative": false,
-          "positive": false,
-          "event": null
+          "event": "dividend"
         }
       ],
       "signals": [
+        {
+          "type": "corp_event",
+          "level": "info",
+          "text": "Announcement: dividend"
+        },
         {
           "type": "no_thesis",
           "level": "info",
@@ -8151,7 +8197,7 @@
         "rev_yoy": 28.6,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 20.276863,
+        "pe": 20.310333,
         "pb": 1.7629628,
         "roe": 8.8,
         "de": 0.44,
@@ -8245,7 +8291,7 @@
       "has_price": true,
       "months_held": null,
       "tax_status": null,
-      "health": 70,
+      "health": 55,
       "corp": {
         "dividends": [
           {
@@ -8312,17 +8358,22 @@
           "event": null
         },
         {
-          "title": "HDFC Bank Merchant App Access Hit By Third-Party Service Glitch; Core Banking Unaffected - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzljQ0R2czN5Sl9TaEp4bkU0OUZQOEIxTEgwdFhUR2NIV1VCQlMwZkpYMkhfcmlBSi1yREJWSV9hb0E5bG15SGJOSW50Z2JFSHBaTGNtN0VYcm1XRkN1YWtmZTdRWjZSMVNybUFZQVJEN0JPYUVQUV9sb2hPcXZPT1BLbWZtV1I5dXpiSXV0Mk9uMmVUVVo2STZWNmlMQXlwdzhSNzlMbkNzblJpQXlaTzhPelZpTFpjMFNyTEo3UUViczV0dmhlQnUyeUTSAdQBQVVfeXFMUE83b2VRN1V3d1F6d1dDWWVrMVJWd2xjRUN6VmJaQ1ltTlJUYmxRdHVaZkItOUsyVFJ4UzFtUjJXb2ozdUZvbUVlY2JoNzEyMUhvTGVDbmR1X243MnhmVGlhc3BHYTFiU0xRSG9odnNOSHVDVXR3bVhLVlRfZElaZ2VQT3pfb0hTMWZWeUFwV05wcXNoSUNrTXhhb0ZSUkFFOGd1b3Q0bjBvanZxOTJzTFlYc1RaMEhPOUYzUjJYalNiMlFZbU5FOHVWUFd1OEVfX21KWFg?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "NDTV Profit",
-          "negative": false,
+          "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemZocGxCUkJLNFNJWlNlejNNQTViOTNtSkkxMU9zXzFFaW1zOUZSWG5zRl9sQUFReC1KR2w2d01iTG0zTmVyUmZGaDR1VmxnWEZKRndhS3YxN0NxT3hESWo2Y05wVlhlbG1CTGktb3Fob1F2TmRGTGxVWVI0SktrNXRvaTZPUzEzUlN4c3IzWWxrN1dYbVl2LUdhRkk4X2Q2T1pjUlhtdW02aDNVdGJ6VE9vNDFaUGpqVldkTGptV3JhQXJqRV9QaDBUWFNBVDZzcnY3R0p0WHdMaFhmcVE?oc=5",
+          "published": "09 Dec 2026",
+          "date": "2026-12-09",
+          "source": "Kotak Neo",
+          "negative": true,
           "positive": false,
           "event": null
         }
       ],
       "signals": [
+        {
+          "type": "issue_watch",
+          "level": "warn",
+          "text": "Possible company/scope issue in recent news \u2014 read before deciding"
+        },
         {
           "type": "earnings_soon",
           "level": "info",
@@ -8385,11 +8436,11 @@
       "cross": "golden",
       "news": [
         {
-          "title": "INFOSYS - Comparison Results - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVE5CdGhUSkgwX0hwcVo4cW1KTmdwbEZncVhnbnBBWlNXR29lMUUwSjZhX1BjRXR6Ql82R21qUjdTdndUSUhIdVluVnhxUnFxV241ZmJyajBIZzhDZXVXaC13U21ScUlVNnZDakJLLW1jV1NPVkhMclNHVDM5MnVJb0oxYzRaRThfUUJCUVozZ1BUMmFxam1HY0ZXTU9nZzNsbWRaSjNIQVhHTnZlVnBsN19QaWNtWE9ZNlE?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Equitymaster",
+          "title": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFlfRmlhdlU3YWp5b3VpQ2o0VjFNTWZkUW9WSURIUTZoaE8weDBYLWVxTllqOFBuU3dsY3FuMWlaaU5GYzRTYkRENjlEdnpTM1FQbjlHSFhUVVl4cHotMktMT3ltZnRCTEhxSGFpMUFfaUFpNW9UVzRrOU5Od2ZlckpUYUZDVVFQTjVoRTRqMGxXMnY3ZFc0cnJzeGhwWDNxNE9hVDY1TTZCdDRmWFdKdy1BVlIyS3EzTU9ydnduTQ?oc=5",
+          "published": "11 Dec 2026",
+          "date": "2026-12-11",
+          "source": "Kotak Neo",
           "negative": false,
           "positive": false,
           "event": null
@@ -8405,21 +8456,21 @@
           "event": null
         },
         {
-          "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others \u2014 experts suggest 10 shares for up to 16% returns - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYms3eElfcFJvUno1M1Y5dXVtY0Nibm5CaFRFd09vMEJyS1BBdUxnVlhJY2RtMUQzaUVtTXBwNTJuZm5FQTI2VG9DQkhvUGNObEJZSXJaa3Z2c3VNMjF2LS0zMzdBdUFqRi1FUmpJQmRDQ250ZktUSmppYzFBb3FyQnY5MllselV3RlZLOEdlMFNPSUx2ZUF5aXFVLVNOY1B6eU5tYlhRMG5Nc3JyaVphWlllRnYtdlZGc3Vfa0UxWnVLSXpqLU01YmIxa0pRQkNmaE1yOHdodU02TFVpVVYxQV9wYWp3dGcxS2x6c0JXQUJiS2dzNTNKcnJPcDVndVdjb19Oa1lxdWZmdUJpU1pB0gGUAkFVX3lxTE9GaWRyNGlGVDBDelB1ZDYxOVgzcGNrbmIxUjEwNlVaOVdsbmJ4U3VPTWFFeEY3cTNOQmlSMFZibW9WdF82d1d0dWNFTndTdE9HLVhHUjhjdk9FWUcyUHlaTVNPaGV3RnhxbzgtMk91QVRDcVlJXzl5QkhlRUpvUk1KazV2c2pGRUtrZi1FaUpMdkplLTRQZmpCeU1QSEhvZWhfVWFfbVotX193TWZ1QkNoWEZKNUk5MXUyUHFGazNTVVJHWmdkSC1BajlaUk1oYy1NTWJ2R1pHWUJwTWhjT1JUQjlUTmVXOHZmOUladVZvQUpmcHZkNFRRc3hfdjdERDJSd0EtbXUzSktfVkRrNUZlZm43RQ?oc=5",
-          "published": "25 Dec 2026",
-          "date": "2026-12-25",
-          "source": "Livemint",
+          "title": "Infosys CTO\u2019s bold claim on tech race: \u2018India is the front office of AI revolution\u2019 - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXM1OFJnc056VWlrV2MxTjMxRTcxVXFyR0NLc0I0V05xQXRxd3cyOFhTX0lSdFRXd19DdDNKVklDaTRzQ21YbzVEcERxa1NrSm0zMXhRcTBCOXJ4UUJWZEZxYVVSUnZQTVkzSzdkOVZOOGVlUk9xWTF4ZlVrd3FmXzYtVURFdEJvN1dXY0ZOMDhoaHgtbG1qT3dpNHFPd3dMc2Zva0lOU1hSSnozVnEtd1NMOTdwZ2dqYmVJeHh2aWZvbVlnb2R0SndORUFsWnhOSmg0YkZmRk9waGhXc2xkcjV30gHnAUFVX3lxTFBaZGtRVVhfeGYzV2dUSEQ1bzEya0VDNUZZeHN2UkpXdlZLQ3NLdnZJUkx6SUhLMndIM1lpeGlleEhNTTJSa2FBVDIxMWhoU2JFUERlYmhlbGgtTXRfLUVWeDhxTC1rUFQ2NFZ0VEM4OXNjMVN2Vkt0YVEzOU5rRzRQZDh1dFpxeWxrLXlnRl8tTGZCV09FVXRBektUMUxldzkxVUxCOEE1WXhVeUpDOW43QkpTOHIxclUtOGdfQkpPTURJakdWQk9lbFRTaS10dWE2ZW9MejFTc2pVNzZUSzBFcThuSExFZw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "The Economic Times",
           "negative": false,
           "positive": false,
           "event": null
         },
         {
-          "title": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFlfRmlhdlU3YWp5b3VpQ2o0VjFNTWZkUW9WSURIUTZoaE8weDBYLWVxTllqOFBuU3dsY3FuMWlaaU5GYzRTYkRENjlEdnpTM1FQbjlHSFhUVVl4cHotMktMT3ltZnRCTEhxSGFpMUFfaUFpNW9UVzRrOU5Od2ZlckpUYUZDVVFQTjVoRTRqMGxXMnY3ZFc0cnJzeGhwWDNxNE9hVDY1TTZCdDRmWFdKdy1BVlIyS3EzTU9ydnduTQ?oc=5",
-          "published": "11 Dec 2026",
-          "date": "2026-12-11",
-          "source": "Kotak Neo",
+          "title": "Weekly Recap: Infosys revenue rises 1.2% and is named in GST irregularities list - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcTlaNW5nS1RrMG9JQkZQek13SGNiaE4tdWFrZVRBaGVqTC1XcnFvOVlobjFDNXdEX0Nxb1k1TzZHVjhKLXBnZmFpTEFWd2JvSzJSb1d4aEpvYkgyQlA1UG1La2ppY0kxZGI4ZFgtUVRHQXhpQTFSRVFHa3d2Sm5URUNfVDhOeGxYM0ZsM1p6VEdnam9jWUEtdUptdHRBeXNWbDBpNlQ1dW1rWDAwYzMyZkRUTmJIUENJMEtEb0N1SWpSZmthSTNjYUJIeG1Jdlg0c01sRXJqZw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "TradingView",
           "negative": false,
           "positive": false,
           "event": null
@@ -8514,6 +8565,16 @@
           "event": "dividend"
         },
         {
+          "title": "ICICI Bank advances Monday, outperforms competitors - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmlxQllYSi0ycUJkUHpscFRSd3RWcUtJSldicWNYU3lhY2xQd2ttWG94bjFiM0p6NGk2REdSRHNEb0ttZmh4REROVE5RcEdiX25QQ3prYVRPNnVvX1VOX0hlNEtBUHBkQlFvRVhRb3JQbHlBMHh6RmVCUkVwcTNrc1FWTnIxM1R6RHhSYmVrT0lQd1NTUDBwZ3g4UGNuMVlyN0l6cEE1bGtVUQ?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "MarketWatch",
+          "negative": false,
+          "positive": true,
+          "event": null
+        },
+        {
           "title": "Compare ICICI Bank with - Equitymaster",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2c4UVRaSE5WQi02YUY3TUhhMW9RS1hOT0R3UFdvUHdsN3RFOXlpSzZZejlOa3E1dG0yQ3AyLWM2SUxrd3dMRmNMLTlBeHJNQnMtZEZDSjQyQUU4UUpNeVJZUjFDR0VuT2RPU3Rja3RsTUNid3RUaGdQOUUxRTNCNTdSX0R4aU04ak1McFBzN1ZLZ3hPMU1Qd1ZjaDFFeTNjZWtXWjhpMmgyX2Ry?oc=5",
           "published": "28 Dec 2026",
@@ -8521,16 +8582,6 @@
           "source": "Equitymaster",
           "negative": false,
           "positive": false,
-          "event": null
-        },
-        {
-          "title": "Weekly Recap: ICICI Bank profit rises 20.1% and faces \u20b9171.6 million tax demand - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0s2N0x2MFBJQjBfOXZXNGJuQUZmLXdVWDlFQUxrTlM0NEh4blBQV2lkbGI4dUptd2tOb3V3cm1WS28td1g2M1lYbk1wVWlEekp5OFoyNWpiQkVKdzVCYk5XakpsdHFKRnRQcmVleTM0VDJYRjNlZjBpY2g5d1paRmJ6Qmt0WEM0Y09RcTdxU3owU251YlRvbmpiWDN0WGR4LUtCc25DbVdzNERTWVFQcklxX3dWN2pNZldsWU9wYm14VWN5RFZSRzVfUGZxQ1YzOXd5dA?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "TradingView",
-          "negative": false,
-          "positive": true,
           "event": null
         }
       ],
@@ -8584,7 +8635,7 @@
         "rev_yoy": 21.2,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 10.704699,
+        "pe": 10.60858,
         "pb": 1.4489068,
         "roe": 14.5,
         "de": 1.26,
@@ -8616,6 +8667,16 @@
           "event": null
         },
         {
+          "title": "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcURWZVB5UkpqQndfaTFreWxOckVzelhtTEtJWF9FWmFaRUFfT0hFTEFUenNqNlBhdjhjSFZVQjdOQWcyMDdOaEZfR3pNQ1BjYmMyS3ZnY3JEaUhOci1BRHBMbU5Kb2FvV2ZTM0ZLUEdmSHB1RVFmR2VfLUhwdmpZc2U0cUdBci03ako1SDBvdWRiRERWRmYzQkR4ZEtlbC14MGxxQWJzNm1VVWp4TnJmbmtabmdjaFJTZTFXRWk1OGdENVNRaUZWa2k5aDJ0Q3ZwUVYwal9KZENtcjN6NGFRVGd0TdIB6gFBVV95cUxNOVNueEMtazU4bmhRTHFGaFVTUF9pU0hoOXlWbkhVc0lBU2NLLVFZSXFFbm50S0x5bnJwMzBYdXZtZGY4SkxaeG1xVk9nc2N0cnk2b3dNdkN5aGYxY2RRWHQ1N1pkYkw2eDg5U1RfUkNOYWEzX296amVQRWotc0lqS19rQVAzTVRaLVRwYXVFd2Vac3BQb0Qya0NWX19Qb2RDTEdGZGw5eFhvcFM1bnl3dzJNZTNZZlN0dndnMndnY1pZcjk1SlJMbmdZRU1VaFItRUo1S1prY1NNRTZTN0RtWU1raUx1eVZ3TEE?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "BusinessLine",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "NTPC Green Energy Bonus Shares: Check Bonus History, Ratio Announcement, Record Record & Bonus Date - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUpIcjlrUTNrZ3ppdDlGV1gtX3REZEF2U3lOVzFobTVHWTRUMHd6Q1k2TzRpdi1WSnpOMXFWWWhyZEp2UHpLc0tRQmxadW1GZWxHRG0ya3ZPQUROemMzdzIzYWVTQXlpMVBsQ05hZmVGaHBkRWIyc2VyZS1SRGpsNA?oc=5",
           "published": "18 Dec 2026",
@@ -8634,16 +8695,6 @@
           "negative": false,
           "positive": false,
           "event": "dividend"
-        },
-        {
-          "title": "NTPC announces Robust Financial Performance in Q1 FY27: Standalone PAT Up by 12%, Group PAT Up 13% - Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMXBpX2dwTjlNTEhWOW45VVVUX2FqQTV1LXAwRFNXZzQyNEhXYlJfZVNEV2N1NnJOcnpnMFVFRkktQmIzVDFFX3VJOXZpTnk5aWNScFBQTjdhZ0hHNHVlU0o4d2VOV2hk?oc=5",
-          "published": "24 Jul 2026",
-          "date": "2026-07-24",
-          "source": "Press Information Bureau",
-          "negative": false,
-          "positive": false,
-          "event": null
         }
       ],
       "signals": [
@@ -8757,11 +8808,11 @@
           "event": null
         },
         {
-          "title": "Weekly Recap: Coal India's ECL seeks mine takeover and plans to double underground output - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUlV4MEJ3aWNnRlQzYkg5WnN6TGFVejF4bXBabDFDZzI4djB1RlVDOUctUVFTcHdrVlpSR0JIQUVKU3ZBYURleXlnSFRKakI4aEtiTWtSdTFLMEYzbFk5WkZlT2xwRUlkQndaRWFrN1F2U3A0WU1iUHJDWXRnQWd3ZUNSZG1oOWxIVHljR0dYN2dVdm4tRlBjQjBUY2lWa18tLTFZLU1nUE5sTm52SGw5Rk5vZEtHQ0pmYU1xZElNd2t0amkxRjdMSDFmcDd1WGRjTi1IaW01MTFvTHZtLUN1NWFLZk0?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "TradingView",
+          "title": "At five of seven Coal India arms, 80% of output is from private miners - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlVZZDVVNURabE14SXVQUml5Y2xOUkxvSFlZTEt5ZE9aTDdoWXJWTnc4em5wTVo1c3g0b1VUR2Z5Tm94U0RlWURXeUZrcHhmWEVEQjZFSUc0OE5EMkxJbWNpMndYSDZJdTNaSzZMTlNTekh2WWNmNVpvRkZ1ZGV5cy1KRzdrZDVPWnFhbi1HS2wxTEdfVVp1STlYT3VVUE9ELWI2V3VoOWtTN2FiVW85ZUd6eFpZNEdtSUNQV0NTWFFQN3haSFotLXhwTEhUUE9nSlHSAdcBQVVfeXFMTXl3akUtN2dnVVFwV2xlYWJqaHM4MTBiLWRxQXhYWDh3c3NEc0tSeVV4ZTgyWEFaa29ucVZfWHg5RGM0QkIydGxraVlXTFJYSGd2Y2VKb2ZDT1poVFZDaXllRGYxM0RVY0x1eGpmME85SFlyMkgtODNpeUZ5bzdrd0Z2ckwwX2lmLWREQWxaS3BsazlXdlRxLWFNM2ltVVd5c0dla1hYNnA3b3N4dGJmdDB3VEdXZjhQaVEtRXI0SVF5MGpZSmdDN0N0UkFrQm1DV2NCWllhb2s?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Business Standard",
           "negative": false,
           "positive": false,
           "event": null
@@ -8935,11 +8986,11 @@
         "rev_yoy": 29.8,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 4.20664,
+        "pe": 4.285131,
         "pb": 0.86805016,
         "roe": 22.6,
         "de": 0.58,
-        "mcap": null,
+        "mcap": 2075539537920.0,
         "wk_high": 188.96,
         "wk_low": 124.92,
         "div_yield": 2.22
@@ -8957,21 +9008,21 @@
       "cross": "golden",
       "news": [
         {
-          "title": "Indian Oil Corporation board approves interim dividend of \u20b93 per share of FY27; check record date - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3ozQWNXWnFKLURkVmZNUVY2OUVETG1GdTFHemdfS2oxbHFma0ROMUFvYS1mR29FUlM4bXF2bWhFR2RIbUJNYlJKcjNjRVF1NE45R3JGd0JSSVdvbk5FWV8xZzJ1R1dRaW81VUo1NXVXMGpvSGVVaTNaY2hQUXJjZndyeVlWOGJSVTN3M3RIZERXT1hwRk5KYS1PekRseWxTRjJwSGZwaEplYTk2ZWxMOUhuUUNubXRndkFzWDNVcU9aaGI1cVphWGZGNDYtMlU0cVoyVUJWWVJyXzJZcUNnWU1ENE9Id0FSNWN3?oc=5",
-          "published": "23 Dec 2026",
-          "date": "2026-12-23",
-          "source": "Upstox",
+          "title": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZHlabzRVcFpJVVN2TXlUN1ZFSTVVOU5mdGdmOVNWeFg3VFA0ZXlZNUJEVmlTYjRQdHZNZGdmNEgxRlRJOVJkUGRRd0RCMjh4ZHJJUVhac19UZ3ZmUDJwSm5xenREcWFpM01NbEtMdy1weERBOUJlbmRRdmpmTTNPSC1ZRkVPYXBTN0hNT3JqYTQ2Z0k5VWxNZnNSV1hpQmNTLTAzaUEyWmNKbXpMaGU2VHZaT3hWbEZrZENzczFVTG5kd2tWZ2dfZWVBRFJFY3FiVU1VZzJrLW0zWXFIdXFMRDVySktDNG1MNnN5LTNVY2hiSlRGa0Z0NzRLSUp6eS1NLWh4cWREQdIBjAJBVV95cUxQSW5qNGlpOVRlWF9rV1czYlNaYk9UY1o1YXBEdWg3cHRHZmtqQlV1SXJFd3JscEVhZU1GOWQtX2RqaVhHaE82X2J1cGd1MHYxV2xicnZmR1MzcGRMQ1JTM3pVWFJJNi1TUmJOX2pqTVUxWW5mRFJmek9JVHI3RjRjdTBPOWR6d1J2QkZuMVN3SnF0UUFjWnk1TXpGSzNSazl5Yi05cnhWUUttZHZTSUgyZGpYWFVaTFRqbkpTNUhJcFlEeHN3VDI5TXFtMlQwbGxFczl1WjFyN0VXMU13N2ZhRWRqdFlpVkFLc1pkX0RmTFE5RGswSVdFbE90alNSX2l0a1B6SnMzaEZnQ2Y2?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Livemint",
           "negative": false,
           "positive": false,
           "event": "record date"
         },
         {
-          "title": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares \u20b93/share payout | Check record date - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPb0hZX3FJdDZQQmtNTnBOdUpOUEx0djVUOG8zMkt6QnlwVDExeW5Pa0VmejJnbExYRGk0NTY5aUl0UkltWl95dHR5R0pHdmI4endhNThxMDlxN2g1clI4bXV6X0hxSUkwOVVrdFF6UDJyb3BJZm5TUk0zV1d6VjdxVThzenc0S21GMjlWNFo3SUxhLVVtM0F1ajZHQzM0a2Z0d08yUnpmZTRwNFk1a29aOGszMEhiQnZpV2VyblZ4d0JRcVhaOVA2bmc0Z19tRExqR0w1TzIyZzJwNFl5RE5fNC1OblRlVFBLRG44amVDMmRVNHZldFVFMXBKNGhGbDY5NXk1eC12azRvaVl50gGSAkFVX3lxTE91UlBOOXZ1a3lBVWl1c3RsTXJfSkZuLTJKT1BXeFRzSExMNEZSQTE0M3ZGQVpacmlDcWdKandrZVRzRVprYnJZelpZMjhRVDMtU2hnbHNTRi05aGFlMnEzcVFTNjBzWjlkTzlaV0NTZ1hJUmw1LXlPOGxhYmh5UDZya3lNb1h6T1VRYzJtNHMtalVKRnhleUt4akJJX25RRjE4dXFyam42TkZiY3ZPMHBvdVlVT0M2ZlkwOTdGTUE3cDkwdTBMQVhTUHRveWxZSVFjQm1HbWtVek5VX3VNTHJxU2R6TkxFRUZDSkpvZTRiUlJ3NjAxRm12Qi1iTDF2OHFjRzJScmtOQkxYRFhvT3hyTXc?oc=5",
+          "title": "Indian Oil Corporation board approves interim dividend of \u20b93 per share of FY27; check record date - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3ozQWNXWnFKLURkVmZNUVY2OUVETG1GdTFHemdfS2oxbHFma0ROMUFvYS1mR29FUlM4bXF2bWhFR2RIbUJNYlJKcjNjRVF1NE45R3JGd0JSSVdvbk5FWV8xZzJ1R1dRaW81VUo1NXVXMGpvSGVVaTNaY2hQUXJjZndyeVlWOGJSVTN3M3RIZERXT1hwRk5KYS1PekRseWxTRjJwSGZwaEplYTk2ZWxMOUhuUUNubXRndkFzWDNVcU9aaGI1cVphWGZGNDYtMlU0cVoyVUJWWVJyXzJZcUNnWU1ENE9Id0FSNWN3?oc=5",
           "published": "23 Dec 2026",
           "date": "2026-12-23",
-          "source": "Livemint",
+          "source": "Upstox",
           "negative": false,
           "positive": false,
           "event": "record date"
@@ -9197,16 +9248,6 @@
           "event": null
         },
         {
-          "title": "Hindustan Aeronautics Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzeXBvTjREYUVaVExkZU9yR2hha3pNYWowOVgxYy1BMmU1cGZ5ZEtkWV80TkwxUzZlb3Z2aEJFUW9uR2dPajBZTUJoLXUwQVBQY3hJVVZ0MG5FR013VmUxWndUMA?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "NDTV Profit",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high - Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPalVfZDM3bmhhcDVUcTh6WVI4c2hVMlkzck5ibVBReGxobnoxUzZITUlCMmEzTTRHbmo4VTNFQ2ttT1NXeFQ1UGlBNTRqdTNELVEyeUkwYXFuZFBBUF9BSVpPbFNBcTFJYjNkcV9lbXd2YlBTWXpSN0xUcEJzS2NrOXBEeWR6dXVaV01xOFBZcG4tQ29iNTYxVnBEbkJuMnRiQXFOYUp5V1BGaXE5NzBac0E1YXJQamNVSDJRNkdReGpMTG04X3VPZjdTT1dreldzejhGN0xxT3lkUdIB3wFBVV95cUxPc20zc1lWUHR3dTAzY0o0WTZVdkJpS1JwY3JuNld4RE1CcWMyN1pMbUw4VTRZSXd1QUN5V2dVVE00NlpSUF84cU4wbUtfWHAwNXNubDNlb2VsYzczR0VUWjFlVjRtUEV1YXZaa3g1VXBDcldZTmNYN19EX0txdzJQN3hrNjlsUGdyb0tfTktyRHVDaUNhT2lobFd5aU1wZThUamE1dVgxVm5OOHVzNHhkTTRIMnlpd3dfTzNOeUlpNmx3ZHd6QThlUGpnYUVNYXBVcHNuaWVpX2VZN2J5b2xz?oc=5",
           "published": "01 Dec 2026",
@@ -9225,6 +9266,16 @@
           "negative": false,
           "positive": false,
           "event": null
+        },
+        {
+          "title": "Hindustan Aeronautics Q2 Results: Stock falls after margins miss expectations; Revenue up 15% - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1N2cGZSbUlvWGp5am45M1Y4akFETTZza0R2NEFwOGJvN21pYTVNQ0FfY1o1YXhxNGdnQk9lUEZZMzhnNjNVZ2NSUUI3WFl1UzJHa25FcHdPQXZNV2ZLaFZfandqRFhSbU0wT1BsQVhLTndXLWxVNm15U3djcHgwSm5Tc1llN2FJQmNRdnJrOFl2eGpwXzJyc014QjdMcWE5TVU0b0RqdWZKWUZJZ2tKaVNRbkt3SFdNT2dMNnZZVExiVE9DUHp0elRobWRjT2lQM0hDWjF6Qm9DMWRoTGlF0gHkAUFVX3lxTE9kbWdWZ1FVaVppVkFKTmtjSXdWZGhPd0tEdlR3TV9WczBEOEFnbWJjQVBQNmhDTkktVnVYaC1PVWRXRVhjemZvRjBoS0hCaE80TlZnamZtcnRKYVVobklSaDNCa2RGV013bHQtZV9qVVl1VnBUN292c0VHWnBVOVJOVXE3Z1FOTVVUQl9kUlVMZDZWWF9tRGhBZXMzX1BodHFZZFF1TGRYZC1ybzlRYXp2WlRDYURSb19iLWh3b05kOVBIOGFGTTVWZlBWaGxNdUc4RnczVlJ0WDBCcnJTODdDTEpDTQ?oc=5",
+          "published": "12 Nov 2026",
+          "date": "2026-11-12",
+          "source": "CNBC TV18",
+          "negative": false,
+          "positive": true,
+          "event": "q2 results"
         }
       ],
       "signals": [
@@ -9232,6 +9283,11 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 11 Feb 2027"
+        },
+        {
+          "type": "corp_event",
+          "level": "info",
+          "text": "Announcement: q2 results"
         }
       ]
     },
@@ -9371,7 +9427,7 @@
         "rev_yoy": 69.0,
         "profit_yoy": 78.9,
         "q_label": "Sep 2026",
-        "pe": 78.679085,
+        "pe": 78.874596,
         "pb": 23.206972,
         "roe": 35.1,
         "de": 0.22,
@@ -9403,10 +9459,10 @@
           "event": "acquisition"
         },
         {
-          "title": "Compare JAYSHREE CHEMICALS with SOLAR INDUSTRIES - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWZNXy01OXNTbUF6M3JWRThMUFREUXpnaGdWSG45bHYyY3NqVXpUazlBSmhvOEZFRTBSbEtNa0pZc3ZheFFXbEJPRzl0czV4UTFoNjhnMkpNb1AwNGZ2cVM4elk4Q0RQNzFwaUF1cjZUT3RIcUY2TUxwNW5Dd0VKNXlreFREZHlqZTl1VDZkODItMGhCb1ZrZ2k0bHFMaGM5dEZIVnhMOEE?oc=5",
-          "published": "27 Dec 2026",
-          "date": "2026-12-27",
+          "title": "Compare SOLAR INDUSTRIES with VIKAS GLOBALONE - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVNZWXp1YnEzcHYzdlVwNVFYV1c2eGFjY1BxU1ZxdlhySVlIR0JpMlE5ZnBhSjZQRnlDS3Atb2RkdC12T3FvSngwcXFUa2h5MWZEUi01NHhzSHhsREc5UFp6MFR3cHRFQUVhZFpLcFVYenZxdU1JSEdQTUNUcVNLR3kwMk1nT3lkQVdVM09RWnptMEhYZThPa3lodFBxMUdnckE?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
           "source": "Equitymaster",
           "negative": false,
           "positive": false,
@@ -9596,41 +9652,41 @@
       "cross": null,
       "news": [
         {
-          "title": "Ambuja Cements targets 8% trade volume growth, INR4,250 PMT cost in FY27 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTzBXWjl5YzM5cEthV3FUTlZIRHhNemJaMF96c1pmYi0tOVFDU1lDSWJWM1Q4Y2x5YV9PZjBFd0xmSUVtSmRsYTBvcmVCUHlHUmFWai0yNXYxYllnc0ZGeEYyOFNkRkY5RzctaE5Xb0JKbERzbkdPajNHVEpYdy1HcWtEUDV3RU51Q3A5eHJfb3BKc0lLN0QwWVFBZDdvNXBnQzRtN3c2ZFVCOXgzVnF5QnAtUzhIQkFURjJB?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "scanx.trade",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "LCC Projects Share Price Rises 9% After Securing \u20b9565 Crore Orders From Adani Cement and Ambuja Cements - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkw4Y3FtZzI5Q0psZTVJdmFHT3FxdmFyVEJjUTFLUkJEN2Rnbi1YNmYwTF9VeEZFbjhwZHNKRG5JR3ZuSk51bGYycFI0VlZESFRoMFk4bUd6R1J4cU5ZUkJCLTZ2VUZxRmIxWG1yR09LTXdKZUR0cGRKNFN4SDk0Nl8zRlNMNnZkMWZIbGpRNWVvSjZIcmo4WmFXUU1iUVlieThLVTktV3JYeXZGbEtyN25ZcEJ3U21BX0NiSXhJZElDaktsQWVXTjc2d0FqOWRtcFdKYW0zUWd4Rm83dU1EdHJKejg?oc=5",
-          "published": "21 Dec 2026",
-          "date": "2026-12-21",
+          "title": "HCC Gets \u20b9375 Crore Contract From Adani\u2019s Ambuja Cements to Build 2.9 MTPA Grinding Unit in Maharashtra - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLUdNNHBHMF93RGZOSFRoTDZVcklzTDNDcVVVSVhhS190TUZpdlBiWVhZY09DNi0yQm5tQmVrWGIxYjhmVzE4ZFRXMG5YSWRIdmpFQlBVQjZxX3lGc2lNWmhVaGZMMDZlNGRKNHpEZWR5dHQ0am5ySjJ5MDZuQi1JU2EyOXY2YVM3RWwwS3JNWk4wcmpyQmdMdDFxMXZkUGplemxSZE9PWEQzOS03aVNZV0w1Z1BDOWlRTXM5ZzhqbURpVldSUFNFVUNrQnVDZVlRci02WGFB?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
           "source": "Kotak Neo",
           "negative": false,
           "positive": false,
           "event": null
         },
         {
-          "title": "Ambuja Cements Share Price: Jefferies sees 20% upside on volume recovery and cost cuts - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNVBEZjJYQXpWdm1TX3QtMmlHR0lYbjBMTktTM2VlX1IzSkdaQXBGT292aWRuUHNRSy1ESUNoZmNMUG9aeWw5LUZoTkpHQnR1T2s4ZVpsLWdLYjMxcEJyN3hMc29iOUkwU0VaeHFpTDNIeDhMTXVzdlA4OGFIVktmSjE5dnBxcUdwcVZOWTM5elVrVXFlMkc1VEdFRkh1c0wwb0xuU0NiQnh4M29mdFFaUDZzOWZpWGJJOVBaYUY1OXpTalJhRDVhMUlHV2VTYmM1UlJOem5PYXpVMmQzTnpVdG5jRXZPZ9IB6wFBVV95cUxQeUZqVmNYQnpkUVdaM0U2QVZlekd2WTdXTGFHU1c1eDBpandQQ0NoYlAyNFZ1UWdhRXdqMzB3Q3dKVkhCSEprTFNCMmJtWmFpbzh1OHg3a1hlOEZVNkFaTUlhZjNxRnpVY2xLeF82WDdfUzJmLWVwRVZpTjd2eUhPeEFtMVp1QXV6bWs4dVozN1lFWXJFS3pVUVZPZE43cDRNc2hfdDY5SmFGWEZPbXEtb0hHcDhVSjJaZFVCZ2c3YjFVMmdZajZJOERyUjBkSFNsRDAxUnRwRWpFck1hd0tYd2NNQWszLTZWWWRR?oc=5",
-          "published": "20 Nov 2026",
-          "date": "2026-11-20",
-          "source": "CNBC TV18",
+          "title": "HCC secures order worth \u20b9375 crore from Ambuja Cements subsidiary; here's what investors need to know - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWHpNSWFRbTNLTmxhbk1PbzQtRnp1cmRLYWVsM0FWa24yR0tpdWpGMzJhN2w2aENLckVMTmN5cUdPbncxZU9BLWFTX0hrb3hRNUhYOHYwM3g0eXlGTmtOYkJsckVFdk9haEx0blBaX2szRmpXTXhieGVobDVCMWVWZFhNNFJZOWx2WGFaRTdFcVFkcDdRYWVPMy1QTXRQcjZjODRDUC1jT1FOLTZPRFZWaUUwNkFnMFZmMHZzUzdENzhDOE82a0lhdGZfQXJheUt1VnZKYUNGVmw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Upstox",
           "negative": false,
-          "positive": true,
+          "positive": false,
           "event": null
         },
         {
-          "title": "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNGJCX1ppTnRUbFRfWmVhcVhtUmN3Rkg4cXJPUXhQelQ2cHVQRlJSc3MyNE5RTFVycFNqdjVpVkFQc19fYUliVlVYWjl1T0VTODl6Tm9uYTZPTVNIMzEtQW1pR2dfUVl6SHJXUUVBT3ZNWTZvc29HT3d6VDNyQ2VySnhhU1d0TzVJV2lFMGlfMldZQU94U1hoc0tHLXJwVkdfTkMwZ3AtT3JqWjBzZUZ4dXhYelRXMUZlMkk3NE1JeTRndnJlaHpsRnE1RkVkbVVvQm1fSGdn0gHbAUFVX3lxTE50bjdDdUJhMHAtNG0ya1FHVGwzYUxKRzNCOGVlaGU4cDFFT1BzNWFpVmUtd3ZORmdmQTJqTmt1SWxqZTVzSS1ucURrdDV2NFRUTC0yRUlZUlYwd1I0R3hkbWR3R3hvOEtWbG95MkRudGdSaURKRTdOdkFnRVBQaVVOdzdZMjVnTjNZT2xiT3RNbWhkT3hCelZ3RTc5YnVCd3VDUTZSdXdlZ3dMZzIxaXFrNmItVzF3djM0VFdseko5dTJGOS05UkN0bnZud01KcjMydldTTmRPUHUwRQ?oc=5",
-          "published": "22 Dec 2026",
-          "date": "2026-12-22",
-          "source": "Business Standard",
+          "title": "HCC bags \u20b9375 crore contract from Adani Group's Ambuja Cements for Maharashtra project - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXRwSFI3YlZCa3B6ZHg5V1RhVm1KYS03LTJ5UVo4d1lCQVM3cWZHOGJoS1Q2ekpFTWk4RnpGSlJJTlNmV1oxQjBpWEd1eVk5N28zMHk3VEF6eW9GbFo4MUxKTmVDZ1JBNWQxLVVZQk9yYWJyU1lDYUVXOGRCVGNCcFVMRkk0b2RsLTFDVV92bzhwUGVGQUdfSEVpV2JjM004YWprU0QtX01Db0tDUlAwSHJHRW9uV3JCc1RrcmtjUEtUdG1LOWtiUGpYVjhRcXN4b3ZoazM0S19fZG53d21obzl2dEpGZ9IB6wFBVV95cUxPWng1VWdTM0NTRWtFVF9YVnU0TEZELWg2UTFKRm9tbjNCcWIxZmEyQklyNnVtbU1scFRWd0p5azNJWG9FajI2NTZmZ2VhNnFLSzFZcXpZb3NGZDhNZG9ncTM4WE5jRHFOVUw2c0tLNDU0RnZpaEdsbGlpTWtiTWdMU2FFaWItQmM4aU9aNjZMZWl3cVhFdXdzb19FWkpOYndnLVZud1BUc01tZ3VPa29wRjdRdmt5d3dETHh5R0p1d1VLcXNoWS0tOGdEZVZCOHFUUWFMMHdLZ0ZfM0lPaHFIbjhtdkNIeXFxaUZF?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "CNBC TV18",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Ambuja Cements targets 8% trade volume growth, INR4,250 PMT cost in FY27 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTzBXWjl5YzM5cEthV3FUTlZIRHhNemJaMF96c1pmYi0tOVFDU1lDSWJWM1Q4Y2x5YV9PZjBFd0xmSUVtSmRsYTBvcmVCUHlHUmFWai0yNXYxYllnc0ZGeEYyOFNkRkY5RzctaE5Xb0JKbERzbkdPajNHVEpYdy1HcWtEUDV3RU51Q3A5eHJfb3BKc0lLN0QwWVFBZDdvNXBnQzRtN3c2ZFVCOXgzVnF5QnAtUzhIQkFURjJB?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "scanx.trade",
           "negative": false,
           "positive": false,
           "event": null
@@ -9710,6 +9766,16 @@
           "event": null
         },
         {
+          "title": "Stocks to Watch for December 1: Grasim Industries, Bharat Petroleum, Tata Group Companies and more - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmRfYmFKNWVuM3ByVVpnU3dxTTFOdkxENXF2VjN4YlczVHJPMkhyODJ1S25pRl9rejczVzNTM2pNSDNZRkJ4UVhwVVBkY1lFNEVZY2NfNTZQU2VndzU1aUhhTjhMWTdRVzZZT3lJSVJIRWtsRlM4RDh4aFZobXRNZzlEN1J4bkw3UFZpWHdnR0xhblJuRzMyeFladk5CVTFPaWcwQ3FzMDhacGx1VGlQS2JYRVhLV3J6MlNFeGk5aWJCTk9PQUdkYktPNXLSAdIBQVVfeXFMTkxtN1otRjd4UFJMOW1BTHZFQnFpeUpfVmdEcUc3dDdqc0ttRDgtNm9SeFFiX01Rc2hXY0IwaC1uWUgxbk5VZmlEdGFFWEdkMzhBaHVsX05pTHAwRjc4djEtMkJFMkJYSnBNRjFXUGdnSzdNZmlvUlpkT2diUjRVV3V1V2xaSXhBOEkxZ0VscXZsWVhMWEhZM2tNYTc4WHYzQWNDTzV6NmpjQlJlemhjNHpUTjNwUTVERFNweERiMDhSbzdnUEk2NE5fbW9GS1BJWXpR?oc=5",
+          "published": "30 Nov 2026",
+          "date": "2026-11-30",
+          "source": "CNBC TV18",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Grasim Industries Ltd. Market Cap \u2013 NSE:GRASIM - TradingView",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTWEttajUwZHlSOGpJckN4emlOblJ4Y1BESDhranVZQ0VhRF9yN0VUcWdQcXBkWDRlbldUc0xjOGNxWjA0THloZmNPOFMzd1ZwSjRBMzF6WUdReUZvTzMwOWdMekpkSU5rV3ItYjBuSUk4dk91SVVHWA?oc=5",
           "published": "23 Dec 2026",
@@ -9728,16 +9794,6 @@
           "negative": false,
           "positive": false,
           "event": "buyback"
-        },
-        {
-          "title": "Stocks to Watch for December 1: Grasim Industries, Bharat Petroleum, Tata Group Companies and more - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmRfYmFKNWVuM3ByVVpnU3dxTTFOdkxENXF2VjN4YlczVHJPMkhyODJ1S25pRl9rejczVzNTM2pNSDNZRkJ4UVhwVVBkY1lFNEVZY2NfNTZQU2VndzU1aUhhTjhMWTdRVzZZT3lJSVJIRWtsRlM4RDh4aFZobXRNZzlEN1J4bkw3UFZpWHdnR0xhblJuRzMyeFladk5CVTFPaWcwQ3FzMDhacGx1VGlQS2JYRVhLV3J6MlNFeGk5aWJCTk9PQUdkYktPNXLSAdIBQVVfeXFMTkxtN1otRjd4UFJMOW1BTHZFQnFpeUpfVmdEcUc3dDdqc0ttRDgtNm9SeFFiX01Rc2hXY0IwaC1uWUgxbk5VZmlEdGFFWEdkMzhBaHVsX05pTHAwRjc4djEtMkJFMkJYSnBNRjFXUGdnSzdNZmlvUlpkT2diUjRVV3V1V2xaSXhBOEkxZ0VscXZsWVhMWEhZM2tNYTc4WHYzQWNDTzV6NmpjQlJlemhjNHpUTjNwUTVERFNweERiMDhSbzdnUEk2NE5fbW9GS1BJWXpR?oc=5",
-          "published": "30 Nov 2026",
-          "date": "2026-11-30",
-          "source": "CNBC TV18",
-          "negative": false,
-          "positive": false,
-          "event": null
         }
       ],
       "signals": [
@@ -9808,22 +9864,22 @@
       "cross": null,
       "news": [
         {
-          "title": "F&O Strategy: Short Cummins India - BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWV1OGFIUGhSY0ttWG1YalRBdERHVVVQZFktaEFxcU1ZVnA5WHkyVGVKbVBVMlFQRTJCMHRGa3FnNGNYazBSNmhVa05BMmpfQ0NCQmwyVDRSVGk3VlVLd0tSVWtzcC1RaElzeUpFS3dENlNSaUdnenljT1pCZmVMcUQyTExhdHlFc3VkdFl3SGZYVmk0TjluT2JTOGtjMkpLV3BQakptZ0FCbC1qNFgxbDJLbm10aEEzVlBvb9IBwwFBVV95cUxQRHYzcHF2SHVvdC1zRTZzZGV5dTdjQzdHemdJSmpIOUU3VXVSUFZaNWJaYTNhT0VoYWl3VjNBNnFaZHZGVlp6Uk5qSjRmZzRHYlRBaG1pZWROTF9YcnVFaTFQZ201blI1LVdrU05DdHN0TEZwRkRpVWJ5aElXLWpDRkRncmhvWUhBSzBpWk9UV20yTmRZQVF4Q2JfOS1LUkpyNUM2VVEwUFdzeDVZMWE3TkFDWFBxbUFZQUZxNlYzQUlBaDQ?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "BusinessLine",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Cummins India Shares Fall 14% After Q2 FY27 Results Miss Estimates - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUm5vVVVJVHhVMGwwalQ0NXpUMlBzWHMxcEpDaGFadDF4WE5KR3VtNWI1LXRNbFBLTi1Fa0w4NFhHQmMyQ0VaU2NDWDkxZ3ExNE5KNHEzS1M1WFBGeXNTcjVNRElNNUNHb0Z3UWY0V0kwMWluNE1MR1E4cm8yR3dDcnZLWVBSTkNHcjdB?oc=5",
           "published": "05 Nov 2026",
           "date": "2026-11-05",
           "source": "Kotak Neo",
           "negative": true,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "F&O Strategy: Short Cummins India - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWV1OGFIUGhSY0ttWG1YalRBdERHVVVQZFktaEFxcU1ZVnA5WHkyVGVKbVBVMlFQRTJCMHRGa3FnNGNYazBSNmhVa05BMmpfQ0NCQmwyVDRSVGk3VlVLd0tSVWtzcC1RaElzeUpFS3dENlNSaUdnenljT1pCZmVMcUQyTExhdHlFc3VkdFl3SGZYVmk0TjluT2JTOGtjMkpLV3BQakptZ0FCbC1qNFgxbDJLbm10aEEzVlBvb9IBwwFBVV95cUxQRHYzcHF2SHVvdC1zRTZzZGV5dTdjQzdHemdJSmpIOUU3VXVSUFZaNWJaYTNhT0VoYWl3VjNBNnFaZHZGVlp6Uk5qSjRmZzRHYlRBaG1pZWROTF9YcnVFaTFQZ201blI1LVdrU05DdHN0TEZwRkRpVWJ5aElXLWpDRkRncmhvWUhBSzBpWk9UV20yTmRZQVF4Q2JfOS1LUkpyNUM2VVEwUFdzeDVZMWE3TkFDWFBxbUFZQUZxNlYzQUlBaDQ?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "BusinessLine",
+          "negative": false,
           "positive": false,
           "event": null
         },
@@ -9941,21 +9997,21 @@
           "event": null
         },
         {
-          "title": "Stock to buy today: ABB India (\u20b97,445) \u2013 BUY - BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzRUZV9PZkxxRTEwa3hGYlVLeVZyVkE3S3p5UUV4M21aZXF1dzNCSktRUGlhQmtGYUJRRW5hZ0N0QkRLaERhR184ZDk3N1F1VTdEWTRCM2NaZU10YTg2cUpWeUV3X1ZIVzRRNTlrYW9Wb3NxOW9CbFN5dzRhc3YtT3MyWUpUbjhrOW1MbUZYeWNTTVljNVhlOGNfRE1nMEdnMzlhN2Y2ZFkySUNZZnc3cjZ6MWt4ZE4xSU5kNWMwbXHSAccBQVVfeXFMTmo0SG1zcUFRbEN5VFdMSUFmdEdpYzl1UTJ6UUVLNHdEdEVxQy1rTGNkR08tbGNYYjBrUWhoNEJaUHNseWtLOFV2SjJjQlByLXREQVAtcUJrVDRSNFk5bnhOeDhuVDVkRGxOYnRyYnM3bV9NczdwbUVrMkREUUNaWmJFM3VpTlpYRU9sR3NIbkMycHFFX3BsbnBfZm1vclV3TndEM3R3RjJqZ0hOSTJWR1JEYmtIbFhpRGMxQ3ZVcXpxQzVqYklzUQ?oc=5",
-          "published": "03 Dec 2026",
-          "date": "2026-12-03",
-          "source": "BusinessLine",
+          "title": "Compare ABB with - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzJoa1lWLTlobEU4bmc5UTkxTnhDY1dFVGxXMmgtOGp3YklzZFhSYXF1bExtaGtTYy1tZTBpRFE3NXVLa2hFM182S0Z5NURIS3VTRXE4cmhRbi1SREI3T2JUem1jd3FFZE93UlpxcDMzMHVLNXByVjl6MUdSaVFvNEZiQVQtcU9pOVdSYkg3ejdzcXdITUV3YzdnZm5qQ2JxT2c?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Equitymaster",
           "negative": false,
           "positive": false,
           "event": null
         },
         {
-          "title": "ABB India Q3FY27 Results: Orders jump 56% to record \u20b94,733 crore - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNjZKYjhpMmp3Zk1RZlI1VFlNM3AxWVNqUjRqTDh2eDVBdEhjVExSb2hPRXNjRWQ0c2hEdWUtUDZIS1FRczRkZXYwWEpSenI1dzVQZ01xUGw5cW43bUhQbENGb0hSaVBramZpMUE0RmJMalhlb2pteXpmcGptWlljR3M3NTdLZTNwUFlRMGw1cHZseTR4NzhlTVhTd1JSSGQyeFBBY0RB?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "scanx.trade",
+          "title": "Stock to buy today: ABB India (\u20b97,445) \u2013 BUY - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzRUZV9PZkxxRTEwa3hGYlVLeVZyVkE3S3p5UUV4M21aZXF1dzNCSktRUGlhQmtGYUJRRW5hZ0N0QkRLaERhR184ZDk3N1F1VTdEWTRCM2NaZU10YTg2cUpWeUV3X1ZIVzRRNTlrYW9Wb3NxOW9CbFN5dzRhc3YtT3MyWUpUbjhrOW1MbUZYeWNTTVljNVhlOGNfRE1nMEdnMzlhN2Y2ZFkySUNZZnc3cjZ6MWt4ZE4xSU5kNWMwbXHSAccBQVVfeXFMTmo0SG1zcUFRbEN5VFdMSUFmdEdpYzl1UTJ6UUVLNHdEdEVxQy1rTGNkR08tbGNYYjBrUWhoNEJaUHNseWtLOFV2SjJjQlByLXREQVAtcUJrVDRSNFk5bnhOeDhuVDVkRGxOYnRyYnM3bV9NczdwbUVrMkREUUNaWmJFM3VpTlpYRU9sR3NIbkMycHFFX3BsbnBfZm1vclV3TndEM3R3RjJqZ0hOSTJWR1JEYmtIbFhpRGMxQ3ZVcXpxQzVqYklzUQ?oc=5",
+          "published": "03 Dec 2026",
+          "date": "2026-12-03",
+          "source": "BusinessLine",
           "negative": false,
           "positive": false,
           "event": null
@@ -9998,7 +10054,7 @@
         "rev_yoy": 10.9,
         "profit_yoy": 3.9,
         "q_label": "Sep 2026",
-        "pe": 91.541245,
+        "pe": 92.75312,
         "pb": 8.516011,
         "roe": null,
         "de": 0.02,
@@ -10020,11 +10076,11 @@
       "cross": null,
       "news": [
         {
-          "title": "SIEMENS ENERGY INDIA LTD Share Price - Live NSE: ENRIN Stock Price & Chart - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16LWNkRXY1eERfU0FxcWpWYUp5SklrOTRXYk0zSGxuZUF6TE1ZVVZEbm9rTXFBRXpFbnNjZEVDMkN2Y3BweGp5MS1Nc05jeGhGRXhzcERaaFg3VEU5eVZLZHgySS12UXFFRlVRTFJGUkw?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "Upstox",
+          "title": "Siemens Healthineers AG: Release of a capital market information - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb1lBWXRxSnh4am1fT1ZKa1B0VTBEMEJmZEtVTDlJME5aTkVNVlE0VjdiV1Y3aU1zTkVyU2dCSTl0YlRrV0J4UFFMbVE4TVZJdmFqa2RxS0U0Mlp3UE5MdEZMSjAzMUpzYVFDS3k5YWhUcjdxVHlXaXVDeWNyTHlXYXNqdUVaUkRqanhKYmxLZDZKQ3ZDYk9Mb0luand5bjZoSWY4NGNCSXoyMHo1OHNSZXZpNXFzVndX?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "TradingView",
           "negative": false,
           "positive": false,
           "event": null
@@ -10040,21 +10096,21 @@
           "event": null
         },
         {
+          "title": "Siemens Share Price Extends Rally for Fourth Session After 12% Gain in Previous Three Sessions - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZU81bUUyS01JVlRCZE9zYk1xTHA5RHhrU2lWWWU3SThkblJMR2x1Q285LUVZTnRPX05OcVBiRDNOZlJQcWszYm8wd05mMlo1cW03VzhMMVJNR0JzdDBuQXlPVDN5dDExd1JwR0I5SEpLdnpDTWxySk1ZUmNuN3ZOcU1DY1NFSG5CcU5IeW1uQXhEeHFwMGZYNmMxaFktdFBYSl81ZERCYi1NSlFwLWNLeE1jREdRSWMxaTNDMjdaN0Zzd1gwQTluMXBxY1BCU2VPWkdzcFhB?oc=5",
+          "published": "17 Dec 2026",
+          "date": "2026-12-17",
+          "source": "Kotak Neo",
+          "negative": false,
+          "positive": true,
+          "event": null
+        },
+        {
           "title": "Latest procurements of passenger rolling stock: Alstom, Siemens Mobility, Hitachi Rail, CAF, Toshiba, CRRC - rollingstock",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRHRmbW1oUGowLW82YnRpT094ZGZFZVpHZGZxZTZfdnFFWXRVTG1iMXdaWUxYckpQVVMtR24xZnN3TzJHSFpTSy1JX3RMOERqVzZiVUxRTG5sZ1lvcHhsYnFGZVpmc3o3eDV0aGNueHFVWnFqM211X0p4MHR2bHdzTm5SdGtINnFaMFBxMVo3SDRoR2RoVUVaRW9RNEp4TUE1azFtdjZ5ZjVuUUN6akFNdnhTUWJMeTRlWWxtTUNLUHV5eV9pZTRIZVdZOUEwUGhYR0JIUno2NmtLT1JxQllv?oc=5",
           "published": "27 Dec 2026",
           "date": "2026-12-27",
           "source": "rollingstock",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "Siemens Energy India Limited Market Cap \u2013 NSE:ENRIN - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SZDktWW1qVmNnUElueUZBOGNmNTA4TnozRHRDOXRnc3c2NUVfSGRrX2MybFVNZklCcGROWm1IVWxha3VpQ29ZTnhKb0pqTW5mMTU3a1NUdW9wYmxnbnd5MXJyMk9sdTE1dWIwVHlYM3NRZTZoQjBr?oc=5",
-          "published": "25 Dec 2026",
-          "date": "2026-12-25",
-          "source": "TradingView",
           "negative": false,
           "positive": false,
           "event": null
@@ -10472,16 +10528,6 @@
           "event": null
         },
         {
-          "title": "PSU dividend this week Nov 16-20: Cochin Shipyard, Power Finance Corp, SCI to Oil India - Check record dates and returns - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNGJHOXl2LU8tMXJsOHdrMHlkZ2U5dWdudUdCeUlDU1lueE9fbUxnMDNIaHQtRmlqTVlYTEZMT3VVTlBsYlBJckxmOUlwQWlrTzVMNk5HVEg3dEdnNldLMHRaaWx2MWY1dV9HSVVGS3hMM1Y3S2Jta2dibFJlS2RFZHVncjJtTnYydWV2UmRTdVdselJQRlhIYVFrWnVnZThSR0hnb0c3WWgxMUhOa1docUNtWW9aM0VQMTJIakRmYm9EWVFOeDJmckZuWFA5Vk5QZnJBQ1JJUDhidkxwakFwM0VISkJCMnBpUmd3TkVaY2Z3S04yUWJzZmgtb0lPSC02UFVjR2xUbzlHMmRFazVHQnVEY9IBmAJBVV95cUxNbnlYVl9iQTdkcnF2aEJMTVc5U0hPaXJLNXJ4MF91a0Rfamw4M1k1UklaZXpFV1I1eWNlN1Rmd181aV9HM0RuUkc3NFFCNmNXRDBoTTJET0RVd0RVUm9IaGgzX2M2T2dNU3BXVWY5RDB3ZmNNOFhWZWFUQnQtVzhlSy1xa2RZMG1LQURpOEFnVmtLaUw4dXZoZVdRQUlUX2dMd1Fzd1BfLWRYNUM2YVVTcGpsME9XdWRyZjltWWF2SVU3MnAxNWNxdG5iY1NzZUtwM2p0bWFBSWFick1JeVpwYkhyeWZZZ0RfSmtPWVVpMFBBYmZKT0hkWGVMWlJ3eFU5SFBBbDhqYUhZUEJIczhhZi1SMW42NzZt?oc=5",
-          "published": "15 Nov 2026",
-          "date": "2026-11-15",
-          "source": "Livemint",
-          "negative": false,
-          "positive": false,
-          "event": "record date"
-        },
-        {
           "title": "Power Finance Corp lists green bond on London Stock Exchange - ET EnergyWorld",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2NiNHpaQW5IYVNTYUFVQVlmM19xWG5BRGlVVGdjRGNCbnc4SDVibXZWRGt5ODNNcmRTTWlkVzVPVU1GRVFMeHp4WGp2bXNPUEtHRF9uUEJRZ2NISzVybXB1QmlYS19tYUpkd1RDd1E0ZERxYWdkU2NJWl9NNmFWMFF2UGxxMnZnR2JhWTlhMUd3XzF2NUNYaWNjdU81ME40aThlbmZ5dDNFODNPWjkxdGhaZHdTT3ZGUG1fNm5vWlIwMXRCVXVxMnlocTJGQ3BtVjNR0gHPAUFVX3lxTFBJOXpwZUh6Q2JJNVk4MlUyZmJlZl96MFc2WS1aaHRmTG4ydDRtMWViallWLW9VQk80aGdpNE9KVHUwUHpwVEl3eFE4SDJ4TmZUZjlZcV9OU0oyWXBMNlZwTUVLdTVWZzZseENYZEpteTBjaVM5dGxfaHJFbU5JT2RMR1haZ1BZY28xeEgzYVpzUjdQU2d3bFFQbEJLUHdabzBCd3Z5N3JlZUVSbnpZVGhmY1kyNV83TlR4TGlacG5FUzBTNlk3WS1XZ1Y1bnFLZw?oc=5",
           "published": "26 Nov 2026",
@@ -10490,6 +10536,16 @@
           "negative": false,
           "positive": false,
           "event": null
+        },
+        {
+          "title": "PSU dividend this week Nov 16-20: Cochin Shipyard, Power Finance Corp, SCI to Oil India - Check record dates and returns - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNGJHOXl2LU8tMXJsOHdrMHlkZ2U5dWdudUdCeUlDU1lueE9fbUxnMDNIaHQtRmlqTVlYTEZMT3VVTlBsYlBJckxmOUlwQWlrTzVMNk5HVEg3dEdnNldLMHRaaWx2MWY1dV9HSVVGS3hMM1Y3S2Jta2dibFJlS2RFZHVncjJtTnYydWV2UmRTdVdselJQRlhIYVFrWnVnZThSR0hnb0c3WWgxMUhOa1docUNtWW9aM0VQMTJIakRmYm9EWVFOeDJmckZuWFA5Vk5QZnJBQ1JJUDhidkxwakFwM0VISkJCMnBpUmd3TkVaY2Z3S04yUWJzZmgtb0lPSC02UFVjR2xUbzlHMmRFazVHQnVEY9IBmAJBVV95cUxNbnlYVl9iQTdkcnF2aEJMTVc5U0hPaXJLNXJ4MF91a0Rfamw4M1k1UklaZXpFV1I1eWNlN1Rmd181aV9HM0RuUkc3NFFCNmNXRDBoTTJET0RVd0RVUm9IaGgzX2M2T2dNU3BXVWY5RDB3ZmNNOFhWZWFUQnQtVzhlSy1xa2RZMG1LQURpOEFnVmtLaUw4dXZoZVdRQUlUX2dMd1Fzd1BfLWRYNUM2YVVTcGpsME9XdWRyZjltWWF2SVU3MnAxNWNxdG5iY1NzZUtwM2p0bWFBSWFick1JeVpwYkhyeWZZZ0RfSmtPWVVpMFBBYmZKT0hkWGVMWlJ3eFU5SFBBbDhqYUhZUEJIczhhZi1SMW42NzZt?oc=5",
+          "published": "15 Nov 2026",
+          "date": "2026-11-15",
+          "source": "Livemint",
+          "negative": false,
+          "positive": false,
+          "event": "record date"
         }
       ],
       "signals": [
@@ -10564,7 +10620,7 @@
         "pb": 0.7766741,
         "roe": 16.9,
         "de": 5.65,
-        "mcap": null,
+        "mcap": 739540926464.0,
         "wk_high": 387.8,
         "wk_low": 274.35,
         "div_yield": 5.0
@@ -10612,14 +10668,14 @@
           "event": null
         },
         {
-          "title": "REC Ltd Share Price Today,, RECLTD Share Price NSE, BSE - Business Today",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80MUVZQjZRSlVHUmx3Nll4M0xnX3Y2MXlsRXF2Wm0xMlFNczlET3NyZ1JmM2hHTzZvYUhBTC13R1dYaHlpRHM5TmVsVG9fczlLZHdNYzBONldPb2FZZm5OX3RQM2hMX3FVVFlsSmZEUEdVOGlEelBKdA?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "Business Today",
+          "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPalhqckplV0NobkpfUkU1VFlYZTV5YmpiWUFFSGdoRnNSTjNjTzFPRUYyMzcyQ0RTRGV3NUwzcUNWM0p4eGdDa3c4RjNzWHBMOWhWUHhoY1RMUFpGLW9rVFVnXzhxaW95dUlvMHE4RExlSTIxd0s5Rl9XRjVCWWJUT2QtRTBVWXlUZnl1WVA3RlhKMk15cEFqYmJvQ2I2NWNKdkRobnd4MnpmRmViMjE0cjhDZmZHaU5yc2M4MmJ5TWREelhnR1N0QTA2eWNma090bTV6NUtSNVYzOGNQenZITFlOUFNJV0R1UXJST3BvWThyanRrZWxjeEdwMzNKYWdzT3hWd3Jn0gGLAkFVX3lxTE1hTFRnTWMyaDVSbGpVbUFPeWJ5dE5JWE5NNHBYQWdNcXlOYUhuS2Rpb3QxYzB2YUc4SjBjc1diaU91N2p1WGNhbUVFZnJOd09qcHFoRmdnTHVpMlpOeU82cUVYeEtaX3VzLXFfQTkyR3dZRnVTMGp4aFlyTkViUi1VN2hMX3NvRmY3M2VJTG5Dclk4X0U5UXFwYXdEeklPT01jaTB5TDFBSW5yZXVUZG5TdVg5RnJXWWZfVzdZbTJ5NElOOEgydUM2elFHb0xDN09vcUdnMHoyRFJnbDZEYmNnNW9rWVQ0VVNTMDZUeTFySldFVmxEZEpsRHE5ZkI3Um5KdU8ta0JJWDlvWQ?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "Livemint",
           "negative": false,
           "positive": false,
-          "event": null
+          "event": "dividend"
         }
       ],
       "signals": [
@@ -10627,6 +10683,11 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 28 Jan 2027"
+        },
+        {
+          "type": "corp_event",
+          "level": "info",
+          "text": "Announcement: dividend"
         },
         {
           "type": "high_debt",
@@ -10725,14 +10786,14 @@
           "event": null
         },
         {
-          "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVkJaTE9MY0ZNNTFNT0p1YnRRX3A3Y2xUYTdyYXJpYW5sS09jWVdhclFucTRJQVh6NGJxOWhhUFlZU3FlY2o2MFpWV2hpejdaSWk4Ylp4dW1OSWFiMWxKMXQxUmo3RjY4MzZQc0VEZ3VHS05IRHVHajZJN2g2WWxubkZYbzhkZDQ1TDhqdmZwbHF1TzBienVrZ21WSmhHVGJIbFpqNEZ4VmQwc3psTTZnT25VRlhSWEhQQ2ViS0x0M3VBU3dIeHdyTDdNeDRnZVNfVjBRcGxPcVczbC1ydEVNZEgyR3V0ZHNUVGVOM0UtUWxtZ1pHd0hwNUZkR2JDN2FpZGtxQWxVVVBrMVAxTFo0bk8tYXTSAZoCQVVfeXFMUC1KN0FKVlNzRlotRDZuRC1WTU1xS0xNbEJUSVY5dDkzUWRKWmFSRjhDd1JQRF9QYWRkcDN1N1AybC1idFNVTjYybXpEX2oxYmFZSlVzbU9RMXV4QlVqV1FwQmJKZGc3QXpjTXhZUW04RVEwV2RLdEZwaFg4bGlRbXBwSWtMNzk1WmYtMGZzQk9BcThvNGRneHBrZmx3cS1CV2kza2cwZHR0aGZQalZCd1ZGSWdtQ1lMMHA1SURXdWVNVmVPbjlQQ3U1ZWpqaHZ1RkdnOWl1aGFRZ3NyRGJfcElFdjFhbjFZdDdUTkk2YTRsalBSRTYyVld2ZEE3ZWJRVk9GS3JPX3VKQmhQS0NNdjkxTHlvWHdhdXlB?oc=5",
-          "published": "25 Dec 2026",
-          "date": "2026-12-25",
-          "source": "Livemint",
+          "title": "Compare with NALIN LEASE - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajFkVWNSYWV4eVVmMnFIZkZPd3E4NXVOTFJyWngtbE5iVHdwd0gwWmVLVGc1QWkyME9Ubm9JdERxSjlfaWhORTJrWXZTY2RTdC00ejdIMUo4a1Q1b2ZibmxVdl85cENCQUJ5VnBQMnJLM0J2aG5YeHBxbFljSU55OUh4ZFlVUjVQTEEydDgyTQ?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Equitymaster",
           "negative": false,
           "positive": false,
-          "event": "dividend"
+          "event": null
         }
       ],
       "signals": [
@@ -10740,11 +10801,6 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 18 Jan 2027"
-        },
-        {
-          "type": "corp_event",
-          "level": "info",
-          "text": "Announcement: dividend"
         },
         {
           "type": "high_debt",
@@ -10819,6 +10875,16 @@
           "event": null
         },
         {
+          "title": "Bank of Baroda, Axis Bank, IndusInd: Banking stocks remain under pressure \u2013 How did NIFTY Bank briefly recover on Dec 28? - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQlhZd01pcS1JR0pBNFlqQ0RobThCZ3QxajZaQ3c1eXJVNU84bjVxWUFXNUhFS1BQYUY3SjcweWNIWXN5WGg4aEEtNUpoVzZSZkZIZ1I1U05lUWNJb1dWNkN1b0dxQUZVQkx4RWttY0ZkdERCRG80bUJUY0pxWWNaN3lSdWkydVVOYkNfMWdlTUEwUEF6U3JrQmpUVjQzY09sZFpXeEc2NWxYeVRuaWgzQkY1QzlxQjdUNTNXaXJ3bkRuTVhvdHhCWVVNS3V2T0lfRGNfcnVXenQ2c1ZCNERyRVpKSFU0OU01RjJwWUFjN2RBeHR4ajF1T0dSOWI4TFJ4WlV0LUNCRQ?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Upstox",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "Bank of Baroda share price can rise up to 30% as CLSA believes lender in 'cyclically sweet spot' - CNBC TV18",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTTgxVUtxMVM5Rlk2SFlmZ0pZdzdEN1pFYTFuTFUwbGlvM1U5TzZXUHFzcTc5WHFwVFUyNW5XaS01Vm4xTGd2VTF4MGh1SmVzUnJLWXp5dzJ0RDlKd3NoTWpYM1I3bWtscDRQOERoUlNxUlYzMS04ZWczSGFPR1BfeWxMNDQ3WnpIVzVHN2Y4WkhBeEVYZm9sRkt0T3MtX2U5aXdzbF9wVl9qTHdPWS12M0dOTVpHaXZ4WG5aZThZOFoxTEQ4YjdPV1ctdVJuQ2RJcklkbU5UY07SAd4BQVVfeXFMT203ZVdUWU9NSll3bzJidUpGOW51RTItZkMwWlFOd2FvZWg4ZDRVb2JTSzBPN0k5ck4wRXFhYl9VUzUzZEdHd2VtMFFNWGJ4Y1pWejBPa3JjYkpyUXpoZFYzVEFnVkJNMDY2bHhGdXBaTFY0T3ItYzVPLW0ybkRud2pCQjhzRURicTVVX2FraDJGTHZjY1FKUzhtVm9lWG1GOWxScUlnQllUY1FEN2gySmV3LWlmaEl1WXF2ZHcxV0piUGk1aDMzZGN0WEZHRGZ1VFNkZVRiV3A3Nk96N3dn?oc=5",
           "published": "04 Dec 2026",
@@ -10829,24 +10895,14 @@
           "event": null
         },
         {
-          "title": "Bank of Baroda share price can rise up to 30% as CLSA believes lender in 'cyclically sweet spot' - CNBC TV18 - LinkedIn",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDItTmlIdFRETmY2bFMtRGZHQ29jeVh1aFRqZzBzaVlaMWRWZUQxN08yS19YWUlxcFN1S3V0UEtkOUZtX2FDX2FtbDVBN0dsNzBWdUtNLXVDZHBvRXBScGpvb1JnY0JvZmJmYm95Snh0dkV1VWpaMm1ieEV0ck9nbTZqTXRnQ0kyYlN4NDRFTzVxV18wMkZHbE1pVWtTS0xsOXYxVHdBOWNJMzdfeWVrUElBREVmeTQ?oc=5",
-          "published": "03 Dec 2026",
-          "date": "2026-12-03",
-          "source": "LinkedIn",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
-          "title": "Bank of Baroda says no fresh data leak, links reports to July 2026 incident - ETLegalWorld",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZTVkTnpyN0ZuNHVmOW5DTFZwZTJ4VUJ1Nl90QnpYTThkckZwRE9yRFExZGxVNy1vWU1ObTcyZGtJWkdMS0xCMjRaOTdfVlNnN2JPbkN1bUhJbWhTX0xBR0hVeFAtZkpRVnBWZGdxSXNpVktsWlBvaVJkSEF4b1ZNSF91akpLa2Jpeng4WWVpakEtdkthblR5ejVXbmRFUXB3UU1qaUhvdi1TX0FZd3VPemZqdUpqaU1yRDZNRXBEZHI3ZEttMnd3cUFIdVJ6TFp3elFzdVZPVHZSM0Z5MjF3dzJtejRMQdIB6wFBVV95cUxQX3kxQkxZOHd5UUF1SkRtZGFjTndBamdvOHlRREd1Y1UwaWI3dzFHUFFkeVdvbVFQa0ZNVFdoanVTQU5BOGt1Vlo5TTZ0ajlhZ1dqTlNzU0ZxSXQ3NEMyQkl3V2Voa3R3aUtRTmVvT3FsaDV3V2dxaGJZU0RtVldOVUN1S1lPMjNGclRuWWN3aXpNY0hVSktvQ3F4Uy1WOTNucFVCZkVXSnVhYUFkRDVBaEVLTHBqdVlBSmVDZVRkSGYtLUZmc1dEV2lhNWppaXNGRjdDaURlN0VpaVU5NFA0NGljOVFab3YtTDlj?oc=5",
+          "title": "Bank of Baroda upsizes FY27 credit growth guidance to 13-15% after Q2 results - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2x0NklhMXZBaTBWdDFETU94b0FvSmdwYUphVzJVdE1qSTRUNHA1VFlMRmJXRXhJS3ZxRFZiWGRrWW8xT1JwcFIzd3dUdjlwR212M2ZsQU5sUVltQkpvMDc1RnlCUmdqU0hzWjRGRDkyVHphaTNQSGtwNDA3UGhrd1RZOVFNMnlSQ2V5b1FvSEI5S3FXQWJkTFBZNTBJeGtfVkNsMmpURHExMjh1ejBRTmpWNA?oc=5",
           "published": "26 Dec 2026",
           "date": "2026-12-26",
-          "source": "ETLegalWorld",
+          "source": "scanx.trade",
           "negative": false,
           "positive": false,
-          "event": null
+          "event": "q2 results"
         }
       ],
       "signals": [
@@ -10854,6 +10910,11 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 29 Jan 2027"
+        },
+        {
+          "type": "corp_event",
+          "level": "info",
+          "text": "Announcement: q2 results"
         },
         {
           "type": "golden_cross",
@@ -10913,21 +10974,21 @@
       "cross": null,
       "news": [
         {
-          "title": "Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YUWhPZzI5bGRHTzZpUVJaSnFIS3ZYbnU4WUk4TFZmZ21uR3k3X0FNSG1wZTY1UjlaLWtIY0RjMDBOLXNZdzRkY28xbjQyTnozbl9DOXBwRGxQT3FCZXptdi0zcDhhVzd2OVh6d1g4Qzk?oc=5",
-          "published": "25 Dec 2026",
-          "date": "2026-12-25",
-          "source": "NDTV Profit",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "What Should Investors Do About Canara Bank\u2019s Stock? - BusinessLine",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjFEWXM0YTI2ZG85RER3MjhraDdwRmxnVElJV3J4UTFJeVZSc1JKMFFhY29UeGRyZXJmRHBuTHlhT2VNSUh5M0JvRmNiRlhJZUU1S3F6dERqQmZhZ3dQRUZTRG8tSDhOZU92U1dfanZzcmhaNHh3ZDlFNzNqYTFTeXNZQWNWczl3MTd3aFZXS0tsRWdIdDhhMTdneVpwRjJsQU5DYWZYX2R0aE5hOENlYWxWVHNCcUxtRENmWVJMeWU4UVZMV2pUZVBFU05FNTN4TmhwazVULWkxdUFzcjF4S0lwMNIB6gFBVV95cUxOWmUyUUNpMnp0QnNDbHZzVm1kSDZIUEh4QVZCN1NDRjNKWERvbDIwQlAwM1MzUkNfT2JRWjVyUDU0dXgxTVVDR2c3Sjd5OTQ5ams5eFpyZGpRNXUwaWd3THVKcEtnVkVmMzJXTVNtVDZNQ1RURExCNElCcHZuYWpLV255RExiNm82eWEzTEtUWTZSeml3YWwySVhrRm82RWZ5dXJLRjlpSW5JTG1NNlBheUFlbEhieGFWaG9LWFJJaE4zLU9FU3k0U3llM05NNk91alpnZXlZS1paTkx0NnVvVFd5ZGJUSUJsN0E?oc=5",
           "published": "07 Nov 2026",
           "date": "2026-11-07",
           "source": "BusinessLine",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Canara Bank allots Rs. 4,000 crore Tier II bonds at 8.18% coupon - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWFhmMFF4ZWpWQndwOE1jNl9UWjFXS25qVDFpYnllcTJ5aUhKMmlTWEJldDllODlLOUhGalpQcmZRWmRwaUJlcVFJbjhsVkVQbS1NU2kzNHpWX2lRZ1NuSHlZMXVucTVvUWRPQ0VVTnBoaF9BQXNod2V6cnU0SEtvanFYbm5NT1R5N2pieXdBSTliTjNfZHpPUE40WUE4aGlCSERjcmtxZW5nUUg3ZVRiUg?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "scanx.trade",
           "negative": false,
           "positive": false,
           "event": null
@@ -11042,11 +11103,11 @@
           "event": null
         },
         {
-          "title": "L&T, Union Bank, Zydus Lifesciences: Top stocks to buy; check price targets - Business Today",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWlpJclRDV3h3WUJFYWNhaUtDNGJ2MGdyMU96TEdtVVlsX1pxaTVxQ1JZZGdmbmxRc3k1VVdvbWp3ZEdFcEFqUUJDRXE5RjlkX0JUU1l2Y29scFEtS1YzNklWUkhmODBTdW96WWE1UDRreElRblpKMzZiWmtSb2RZY19VY0xGdGdwTUNHVG0wWkFNSEluZ3hwbGlZMlRrZ1F4ZlA4TThjcWl2VVNFelB6LS1Ua2FFeFNURUxmLTRTYmZDUlpFWTlTd000MEJPSG9iNi0wMGdndmJPNm1oakpTR9IB5gFBVV95cUxORkpOdlRpMXlVSmVVdTRSR0FpZTZjcGV5RlZKbDVGdC1jQ3ZwVmpmQ1JJZFIwRU9UeVllS1FGcE5GeUgwQ1MzYWZFTnQxMjdiUFJzN3VCZWJvc0t0Szc3TnZodUFnd3JLQkhZMTlJTzlPajNLamg1ei1NSjkzdS1kcjl6WlJLRGhIa2V6ZnktZFp2c1gzTkdoazlwb3NFN3hNUmtjRTFEakJNR2NneUNWU2JXYk5jOTRoTFc1Mmo4WTM0R0YzZHl1YlJqNEFsSnl6LTRwazBYbV8zeE1fZnpKZTN4UFJqdw?oc=5",
+          "title": "UCO Bank CGM Saroj Ranjan Nayak deputed to Union Bank as CVO - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVdXam4tb2pJX1R6Q0tMZEZKeVo3cFlERHdpbDZRQ0J6ak1wNG1aYm95VFVjMmpQQTl3YkhIdGQ0WFZxNWo3YUR5aW5FY3BSM3U3M1B0OUhKZnlVVmkzUGd1TU1tbFRkSTVWUFhSbHNrSXE2RXVSbFhaNTFZQ1hnekhGYnAzQTg5cUlFOWMxM3BjMjN4WjFDUDRCcGF1dHBjblZ1N0RNRG1UYmpWSHdsOQ?oc=5",
           "published": "28 Dec 2026",
           "date": "2026-12-28",
-          "source": "Business Today",
+          "source": "scanx.trade",
           "negative": false,
           "positive": false,
           "event": null
@@ -11146,21 +11207,21 @@
           "event": null
         },
         {
-          "title": "Punjab National Bank Reports Q2 FY27 Profit of \u20b95,532 Crore as Net Interest Income Grows 10.8%; Share Price Jumped 8% on Monday - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVo1M0hmRkkyMGVIMHNDcVk1M0ZDb1lFb2VOeG5lOF9KeEREdmFxVmZxejRHNGI0aGNMRm1CX3ZTU3NfQVpsUzNZY0FRRkhSd0EtQS1LcjE5YVFNRTRuM3Y5NDVHcXI0MElvM1c5RWFpMTBYcTVtTlpIVDlXbHVzS2pFWjFqQVdHOWhpNG41NGZMR0xNaFE?oc=5",
-          "published": "19 Oct 2026",
-          "date": "2026-10-19",
-          "source": "Kotak Neo",
+          "title": "Punjab National Bank completes investor meet at JM Financial Xchange - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeThDZUxyUmRFaFVuTlQyWEs5YmdTaGpnSzRPdWhsSHc1c3g5MDJDWlFaamNUUlc2UHpIbHcwSlFHZjlBVUZ4NFc1TW5uN3BWWkFfUTdvMTdXak5oZEVKWktfamh4cFA5MW1kNmMzMkc1d0ZDZFpsNGtMZ05VQVN3QWRtU2VtMHdSb2xTVkpFSFdGUG5IWjFYbHVIVERTZmcyS0piQ0I2TmhPSWFMNmVfUjJIYjBJQ3c?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "scanx.trade",
           "negative": false,
           "positive": false,
           "event": null
         },
         {
-          "title": "Punjab National Bank vs RBL Bank Share: P/B and ROE - Univest",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVBkMDJud0ZkY0ZDVk1TR3FTMGxGYk8wdDFNanAwaWtHc28tVlM4NENKRkY4MGVuS1JVVkxmRXlRSEtQZFFYZlM5T3Y2T183dVdYU25jX2loNDg5OEhmaWUtWW5SOUw0OVdrNV9OVjFYNnQyTW5Sc3dtUXNWaXJUTzhuanpnQQ?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "Univest",
+          "title": "SBI and other PSU bank stocks eye a big FII money trigger. Can the government's 49% plan fuel a fresh rall - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONE9RbGpjVE9ieUlvUjE1YkNWUVhIcVVrR05xOXYzNkNZeUJNV0xpQ3ZtUUZUUU4yN3oxLWNrNGZ5dVZFd25zSUhTX0hXX0VBa0JsSTFWM19qb0NkdHdrbExSNVpSU2duWVJnMmJYMnR6V1A4WlhjN21TZEhhc3NrV3M4RFVSY29tZ2l6VU1XMWhuZVMtdDdFLUg0TWd4VXlvUlFjSTgxczZqTjFnWWpta0lObG5jQ1FaM19UdUlIWmdkaU5BOGtBV3pnektkR19VVzVaRXdqOGI5ZFdMQmdkRkc3TDJyM2Rncjl2aTFZZFpqSTJ3RWxJYV9zWG9FQ241RG5PNV9ERjVkd9IBjwJBVV95cUxPaDlHNUxyZlVGWjNseGJ4MTBPTXctcGV1NkttM2xhMXRjWTVWRC1XNFBXX1gxb1ZDZUxTcDZpdDdsbXpLNUxnbEJfLW9GY3RRV0FSSGFlTXFQcUxuWklDRGtZRmdleUJCZnR0Z1M0OWtFbEpmbl80Y0Z1eTJ1TlZLT01KZ1E5OGdDSWp1N3czRF8zZWk2eTktRnVtTXZZV196RTdfNkRra2ZTUV9ORXpxRmJJMEFpeHJ6cEpYRWpJNi1rRWZGcmhKc3ItS0o0eG5zRE1UV1pTUXB5QURGZGE4YlZVVWQ0ZHJzcGh2S0M1ZTUyUGE0elhaVnEtU0xpaG1hNW9KZ1kxU25hU0M0WnVF?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "The Economic Times",
           "negative": false,
           "positive": false,
           "event": null
@@ -11235,16 +11296,6 @@
           "event": null
         },
         {
-          "title": "Indian bank deposits fall $31 billion as loans hit a record share of deposits - PRESS Insider",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUlmMks1WnhINENhbm1mTUl0a0VfQ2x2N2pBNmVzX0NvMjNicUJ5UEpHZDBqWFJSME1CakkzQUtKbXMyalZnNGZsbjVWT0N6UVZXQ3RNYjh4MW45R2RRWFhIQTZqNlR2Q0NwYlNQbTNkMHozUThwNWQ2WUtFYzkwNzRVWDkySDJSNXU4Q3BwYlhUUQ?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "PRESS Insider",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "South Indian Bank share price crash: Bank stock down 5% - Buying opportunity or value trap? Check technical targets - Livemint",
           "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQU5tdlRzTFZFcGxmeTVyYVhYNkNJVWVuWEt3RWFQZ3kyTGpIV3JJenh3bThyWmM2MVI1VmFJLXBrdUNHVzgtSk9CTDJBR0RCU0pGdFAwWnNOWXhkMVlib1I5V2VGcnBrSExVOHZXMTZBVW1SdGcwWC0zZWt2TUFVaElmZjd6NlZadmJuaEY4MF9lWHdwTFRjZ0tvNXZQZUlpbEJhWE5BM1l5QkwtS0dpdFBBWWVfeVVxS2pqYzFHN1VRUWdUOFhkYlp1N1VSYkJfQzB6QURubFh0LTRoeUJKcXZqWDdfWkRFa0g2OEtJM1ZIeFZ1X1M4bVE2YXRuWjItVjljUmtPQWFNRTZm0gGSAkFVX3lxTE5OaU5HbE5YOHJZSzJPOGdIYWZHaFBYSk9qYVFPTHJMajhlN1V5dHBxaWZ1V0hxLTVTYjVhcElfVDJqem5mNFBieC1Gb3BKRlY1Um5aNWZneEZNcGJkcGtvMWxscWdWWGMweHFuZUdVM2VHYmV6X0EzYkcyWnFTQXZEZS00NjBaRkYyMTd5NldrN0s5OHliQUFxcW84N2RzQkZtZTZrdGhNYWU4VGc1amJnVHNJRGx3TGJ5UlNsQTB0N0x1OXpROWNVaEsta05QTTVZUEpzRHlQNUJkdUxXX1dBS0R6VDl6Qk9qdDRuZ0JZbTh1anJ6X2tCRXRLY1ZsNDcyeWlKdUMzVWZzQUVBWUFZQmc?oc=5",
           "published": "22 Dec 2026",
@@ -11255,11 +11306,21 @@
           "event": null
         },
         {
-          "title": "Indian Bank GIFT City branch secures $300 million in 5-year long-term funds - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZjNDdDU0bmVhYi1yNVJsNFRSRUdxTWVRR1UyaDI0Q0NJVGpCQTFWelVMRUxza3gyN0Z2V0pMR21EUElKblVrZlB4YW9xSnNMYmJRZ1VtUzVWSU9LSlBZWkJ2djR3bUVGLU1laVBPbXhhamlCSy1YUWZqRmVyRkIwdnROSzdaTFU4Wm15Wlk5T29GVzhQd0R0OUNWTFc1cC1zWERRMVRTTlFjYW1OTktuNmlJV1BhLWp0bTVsenh2dw?oc=5",
+          "title": "Stocks to Watch for December 29: Indian Bank, CreditAccess Grameen, Bharat Forge, RVNL and more - CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHpZMlR1LUpENGdYZEF2ODkyNEpmZzF2LTFjaFFySVJnMnNFTUdJSTFfRWxnUHItOXY5RFB6Ym9DWE9JaWpGMklDZ0tBRmVhT2NDSnduZm1xRzBWaGlKZzh0VnQya3BqTWkzX1BMQmktaXZGRDZGS1BENFloMVpscXkzazVUOVhjVW1sZUVFbUhVUlVCQmZiRXZpN2FkYmdqcUF5aXZ3ZlpzSUtyV1dDS0pSU3NZcnVfaDhoOGtkeVB2NWVYWHRLWV9GQ2NPcEhpUDRELdIB2gFBVV95cUxQY2FqNW1GYUNuN05sRW5Eb2UxcXhBYllqcjFTYXlOUUZBRldoVklWU2JTV3owVkxmM0JlNHE3ZE5ETTJMU0NtZFRqRmliQm1IM3FEQko3UktyckszOVMtV1BEQ3ZoOEFTVTlMb0x1cUtFYU1BeU0zaHZlRUo3S2hfZXhVX25PMER3bVlkNjIyQU00ZXlPYXZwcUFJX1loZndVS1NSUTdWa2NiT0tEYUM5eHcxQXdlT3RaMVJ1aFY1THRBZGRaaGdqLVJBQmNuNE9BOHlzQlhoa1d6UQ?oc=5",
           "published": "28 Dec 2026",
           "date": "2026-12-28",
-          "source": "scanx.trade",
+          "source": "CNBC TV18",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Indian bank deposits fall $31 billion as loans hit a record share of deposits - PRESS Insider",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUlmMks1WnhINENhbm1mTUl0a0VfQ2x2N2pBNmVzX0NvMjNicUJ5UEpHZDBqWFJSME1CakkzQUtKbXMyalZnNGZsbjVWT0N6UVZXQ3RNYjh4MW45R2RRWFhIQTZqNlR2Q0NwYlNQbTNkMHozUThwNWQ2WUtFYzkwNzRVWDkySDJSNXU4Q3BwYlhUUQ?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "PRESS Insider",
           "negative": false,
           "positive": false,
           "event": null
@@ -11415,7 +11476,7 @@
         "rev_yoy": 20.7,
         "profit_yoy": 51.3,
         "q_label": "Sep 2026",
-        "pe": 24.225304,
+        "pe": 24.020437,
         "pb": 2.9541771,
         "roe": 14.1,
         "de": 5.18,
@@ -11436,16 +11497,6 @@
       "trend": "up",
       "cross": null,
       "news": [
-        {
-          "title": "TATA CAPITAL LIMITED Share Price - Live NSE: TATACAP Stock Price & Chart - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ud3NQYjZOWi1SSkU2ZmtMcnVGTUtjVTNEelZkVl96SmdNWjFaQ1psRDk0ZExjRkIyNzJEMEFaZVl4ak16SnBJRTJ3bU9GaS1BU3FYY0NxbFRmN1NEdjFHNFN3WUUtb3JPQ1NN?oc=5",
-          "published": "24 Dec 2026",
-          "date": "2026-12-24",
-          "source": "Upstox",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
         {
           "title": "Tata Capital share price: Why it is flat a year after its IPO - Value Research",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUNsc2U5NkpVdnNVSHUwVllKSXg5UXFLbU4tazE4ck81c3pmbTI0ZXc5Y1lWY09OY2NuN2huNzZTSGNlUUNJQ1hHU0cwaFhackZtU3hCOTFJRi14azRqbDlOX3VEUkpqYTNfNjhIMXNCMUQxTEVqNTdRVTdfamFXbFFqa08zRS0way11OEVLcEVlYXViSTE2blBIQQ?oc=5",
@@ -11475,6 +11526,16 @@
           "negative": false,
           "positive": false,
           "event": "earnings"
+        },
+        {
+          "title": "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSnlPMW5TVG4yaDBEUjk2YVcwMy1KOWtmbmJtZTh1RGZOb1l2M2hJazRIbnBwZG5nSEJ2enpGR3ZQd2tmMEZpMEdrRW9mMEp2eG5WRlFiZ2Rld3I0UkY4Q2diWXc1T3ZxLXVCVExRZnpyOXN5ZXNXQnp1eDJqM0R4amZ2cFpSTEdWUGtCaUJSdTdqRGVTM2d4cEY0ZldBMVhmRzhNNUkwMDVJUDRQcnlmc2RvUnI4Nl80QnBIa2JLblJfajFONmF0Z2t4UGYyQXZycVZWSzFNLTFCblN0R3BZdmd1R2F0aEV1NnpINmFaNDg5ME9aYmk0LUY1Q05ya3ZhVTluVktB0gGLAkFVX3lxTE9odnJoVE9fakZlOHhrbjRrVmx0Qk9jVURmRGV0aXFFZ3FDRV9Ybk5hV3FKbms2S3A5T1FQcG5CWm1BME5vRFZ0WkZiN2wxQWJuYmp6eEp4TG1ZdWtYcHFXcTFtVEdUUzZ6Y1N4SllCYll5dnM2OUtGTlUzYzZSV0pObFJDQXFUUTJmdEdWdk1pdnhTeVZxUXlORm9WRVkyTWVlaEpvRUlJYmZRNzJUTTB6RXkxWW00NGs3cGZsczlZQWJybjR6SHlUT19SVnZlWGRsS3FIdE90R1hXd1hUUWV5NnpOd3ZLVC1PU29Vd2RlTVFDUkQtLXNpdDR2ZVk3aTNHY0IyOXBlRDVlWQ?oc=5",
+          "published": "24 Dec 2026",
+          "date": "2026-12-24",
+          "source": "Livemint",
+          "negative": false,
+          "positive": true,
+          "event": null
         }
       ],
       "signals": [
@@ -11571,11 +11632,11 @@
           "event": null
         },
         {
-          "title": "Compare Sulabh Engineers with MUTHOOT FINANCE - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU084a3A2ZmZrcWlXZzA0UGFhRGJ6QTQtSEpuY2tSTGE4S2lzRktleDR4ZlZZNjRUZU9DVFVrWU1sLXBFdWZiRU5ma0JFallXbTdhNkZiS0tDQlhwR2RlTkRabjFCWWFmeFpPbmpxdVJqc2owSlppVkdZWmxRV1BHQkt3c01lamV5cE5PYjU1c01rcGJWREo4NXhTM2JyX25DcnV6ZWVR?oc=5",
-          "published": "27 Dec 2026",
-          "date": "2026-12-27",
-          "source": "Equitymaster",
+          "title": "Muthoot Finance MUTHOOTFIN Trading Window Closure Dec 2026 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTC1YRVpEWHo3dDlScTdsSk50NHQydHJXQ1c4bmlGWlF3M1B0X1ZELWdRVElvTDdYbGRBS2hKUEJ6MnNjejJjMGN0UFhicUc4czdzMXVMYVhSSklhdnBHOXlNMGVXSGhWaEhrVVM1OWZaeTg2cXdxWlI4QWVUbXJ6allyb2h2S2JWa2lPOTgtNFhfWXFfRHdsMUs2VVZvMUJSTUdZVC11azlvTi1vQjlrSjZDN2E?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Kalkine India",
           "negative": false,
           "positive": false,
           "event": null
@@ -11665,6 +11726,16 @@
           "event": null
         },
         {
+          "title": "IndiGo NSE:INDIGO GST Demand Order Punjab December 2026 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDloOW9fVXNYMFg4UC1lcUdHVFhmZkFSbDVhTHh1YjB1T1lSN2J3dEYyZmtmc1UzVUlUSjdid2NVd1A0cWZWUElIdTg2ZE85Q08zVGZwa2pZVFRQelVoVmQtbjRKakZlR0ZRNm9jTnV6UEhIRjZkMzR1eURxbld4Z0IzNWZGei1xSHE4YVh1YkxKTUxmc0lYc18yMXEtZ2YzY1hoYTZKMmR0T0hXYjVMYmc1ZHp5SzRLdW1wSE5B?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Kalkine India",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
           "title": "IndiGo shares: InterGlobe Aviation stock flying 5% high, among top Nifty 50 gainers | Buy? Target price, upside - Livemint",
           "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRVRRX01rWVFhWVo0ekFtM3ozbGNaMDhaUEFUTWJYTzN1SEF0ZUhPQU9PT0d3c29mdVlSc2lCcjV6aFFiVm42anR2X1VoX1M1dVRiTkQwaTV4Vk1BOG9GMDhNMEYtdlBIMjUxQkt6NGpkaFpnOXl5bndmNWE0aXVxSUJ5WWYtT0NwX0hJWGlQR2t0UEdOb2I1N2hYTTNfUTlsUXVoclNYMjNqVGR0R3lHWlpVVXBZV2dicmFnbUQxNVh5Z09sZHAtTjNLWGNUQkZhR0dNdjh4dVU3M0wtc0p1RmJrVWxIajc5VEJLcnZDZENCdDRvM0EzYnRuMV91NmRESUJtUdIBigJBVV95cUxNbWNuc1hNWm5NTUl2QXJjUmhoZ2U5VWFkTS1wQTBQV1MxUXRTbHNNSGdYTGNYWEtGTnpicF9mWnVEVXNBR04yMndvXzNuVEpDZkRMdFY5NmZqNDNwTE1JbnhZWjhITTJuaEU3SXVkcDd3U25ya3JCNTRPM0djRnFnOEJvSmVWZUkwZktQdDZFbWs1X1BUckRtYXUwZG5zSWNTOHBJSzdNZlprRkw1SVpCWllNUFQ4Zl9TdmNxUTFES2NwMUpLRXJRaGZPLUJLM0NjNW4tWk1vZkM1OWprZE40U0tjb19HcDFkS3haYXdxSTRSRUpWb0ZtNjBlSHg2QThnODNFbnB1N0cxdw?oc=5",
           "published": "11 Nov 2026",
@@ -11672,16 +11743,6 @@
           "source": "Livemint",
           "negative": false,
           "positive": true,
-          "event": null
-        },
-        {
-          "title": "Interglobe Aviation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmZxUFVWZTAzT09zTWdJX3AtYWhHd1R3aUNNOWpfQVQyZWFxRUp4bjZuanRvRzlnVzlvTkRfWWpkcjIxOHYxVzFoQjZFUjVhRnlJNXhkN01NMGIwOTFRaXdhand0WEJGQmpsLVRwVFRZaXFXTjh2aElteWZabkFvX1V3?oc=5",
-          "published": "08 Dec 2026",
-          "date": "2026-12-08",
-          "source": "NDTV Profit",
-          "negative": false,
-          "positive": false,
           "event": null
         }
       ],
@@ -11774,24 +11835,24 @@
           "event": null
         },
         {
-          "title": "Top gainers and losers, Dec 28: Dr Reddy\u2019s, Max Health, Adani Ports surge up to 2%, Tata Consumer down 1.3% \u2013 check list - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ2p0VGV6YUlkdmxWUUFZZVBHOHVmd19rZlRwb191R2xSTUoteTM1VHBIWTRMWmdQcDVGSDhMajY1SjBKN0FiZ3U0RTVFakhCdVFjQnRtaENOYmV1UWZXV1U2SnRBY0hvYTM1bVpWSk5ndkg5Qkg2V0JXamgydnVaLTFEUWNmZWt1UzhfWFFvYUZQUlNZeUZLQ0Q3akZCNmxrRF83d2lUMTJjejdueXhycndLN0NFWkJRRVVuVTc3ODVMU2lVOEI2b04tUVowcl8xMkJicU41bUZQU1BweWhFMFgtS0J5cE9OdHRtVXV5ajV4SHdpNFBnVWcwRlh6Y0U?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "Upstox",
-          "negative": false,
-          "positive": true,
-          "event": null
-        },
-        {
-          "title": "Stock Market Highlights: Sensex Ends 340 Points Higher, Nifty 50 At 25,391; Tech Mahindra, Bajaj Finance Top Gainers - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTUVtTVVLcUpNSjZFbFBoSmJwM3lHTE9LSnJ4TndTSUJiT1UzX2JPSmxVNWxJdVh2OHg4Rk1zSFE5S2ZabzlES05LMWRSWDJKSWVDV1cxaGkyY2ZFcDJZdC1iQ20tUWdYZDg2ZzM0dkhZUkFRS1VjUkl1Z1dUZERSMjRDdjd4aHktZFNKa0kzSXl6SWVLTkN2eVlZQTJBU3M3d0ZaODJoRmFKSmFPa0swNGR0RWY1T0dqajd0WjJZTEo5Y3Z1RVNra2Q4UkNsaUl1TjlNS0dfTktzeXJRS1FTWFNJYXJ3dC1UYlBRdU1NT3B0cld6akHSAf4BQVVfeXFMT1JIVGNQWDBLYzRLaUloZ2JJUnpIYjQydnBDQmxuTElpd2F0SGZHZWF6WVpFeGVrNTU3QUduYnFJTUZUUld5anNFekpaSXI1VHdEdVM0TUc1cGRmNzlYemV5cUNhM1RaeFowUDlTZS1DSFM1VG9Fd3UxaXVmZFgta1VLbnZORTdXYXdrdTVxX2xIYjN3cERlRnEySHBFX1NMakFKcmdMdE1NcHpWNXIxODFMbDVOYTJpV0R0aWVHXzFuWG10LUladk4zVHc3bnJZOFhPMXJRcXFZekd5WjUwTWJkb2YxQzdKOG1SODRWWFNCZzg3amJpRkg2YTJhOWc?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "NDTV Profit",
+          "title": "Adani Ports & Special Economic Zone Ltd Market Cap \u2013 NSE:ADANIPORTS - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5WG1NWTNPMnMydWxvRzdNdy1NQTVwaV80R2l3U1VNX1JINFktaE9YYXlwMVNIODEtMXQtanF6bHlSV2pleHA1dUNGakpkNTlCaW1pU1UxWjhlSXpiZjRjS0RTaFZDNHg4VGVYWGdaT3pUd0QwTlRac1c3bE1GZw?oc=5",
+          "published": "23 Dec 2026",
+          "date": "2026-12-23",
+          "source": "TradingView",
           "negative": false,
           "positive": false,
-          "event": null
+          "event": "ipo"
+        },
+        {
+          "title": "Adani Ports Q2 results: Net profit rises 18% YoY to Rs 3,682 crore; revenue jumps 24%, FY27 guidance... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPU0JCRTlDWndVQWN1cU9uQ05YejhMZ0NRc0dwbmNDeVJFckxZempnanBkRDNQVWRmOWxSQUxIbmEtSWJTWEFMUHV1dktNbzJ0VEtyZHNuLUZJMEh1QkRNc2RKUjUtQVB6V0xqYXpxSGd6TmpDbC0taFpBTDdHRDJUaDdNTmNjYnRyYksyZWVmWTJoNEtGakphRl8wc1lNbjd1dTIzU1RLTFdlRjVZa3pSUHF0V2hROFRwTTcxMkFVSWJoZ0tKcnQ2dzdtS20yeHI0eENGVjIwdFRaYlV0c0lDYURicGFOZmFSNlpxRTloM3Z0RzdFN3VrekRUSkbSAYICQVVfeXFMUEJ1bllDbTQ0S3k2VnA4aExYTVNuZmNTWjlaUFM5ZjZQNTNTWmdSRFR5Uk1HdDExSnQyX3B1UGsyZWtrWjNyTTRnR0VtcXdQbEVzRDE0T21WRXAxZDIyRjFJOEh1WV93TUs4SE9lbUM4VDA3a0hpaDNCY2syN0VrMXdjSlI5ZDBFNEJNcTFvaGNaUlpzc01LNmNDNFlOR3dZVzR2OXhlRTRyNmREVEFETWhkNE5qYzh3cFB2cXlfcFZ3UEtiYW5GbkhCVzNNVHF5ekNmWWExVUxONjFYUGpQYVdYbThncVpNNWUzOE5JQ2Rrd3Q3akkwZ2RWZUV5dmowMmJn?oc=5",
+          "published": "28 Oct 2026",
+          "date": "2026-10-28",
+          "source": "Moneycontrol.com",
+          "negative": false,
+          "positive": true,
+          "event": "q2 results"
         }
       ],
       "signals": [
@@ -11799,6 +11860,11 @@
           "type": "earnings_soon",
           "level": "info",
           "text": "Results due 28 Jan 2027"
+        },
+        {
+          "type": "corp_event",
+          "level": "info",
+          "text": "Announcement: ipo, q2 results"
         }
       ]
     },
@@ -11831,7 +11897,7 @@
         "rev_yoy": 20.7,
         "profit_yoy": null,
         "q_label": "Sep 2026",
-        "pe": 11.210099,
+        "pe": 11.263113,
         "pb": 2.8215036,
         "roe": 31.9,
         "de": 0.62,
@@ -11962,13 +12028,13 @@
       "cross": null,
       "news": [
         {
-          "title": "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWDVTai1velhLVktiUURGRUpzem9XSHo2S3IzOW5NX25YWjJ4YjhZcWI0OWZfQlBhRkVtY0lFdE9xVDFSUnc3ZmR5Tm4xU1Baa3RhZjdvQ0lKVlZPeG1ZSG5KanhEU1JVMV9zVVBESVA2Y0ZLSjhCUlpMa0lmOUZLVGpyaVV5eHlFTW1FT2daR1NadlluVWZOaEJ5dEU3Q1ZpblpKRi1UQVo2OGZBMmFYRkNDR2U2dHZFc3YwbzBaUE5sVE5EYUc1R2x3UnA2NXJWc0JMc29xdFg2YmpBdmVNRW5mR2R6Ql9laUE4dV9iYVpsTGw5UkFCS0ZWZi0tRjNLdE4zTlRBWU1HVWp6QnJv0gGUAkFVX3lxTE4xS0w2YVB5X2s3RENMUDFCUWlTWl9xcm1EUXExTy1kcVd0X2VNY3hfSjIxT2lza0lzRnd6Z3dQS0FFcFhiQl9teEM5RGtTNGRkVzhSVGxMUl93MUpHSHFsbmFtbkdaYVFFTFFWMjdYN3ZrWEU1MWdXVG9naWg0eDdTS0RPbGpIY0hQNFVqR002UmhjV3dCMExnWlIybVprSFd1N2xUcjRvREFUcUlGZ3ZGZnZIMFkzaUU1MXM3MGVQUUVqRjdfM3ZYeE9BZ0NuY2YzTG10cE5OSkNKWnRMdzNiV3lSV28zOEZRZ3ZjS3MxZVg1UzBZQmpfdWdrNWN1aVloTDJyLUVPUXh1bDNBeVRMR1RLQw?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "Livemint",
+          "title": "Hindustan Zinc Q2FY27 Results: Net profit up 142% to \u20b96,412 crore - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObF9OZGh1emluajlMMjh4X3pseE1pMXpSUC1ZcElYZGlFSFBMVE04VDY4SUE2MDltNTBIYm9LdVpwQkVBZGpjTXpSRTlzb2UtdE1oN1EzaUduZ3liLWhzXy1mald0WUtWZnl1aEVtak55MlZvelZEeTBsZVJGYjkyUGZnYWxudjBCbGtfZnJmcTlJa3dLMVBQV09icDBER19MMW1rZ3dXNU9RampOYmhoS2E2ODhUemk5YnpoYTdmOHg?oc=5",
+          "published": "27 Dec 2026",
+          "date": "2026-12-27",
+          "source": "scanx.trade",
           "negative": false,
-          "positive": false,
+          "positive": true,
           "event": null
         },
         {
@@ -11982,11 +12048,11 @@
           "event": null
         },
         {
-          "title": "Hindustan Zinc Limited Market Cap \u2013 NSE:HINDZINC - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ZzVFRlQyTFRXYXV1QnljUEtBRjBQSUFTVUozS2FPSjlXaHR6eW9rM3VLRHNGdkdqS3ZWWjVWUGtQV3BoSDdDT0VFeFRiR2Y3T25kb1FxQU4yZVZoTnRjV2tTcnJNWGh6ZDZoRF9ZdENrbGpBYjhZa0FIUQ?oc=5",
-          "published": "22 Dec 2026",
-          "date": "2026-12-22",
-          "source": "TradingView",
+          "title": "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWDVTai1velhLVktiUURGRUpzem9XSHo2S3IzOW5NX25YWjJ4YjhZcWI0OWZfQlBhRkVtY0lFdE9xVDFSUnc3ZmR5Tm4xU1Baa3RhZjdvQ0lKVlZPeG1ZSG5KanhEU1JVMV9zVVBESVA2Y0ZLSjhCUlpMa0lmOUZLVGpyaVV5eHlFTW1FT2daR1NadlluVWZOaEJ5dEU3Q1ZpblpKRi1UQVo2OGZBMmFYRkNDR2U2dHZFc3YwbzBaUE5sVE5EYUc1R2x3UnA2NXJWc0JMc29xdFg2YmpBdmVNRW5mR2R6Ql9laUE4dV9iYVpsTGw5UkFCS0ZWZi0tRjNLdE4zTlRBWU1HVWp6QnJv0gGUAkFVX3lxTE4xS0w2YVB5X2s3RENMUDFCUWlTWl9xcm1EUXExTy1kcVd0X2VNY3hfSjIxT2lza0lzRnd6Z3dQS0FFcFhiQl9teEM5RGtTNGRkVzhSVGxMUl93MUpHSHFsbmFtbkdaYVFFTFFWMjdYN3ZrWEU1MWdXVG9naWg0eDdTS0RPbGpIY0hQNFVqR002UmhjV3dCMExnWlIybVprSFd1N2xUcjRvREFUcUlGZ3ZGZnZIMFkzaUU1MXM3MGVQUUVqRjdfM3ZYeE9BZ0NuY2YzTG10cE5OSkNKWnRMdzNiV3lSV28zOEZRZ3ZjS3MxZVg1UzBZQmpfdWdrNWN1aVloTDJyLUVPUXh1bDNBeVRMR1RLQw?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "Livemint",
           "negative": false,
           "positive": false,
           "event": null
@@ -12086,21 +12152,21 @@
           "event": null
         },
         {
-          "title": "Jindal Steel (NSEI:JINDALSTEL) - Stock Analysis - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1dGMXlnN2VhUEUxYWxjcWk2ZDRzZVVCSXQydmNucVNydkMtMmVlTDNmcHNTa1FGRlFZLWowd2hOalcxZjdYZzFfOXpiSW1OckNNZlNGVDNMZ1Vsb19BX0kwdGtEZy1neVFxa0JPcmJBNk5EbGo5Ym4xaV9saUVZTkRR?oc=5",
-          "published": "25 Dec 2026",
-          "date": "2026-12-25",
-          "source": "Simply Wall St",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Jindal Steel Limited Market Cap \u2013 NSE:JINDALSTEL - TradingView",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2RlFjRXkxYnNTeDd0T1UxcE11T0hXTWw2V0phdFp5UHJIRkJfaC1YQTlpMXhULV9TemJvZzBXMXJIVlkyZnJHVUN3NU4zelRHd25qcXk2QzdRdEVaMmxSM3ptZ2xyZzNDY2tUbVJlb2xsNDJxODhhRGh1OHdSdw?oc=5",
           "published": "22 Dec 2026",
           "date": "2026-12-22",
           "source": "TradingView",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Jindal Steel (NSEI:JINDALSTEL) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTW1aaEp1YVhwTkdyU1VPeVhsU3UtY2g4Z3l6MWVtZy1ZcGZzVlhSZHRnQW1fd2R5R0tqX0phSXZaN1k4Vk95dWN4TzlNUU9yZjdGQkdCX0M1VVNyREVCQkZ0Y3JzRi02aHA3ZldnaU9KbEFvX3ZObWdXcC1iX3BleE8ySE9ZLTFGbHZz?oc=5",
+          "published": "24 Dec 2026",
+          "date": "2026-12-24",
+          "source": "Simply Wall St",
           "negative": false,
           "positive": false,
           "event": null
@@ -12200,13 +12266,13 @@
           "event": null
         },
         {
-          "title": "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcElGMld5dUxxeUxPbThIdk01ZDVNOVNHdjJLclVtQ2pLZHdVTl9sMUU2LWNjUnpIWGE4QzNyR29ucjJUdXduV1dJTU5IODUtSEJuS2xzWXlxak1PUHBMUTFYR3Y5aVpHLTJuV2RTM3NMYmRLVHFsZ2hINWxqbF95a0ZhZk1ZTEZWZzh5cmNObjlWamdjcUFRd1lLSldlZ2tZUk5Kb3BaQ0Mxb1NPMkJlamlnYWJrSGRLRlM4RGVGcmo0eF95b3pqTzZBR3g2SHI3Y2pNdDBYWVE0azVHMXFSYmI4RXhhM0Ytc0M0Q18tSzVTWklmbW1kT3pWWEtzckltemdRWnRqTUdycHpXREHSAZMCQVVfeXFMUDFna3RYZV8yT1ZaZVMycEM2cS1IZkIwZ01tbUhmM1JtaHJWZThtRHpIakVqVFRjWWYzMFFUeTAwbzlZS21KR21oUldpaFpCeEJXZHFnazBlbmFmZ1dldGpqQzRvWEx5YnQtUUNETmpSMlpYWFIxLTFGblpsZmRiXzRGd1MxVTR0ZjhjQ0QtM0h6NGFrVk1zNHJlR1VDeDd0Y1pQY0V4YWV4Y2Y2Tnd2QXc3dFA0Z3c0N3hmbUVyUUtWVV9Cbm5NZGtJMkQxYzBxSlcwNXRtak9ROEVTQjhxWDdyWXdONTR5NHpkdm9hc2xiMHlFY0NFWHdaaWFNRTcyRzdwQ0x3aWFjOENYOUd3d09jMjQ?oc=5",
-          "published": "23 Dec 2026",
-          "date": "2026-12-23",
-          "source": "The Economic Times",
+          "title": "December auto sales preview: 2W to outperform PVs; Maruti Suzuki volumes under pressure - The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjJ2N3llSDh0SF9FUGN1dWg1d2VrQm85X0FkODJHMjREUS1WaW5hdjFEUnBTcHQyNXN4QlExQlV4QWNMVS16OTFZVGczQmVwdXFKOWpHeTI4cEdXTUVZWVZCZVduQ1pBQmdfc2NocUJuOXJqQkNSY2RVUVYxZjREZFlTRkF2anJ4Ul9BVU5lbG5ENEQ5R2xZNVNZdkhuTDk3anJ5OGx4TC1UT1Mzb01Pa0szV09YSFdDZDBfdGpBZU5VMGlSX1BBVVhfWFJOTTBVMkFRM1JRS2hvMDjSAeIBQVVfeXFMT3lHTkZndmxTeDdyVTZnUTNhcHBQUTBIUlBDUFpWTXN1ZW14c0hzX3NReGIyZm1GcFBxREJvREdIaTRYT21rakl1Z3hjeTR3Z3FwZllnVUtodkc0TWpRbV9fRVVraFh5cE41QXhEeXFKX1ptQ3JUZ2FBRlJBelhOa2dYVXBzcGhWazFWRkMyemRoTl9QZlF3X2E0QUd2WkNMaUNKQ2xWVzQxOEt3VXlURjdsRWFEVkZTVEttTWJEdVRYeU9UcnJHRmxMVlFmT2tkV2Z0MlFpT3kxbXNRMkxnWW16Zw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "The Financial Express",
           "negative": false,
-          "positive": false,
+          "positive": true,
           "event": null
         }
       ],
@@ -12251,7 +12317,7 @@
         "pb": 17.795084,
         "roe": 37.2,
         "de": 3.21,
-        "mcap": null,
+        "mcap": 2019711516672.0,
         "wk_high": 4636.1,
         "wk_low": 3228.0,
         "div_yield": 0.28
@@ -12268,16 +12334,6 @@
       "trend": "up",
       "cross": null,
       "news": [
-        {
-          "title": "TVS Motor's Rs 530-Crore STPL Buyout Set To Enter TVS Family Partition Battle - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYXlfSkxZQXdZdzZ1WEVXSl9xNW8xaFdrMjBRTzFNQnozMWw5SEhxb0l1dDZMVW1LOGhvMzRieWF3bDZCVmwwbVMyUUpzOVlvTUs4SEJ4Q1VVQm12dWltZFNtdlVGb2RVU3VSTURIVXhlNHBpN0lmSWtkR2QwbFlyR1E3bkxGMDhQSWoxUExTZm9nSmNPQkFTT0Fyb1dsSXE0cGU5aGRLZUJqNGpQSmF2VmFrYmZuZHUxNGhaVUhB0gHGAUFVX3lxTFBZc2VlUlZrZW92bkxyZWdMZ1Bkd2JtWmtLd05nOGJfYV9kVU5Beml6VHBDOTVvVkZvSHJZT2xYdTNvMllEcFZpZ29wSE9ERHdxd3Rlc1BsbEFnY0NoYUhBZFBRUGtsTkh4MVlnZDBmVzFlOVplVUZ2ZmMzQThYd0dkSHgxcFNNUks3dFo2ZzNPbjRmdWt4Y1k4QlRSdGhMaTRjZFh0VW9oMEFJaEhjaEctRXl2WWVySXdHWUZyTm9haGo0eFM0QQ?oc=5",
-          "published": "28 Dec 2026",
-          "date": "2026-12-28",
-          "source": "NDTV Profit",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
         {
           "title": "TVS Motor Company Limited Market Cap \u2013 NSE:TVSMOTOR - TradingView",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DOURUWkVHNzVYaXRXVFBkYm15VUtQcHp1LWhJejR0TlJYMlNiTWJTdnEzdWdLczN4b193b0ZNVTMxR2FjVzU1SDJnNHVmX2NYMkpQWTQyUHJFU0NRODBrY1RUa1dZUXBOQUVnek1vTklzS0tqaU51NHhHVQ?oc=5",
@@ -12304,6 +12360,16 @@
           "published": "15 Dec 2026",
           "date": "2026-12-15",
           "source": "Kotak Neo",
+          "negative": false,
+          "positive": false,
+          "event": "acquisition"
+        },
+        {
+          "title": "TVS Motor STPL Acquisition: Rs 530 Crore Deal Completed - Univest",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdEZwWFVpbFhVMlF5c3lwaVk3cTgyc2RTRWNIQnV2ZGRodlhhbkw4ZVVmNWtnWHNmVjhrSUZHQXk2TktSNUtKdmFjbkZ2MVFpMU9ZOGZtMkR6V2FWbkdIa0hlZDBBZWxnVHB1VFBZb01JOXprNUZKVDk1Y0hOaUZEODVFaXBybDNGQjFVNm1xZzlrQWdXNjBFOEFNYXhVdHJDWFVlSHNEUldjNFNCYTJ0bG1jZm1vZw?oc=5",
+          "published": "28 Dec 2026",
+          "date": "2026-12-28",
+          "source": "Univest",
           "negative": false,
           "positive": false,
           "event": "acquisition"
@@ -12380,8 +12446,8 @@
         {
           "title": "Tata Motors PV Q2FY27: JLR wholesales up 25%, UVC domestic sales surge - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEdyLUE4Qlpic0o0R2VBajBLdE1FUWdiWVZyUWRyQ1lwem5Tay1TRzhuQjUxUVRIN0lHQm1Yd2NlbVM5NEc3TGR1Q0hyY3c5OEExdC1MTS04QnVUUEhpVXJWdE9sQnVBcWphZWN5bkN5SzVBZFhnVHpOM2QxZFRkejFpWjlSVHpOUWRtaUMwaEhJNVNmTHc1ZXQyM0ZqeExpenhKMm52b0ZoaDFSbjZjWHZ4VUJKMWJ6X3pr?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
+          "published": "01 Jan 1970",
+          "date": "1970-01-01",
           "source": "scanx.trade",
           "negative": false,
           "positive": true,
@@ -12511,21 +12577,21 @@
           "event": null
         },
         {
-          "title": "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ2pYZTRKeEFsZ295ZWs2Vi1MY00yd202TG9ScW5PSG4zN3UtR1Atb0lfbzZpNE1pT05pUjd1UlprYkZKNjB4Ry1mYi1NX3FYZ2hFejhoUXNfMENZeGFka0psVkp5QTR2WExsaklUTXFyX01mbklaZUc4T0tqVU9Lek9wS21vUGdNa1JudjJfR09jbE1sMC1XSVZYMEtWWFhxdk51WVJ1RDMxSWpPUWs2V2tXYzNJdlNDX0hUZTVEODhiUmwzWXF0ZnhyTV94aVQ4WHV5cjBtNTBISzVpYjAtNEZUT0FvWFFXV3J3RFVGemV3LVF0aHFMSHR0X2N5ZXh5cWM5ZXVUMmVQaG85clJmODVKWdIBmAJBVV95cUxNT0RVYkxGMFYzVUQxeHcxNE9hb1NoUjRiUzRjSHg5d2FNRVpHMldPRkNTbmV6RGU0dktWSlNqVGhiUjgxc2I0amJ0elVrek9OOTZTOUx6NFNVeU5oellXWlZGM3U5R3k0azZQVFZ3YnJLaVFDWkxSaFdsS2lUdld4YW93dlZ1Z0NibmU2Q3pFVF84RjFQdXJpNmh1ODBVTVFXUFNMUWV2cy1WYW80WXUyT0pQaVpQdTNJQ2ZWN04xTWx3UUNpNTBQVjVWTWhrMURjT1FmWXIzSHFIZmIyMWEzZnozaWRJbVpRaE95cGZXcEsxSWRiRzRsbDlXS3l1YzY3SnRxU1BIMDRLeTkzbDdJX3duR0ZtWkhO?oc=5",
-          "published": "26 Dec 2026",
-          "date": "2026-12-26",
-          "source": "Livemint",
-          "negative": false,
-          "positive": false,
-          "event": null
-        },
-        {
           "title": "Samvardhana Motherson Share Price Rises As IMI, Akebono Deals Expand Electronics And Braking Businesses - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc2VMTV84eTEyOHJmRkc1NVltZnd6S1FQWnNzd1pWTTR0b29HQ2docm9kdWk4RXZpa3BkdWNkMlRkdDNBR3BXXzZQMmdoVTJqVzFwRl9Ra3ZsczgzNkw5c1lZNklPS2hDNndwMFQ3bm90eEVkVzJhdHhhUFJUd2hYSExnQ2NVa1NBZjI4UnpITjI1TG9FTWFJMlRvdVRRUF9PWDVfWDNjbXZZZGVpaFlucHJoZGxQWUZCS05tTU9jWm5vZXpLV0t0c0pqRHJCZ2xQRVRtVE0xYw?oc=5",
           "published": "16 Dec 2026",
           "date": "2026-12-16",
           "source": "Kotak Neo",
+          "negative": false,
+          "positive": false,
+          "event": null
+        },
+        {
+          "title": "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ2pYZTRKeEFsZ295ZWs2Vi1MY00yd202TG9ScW5PSG4zN3UtR1Atb0lfbzZpNE1pT05pUjd1UlprYkZKNjB4Ry1mYi1NX3FYZ2hFejhoUXNfMENZeGFka0psVkp5QTR2WExsaklUTXFyX01mbklaZUc4T0tqVU9Lek9wS21vUGdNa1JudjJfR09jbE1sMC1XSVZYMEtWWFhxdk51WVJ1RDMxSWpPUWs2V2tXYzNJdlNDX0hUZTVEODhiUmwzWXF0ZnhyTV94aVQ4WHV5cjBtNTBISzVpYjAtNEZUT0FvWFFXV3J3RFVGemV3LVF0aHFMSHR0X2N5ZXh5cWM5ZXVUMmVQaG85clJmODVKWdIBmAJBVV95cUxNT0RVYkxGMFYzVUQxeHcxNE9hb1NoUjRiUzRjSHg5d2FNRVpHMldPRkNTbmV6RGU0dktWSlNqVGhiUjgxc2I0amJ0elVrek9OOTZTOUx6NFNVeU5oellXWlZGM3U5R3k0azZQVFZ3YnJLaVFDWkxSaFdsS2lUdld4YW93dlZ1Z0NibmU2Q3pFVF84RjFQdXJpNmh1ODBVTVFXUFNMUWV2cy1WYW80WXUyT0pQaVpQdTNJQ2ZWN04xTWx3UUNpNTBQVjVWTWhrMURjT1FmWXIzSHFIZmIyMWEzZnozaWRJbVpRaE95cGZXcEsxSWRiRzRsbDlXS3l1YzY3SnRxU1BIMDRLeTkzbDdJX3duR0ZtWkhO?oc=5",
+          "published": "26 Dec 2026",
+          "date": "2026-12-26",
+          "source": "Livemint",
           "negative": false,
           "positive": false,
           "event": null
@@ -13503,7 +13569,7 @@
       3751425,
       3853283,
       3855475,
-      4008024,
+      4008028,
       4073441,
       4206179,
       4140056,
@@ -13543,7 +13609,7 @@
       6017041,
       6256351,
       6322047,
-      6469252,
+      6469245,
       6722069,
       6683958,
       6931866,
@@ -13597,7 +13663,7 @@
       10082598,
       10392760,
       10608382,
-      10947261,
+      10947262,
       10377277,
       10528618,
       10685475,
@@ -14111,7 +14177,7 @@
       3864095,
       3970793,
       3973685,
-      4130034,
+      4130038,
       4194701,
       4334249,
       4265396,
@@ -14151,7 +14217,7 @@
       7127516,
       7419947,
       7457001,
-      7572895,
+      7572888,
       7840428,
       7780340,
       8056684,
@@ -14167,7 +14233,7 @@
       9650498,
       10286048,
       9698542,
-      9607494,
+      9607495,
       9760289,
       9323356,
       9391417,
@@ -19466,7 +19532,7 @@
       "name": "Indian Oil",
       "held": false,
       "price": 146.97999572753906,
-      "pe": 4.20664,
+      "pe": 4.285131,
       "pb": 0.86805016,
       "roe": 22.6,
       "de": 0.58,
@@ -19477,7 +19543,7 @@
         {
           "label": "P/E under 20",
           "ok": true,
-          "value": 4.20664
+          "value": 4.285131
         },
         {
           "label": "P/B under 3",
@@ -20036,6 +20102,47 @@
       "sector": "Metals"
     },
     {
+      "ticker": "NTPC",
+      "name": "NTPC",
+      "held": false,
+      "price": 319.0,
+      "pe": 10.60858,
+      "pb": 1.4489068,
+      "roe": 14.5,
+      "de": 1.26,
+      "div_yield": 2.93,
+      "score": 4,
+      "known": 5,
+      "checks": [
+        {
+          "label": "P/E under 20",
+          "ok": true,
+          "value": 10.60858
+        },
+        {
+          "label": "P/B under 3",
+          "ok": true,
+          "value": 1.4489068
+        },
+        {
+          "label": "ROE above 12%",
+          "ok": true,
+          "value": 14.5
+        },
+        {
+          "label": "Debt/equity under 1",
+          "ok": false,
+          "value": 1.26
+        },
+        {
+          "label": "Yield above 1%",
+          "ok": true,
+          "value": 2.93
+        }
+      ],
+      "sector": "Others"
+    },
+    {
       "ticker": "HINDALCO",
       "name": "Hindalco Industries",
       "held": true,
@@ -20077,47 +20184,6 @@
       "sector": "Metals"
     },
     {
-      "ticker": "NTPC",
-      "name": "NTPC",
-      "held": false,
-      "price": 319.0,
-      "pe": 10.704699,
-      "pb": 1.4489068,
-      "roe": 14.5,
-      "de": 1.26,
-      "div_yield": 2.93,
-      "score": 4,
-      "known": 5,
-      "checks": [
-        {
-          "label": "P/E under 20",
-          "ok": true,
-          "value": 10.704699
-        },
-        {
-          "label": "P/B under 3",
-          "ok": true,
-          "value": 1.4489068
-        },
-        {
-          "label": "ROE above 12%",
-          "ok": true,
-          "value": 14.5
-        },
-        {
-          "label": "Debt/equity under 1",
-          "ok": false,
-          "value": 1.26
-        },
-        {
-          "label": "Yield above 1%",
-          "ok": true,
-          "value": 2.93
-        }
-      ],
-      "sector": "Others"
-    },
-    {
       "ticker": "HINDZINC",
       "name": "Hindustan Zinc",
       "held": false,
@@ -20154,47 +20220,6 @@
           "label": "Yield above 1%",
           "ok": true,
           "value": 2.06
-        }
-      ],
-      "sector": "Others"
-    },
-    {
-      "ticker": "JSWSTEEL",
-      "name": "JSW Steel",
-      "held": false,
-      "price": 1309.9000244140625,
-      "pe": 11.210099,
-      "pb": 2.8215036,
-      "roe": 31.9,
-      "de": 0.62,
-      "div_yield": 0.54,
-      "score": 4,
-      "known": 5,
-      "checks": [
-        {
-          "label": "P/E under 20",
-          "ok": true,
-          "value": 11.210099
-        },
-        {
-          "label": "P/B under 3",
-          "ok": true,
-          "value": 2.8215036
-        },
-        {
-          "label": "ROE above 12%",
-          "ok": true,
-          "value": 31.9
-        },
-        {
-          "label": "Debt/equity under 1",
-          "ok": true,
-          "value": 0.62
-        },
-        {
-          "label": "Yield above 1%",
-          "ok": false,
-          "value": 0.54
         }
       ],
       "sector": "Others"
@@ -20239,6 +20264,47 @@
         }
       ],
       "sector": "Banking"
+    },
+    {
+      "ticker": "JSWSTEEL",
+      "name": "JSW Steel",
+      "held": false,
+      "price": 1309.9000244140625,
+      "pe": 11.263113,
+      "pb": 2.8215036,
+      "roe": 31.9,
+      "de": 0.62,
+      "div_yield": 0.54,
+      "score": 4,
+      "known": 5,
+      "checks": [
+        {
+          "label": "P/E under 20",
+          "ok": true,
+          "value": 11.263113
+        },
+        {
+          "label": "P/B under 3",
+          "ok": true,
+          "value": 2.8215036
+        },
+        {
+          "label": "ROE above 12%",
+          "ok": true,
+          "value": 31.9
+        },
+        {
+          "label": "Debt/equity under 1",
+          "ok": true,
+          "value": 0.62
+        },
+        {
+          "label": "Yield above 1%",
+          "ok": false,
+          "value": 0.54
+        }
+      ],
+      "sector": "Others"
     },
     {
       "ticker": "IRFC",
@@ -20569,47 +20635,6 @@
       "sector": "Financial Services"
     },
     {
-      "ticker": "VEDL",
-      "name": "Vedanta",
-      "held": true,
-      "price": 222.39999389648438,
-      "pe": 7.6531315,
-      "pb": 6.803512,
-      "roe": 48.2,
-      "de": 1.34,
-      "div_yield": 7.21,
-      "score": 3,
-      "known": 5,
-      "checks": [
-        {
-          "label": "P/E under 20",
-          "ok": true,
-          "value": 7.6531315
-        },
-        {
-          "label": "P/B under 3",
-          "ok": false,
-          "value": 6.803512
-        },
-        {
-          "label": "ROE above 12%",
-          "ok": true,
-          "value": 48.2
-        },
-        {
-          "label": "Debt/equity under 1",
-          "ok": false,
-          "value": 1.34
-        },
-        {
-          "label": "Yield above 1%",
-          "ok": true,
-          "value": 7.21
-        }
-      ],
-      "sector": "Metals"
-    },
-    {
       "ticker": "BANKBARODA",
       "name": "Bank of Baroda",
       "held": false,
@@ -20692,11 +20717,52 @@
       "sector": "Banking"
     },
     {
+      "ticker": "VEDL",
+      "name": "Vedanta",
+      "held": true,
+      "price": 222.39999389648438,
+      "pe": 7.800771,
+      "pb": 6.803512,
+      "roe": 48.2,
+      "de": 1.34,
+      "div_yield": 7.21,
+      "score": 3,
+      "known": 5,
+      "checks": [
+        {
+          "label": "P/E under 20",
+          "ok": true,
+          "value": 7.800771
+        },
+        {
+          "label": "P/B under 3",
+          "ok": false,
+          "value": 6.803512
+        },
+        {
+          "label": "ROE above 12%",
+          "ok": true,
+          "value": 48.2
+        },
+        {
+          "label": "Debt/equity under 1",
+          "ok": false,
+          "value": 1.34
+        },
+        {
+          "label": "Yield above 1%",
+          "ok": true,
+          "value": 7.21
+        }
+      ],
+      "sector": "Metals"
+    },
+    {
       "ticker": "VOGL",
       "name": "Vedanta Oil & Gas (demerger)",
       "held": true,
       "price": 23.149999618530273,
-      "pe": 13.538012,
+      "pe": 14.202454,
       "pb": 0.4916431,
       "roe": null,
       "de": 0.15,
@@ -20707,7 +20773,7 @@
         {
           "label": "P/E under 20",
           "ok": true,
-          "value": 13.538012
+          "value": 14.202454
         },
         {
           "label": "P/B under 3",
@@ -20942,7 +21008,7 @@
       "name": "Tech Mahindra",
       "held": true,
       "price": 904.2000122070312,
-      "pe": 29.06461,
+      "pe": 29.205427,
       "pb": 5.399692,
       "roe": 19.2,
       "de": 0.07,
@@ -20953,7 +21019,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 29.06461
+          "value": 29.205427
         },
         {
           "label": "P/B under 3",
@@ -21184,52 +21250,11 @@
       "sector": "Others"
     },
     {
-      "ticker": "M&M",
-      "name": "Mahindra and Mahindra",
-      "held": true,
-      "price": 3452.0,
-      "pe": 19.99421,
-      "pb": 3.9410937,
-      "roe": 20.1,
-      "de": 1.33,
-      "div_yield": 0.96,
-      "score": 2,
-      "known": 5,
-      "checks": [
-        {
-          "label": "P/E under 20",
-          "ok": true,
-          "value": 19.99421
-        },
-        {
-          "label": "P/B under 3",
-          "ok": false,
-          "value": 3.9410937
-        },
-        {
-          "label": "ROE above 12%",
-          "ok": true,
-          "value": 20.1
-        },
-        {
-          "label": "Debt/equity under 1",
-          "ok": false,
-          "value": 1.33
-        },
-        {
-          "label": "Yield above 1%",
-          "ok": false,
-          "value": 0.96
-        }
-      ],
-      "sector": "Auto"
-    },
-    {
       "ticker": "RELIANCE",
       "name": "Reliance Industries",
       "held": false,
       "price": 1230.4000244140625,
-      "pe": 20.276863,
+      "pe": 20.310333,
       "pb": 1.7629628,
       "roe": 8.8,
       "de": 0.44,
@@ -21240,7 +21265,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 20.276863
+          "value": 20.310333
         },
         {
           "label": "P/B under 3",
@@ -21270,7 +21295,7 @@
       "name": "Tata Capital",
       "held": false,
       "price": 340.8500061035156,
-      "pe": 24.225304,
+      "pe": 24.020437,
       "pb": 2.9541771,
       "roe": 14.1,
       "de": 5.18,
@@ -21281,7 +21306,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 24.225304
+          "value": 24.020437
         },
         {
           "label": "P/B under 3",
@@ -21926,7 +21951,7 @@
       "name": "Solar Industries",
       "held": false,
       "price": 19680.0,
-      "pe": 78.679085,
+      "pe": 78.874596,
       "pb": 23.206972,
       "roe": 35.1,
       "de": 0.22,
@@ -21937,7 +21962,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 78.679085
+          "value": 78.874596
         },
         {
           "label": "P/B under 3",
@@ -22127,6 +22152,47 @@
       "sector": "Metals"
     },
     {
+      "ticker": "M&M",
+      "name": "Mahindra and Mahindra",
+      "held": true,
+      "price": 3452.0,
+      "pe": 20.169443,
+      "pb": 3.9410937,
+      "roe": 20.1,
+      "de": 1.33,
+      "div_yield": 0.96,
+      "score": 1,
+      "known": 5,
+      "checks": [
+        {
+          "label": "P/E under 20",
+          "ok": false,
+          "value": 20.169443
+        },
+        {
+          "label": "P/B under 3",
+          "ok": false,
+          "value": 3.9410937
+        },
+        {
+          "label": "ROE above 12%",
+          "ok": true,
+          "value": 20.1
+        },
+        {
+          "label": "Debt/equity under 1",
+          "ok": false,
+          "value": 1.33
+        },
+        {
+          "label": "Yield above 1%",
+          "ok": false,
+          "value": 0.96
+        }
+      ],
+      "sector": "Auto"
+    },
+    {
       "ticker": "ICICIBANK",
       "name": "ICICI Bank",
       "held": false,
@@ -22172,7 +22238,7 @@
       "name": "Vedanta Aluminium (demerger)",
       "held": true,
       "price": 348.20001220703125,
-      "pe": 20.518564,
+      "pe": 21.4541,
       "pb": 5.907202,
       "roe": null,
       "de": 1.05,
@@ -22183,7 +22249,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 20.518564
+          "value": 21.4541
         },
         {
           "label": "P/B under 3",
@@ -22295,7 +22361,7 @@
       "name": "Bajaj Finserv",
       "held": true,
       "price": 1825.0,
-      "pe": 28.663422,
+      "pe": 27.580475,
       "pb": 3.4803536,
       "roe": 15.2,
       "de": 2.82,
@@ -22306,7 +22372,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 28.663422
+          "value": 27.580475
         },
         {
           "label": "P/B under 3",
@@ -22459,7 +22525,7 @@
       "name": "ITC Hotels",
       "held": true,
       "price": 196.74000549316406,
-      "pe": 43.91518,
+      "pe": 43.52655,
       "pb": 3.4732103,
       "roe": 8.2,
       "de": 0.01,
@@ -22470,7 +22536,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 43.91518
+          "value": 43.52655
         },
         {
           "label": "P/B under 3",
@@ -22541,7 +22607,7 @@
       "name": "BHEL",
       "held": true,
       "price": 453.3999938964844,
-      "pe": 54.824665,
+      "pe": 54.957577,
       "pb": 5.8954325,
       "roe": 11.3,
       "de": 0.22,
@@ -22552,7 +22618,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 54.824665
+          "value": 54.957577
         },
         {
           "label": "P/B under 3",
@@ -22664,7 +22730,7 @@
       "name": "Siemens",
       "held": false,
       "price": 3783.39990234375,
-      "pe": 91.541245,
+      "pe": 92.75312,
       "pb": 8.516011,
       "roe": null,
       "de": 0.02,
@@ -22675,7 +22741,7 @@
         {
           "label": "P/E under 20",
           "ok": false,
-          "value": 91.541245
+          "value": 92.75312
         },
         {
           "label": "P/B under 3",
@@ -27821,8 +27887,8 @@
           "corr": 0.53
         }
       ],
-      "avg_corr": 0.22,
-      "diversification": 78,
+      "avg_corr": 0.23,
+      "diversification": 77,
       "n_considered": 21
     },
     "backtest": {
@@ -29025,7 +29091,7 @@
     "gain_marker_months": "6"
   },
   "meta": {
-    "generated": "28 Dec 2026, 06:15 PM IST",
+    "generated": "28 Dec 2026, 11:31 PM IST",
     "demo": false
   }
 }
